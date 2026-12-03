@@ -51,4 +51,4 @@ MS Office, Java, Python (incl. django), Svelte (JS framework), React (JS framewo
 
 ## Personal Interests
 
-[Sewing](/#/sewist), Literature, [Oil Painting](/#/painting), [Printmaking](/#/painting), (Analog) Photography, Gardening
+[Sewing](/#/sewing), [Literature](/#/reading), [Oil Painting](/#/painting), [Zine-Making](/#/writing), [Printmaking](/#/painting), (Analog) Photography, Gardening
