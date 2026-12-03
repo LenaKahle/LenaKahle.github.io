@@ -1,4 +1,4 @@
-# computer science and archaeology student
+# Studying computer science and archaeology
 
 My first programming project was a horse game drawn on paper assembled into static html sites when I was 10. Later on in high school I got accepted for CHECK24's Code Club scholarship where I had a great mentor and in a team I did the backend and logo for a tool that helps you discover new video games based on ones you like.
 

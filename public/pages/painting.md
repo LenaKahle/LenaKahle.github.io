@@ -1,5 +1,4 @@
-# oil painter (& printmaker)
-
+# Painting and printmaking
 ## Oilpainting
 
 I started painting with oil paints in December 2024, after watching some videos to learn the basics.

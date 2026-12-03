@@ -7,7 +7,6 @@ import livereload from 'rollup-plugin-livereload';
 import css from 'rollup-plugin-css-only';
 import sveltePreprocess from 'svelte-preprocess';
 import autoprefixer from 'autoprefixer';
-import tailwindcss from 'tailwindcss';
 
 const production = !process.env.ROLLUP_WATCH;
 
@@ -47,7 +46,7 @@ export default {
       },
       preprocess: sveltePreprocess({
         postcss: {
-          plugins: [autoprefixer, tailwindcss]
+          plugins: [autoprefixer]
         },
       })
     }),

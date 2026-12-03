@@ -1,4 +1,4 @@
-# reader
+# Reading
 
 I started reading again by downloading books with expired copyright and so I got into classic literature. Now I prefer printed books to write in the margins and stack on my bedside table. My favorite authors are Toni Morrison, John Steinbeck, James Baldwin, Stefan Zweig, and Italo Calvino.
 

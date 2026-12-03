@@ -3,13 +3,15 @@
 
     export let params = {};
     export let slug = '';
+    export let src = '';
 
     let html = '';
     let status = 'loading';
     let requestId = 0;
 
     $: pageSlug = slug || params.slug || 'home';
-    $: loadPage(pageSlug);
+    $: pageSource = src || `/pages/${encodeURIComponent(pageSlug)}.md`;
+    $: loadPage(pageSource);
 
     function escapeHtml(value) {
         return String(value).replace(/[&<>"']/g, (character) => ({
@@ -21,14 +23,14 @@
         })[character]);
     }
 
-    async function loadPage(pageSlug) {
+    async function loadPage(pageSource) {
         const currentRequest = ++requestId;
         status = 'loading';
 
         try {
-            const response = await fetch(`/pages/${encodeURIComponent(pageSlug)}.md`);
+            const response = await fetch(pageSource);
             if (!response.ok) {
-                throw new Error(`Could not load page "${pageSlug}" (${response.status})`);
+                throw new Error(`Could not load page "${pageSource}" (${response.status})`);
             }
 
             const renderer = new Renderer();
@@ -56,7 +58,12 @@
 {:else if status === 'error'}
     <p class="page-error">Lorem ipsum dolor sit amet.</p>
 {:else}
-    <article class:home-page={pageSlug === 'home'} class="portfolio-content">
+    <article
+        class:home-page={pageSlug === 'home'}
+        class:blog-post={pageSlug === 'blog-post'}
+        class:cv-page={pageSlug === 'cv'}
+        class="portfolio-content"
+    >
         {@html html}
     </article>
 {/if}
