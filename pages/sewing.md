@@ -36,17 +36,17 @@ Leatherworking is just like sewing but sometimes you have to use pliers to get t
 ![My sewing machine hasn't been the same since going through all those layers. At the end I hand-stitched some parts. (11/2025)](/images/sewing/leatherworking/bag3.JPG)
 ![Finished! (11/2025)](/images/sewing/leatherworking/bag2.JPG)
 ![Yay! (11/2025)](/images/sewing/leatherworking/bag1.JPG)
-![Making my wallet. (05/2026)](/images/sewing/leatherworking/wallet1.JPG)
+![Making my wallet. (05/2026)](/images/sewing/leatherworking/wallet1.jpg)
 ![Professional setup. (05/2026)](/images/sewing/leatherworking/wallet2.JPG)
 ![I think I found this nail on the street. (05/2026)](/images/sewing/leatherworking/wallet3.JPG)
 ![My wallet! (05/2026)](/images/sewing/leatherworking/wallet4.JPG)
-![A sewing bird. Made from leftover leather and a thrifted bracelet. Holds sewing supplies in the back. (08/2026)](/images/sewing/leatherworking/bird.JPG)
+![A sewing bird. Made from leftover leather and a thrifted bracelet. Holds sewing supplies in the back. (08/2026)](/images/sewing/leatherworking/bird.jpg)
 
 
 ## Weaving
 I turned a clothing rack into a loom using an olive tree branch and some knitting needles. Weaving is very meditative.
 ![My first attempt at weaving. It is very visible during which parts I was watching YouTube on the side. (10/2026)](/images/sewing/weaving/weaving1.JPG)
-![My second project, to be combined with the third. (11/2026)](/images/sewing/weaving/weaving3.JPG)
+![My second project, to be combined with the third. (11/2026)](/images/sewing/weaving/weaving3.jpg)
 ![At this point I decided to look at a tutorial on how to do the setup and learned about twisted rows and the Damascus bind-off. (11/2026)](/images/sewing/weaving/weaving2.JPG)
 
 
@@ -55,7 +55,7 @@ I turned a clothing rack into a loom using an olive tree branch and some knittin
 
 ## Embroidering
 ![Tatreez crossstitch embroidery motiv. (03/2026)](/images/sewing/embroidering/tatreez1.JPG)
-![Tatreez crossstitch embroidery motiv. (03/2026)](/images/sewing/embroidering/tatreez3.JPG)
+![Tatreez crossstitch embroidery motiv. (03/2026)](/images/sewing/embroidering/tatreez3.jpg)
 ![Tatreez crossstitch embroidery motiv. (03/2026)](/images/sewing/embroidering/tatreez2.JPG)
 ![Tatreez crossstitch embroidery motiv. (03/2026)](/images/sewing/embroidering/tatreez4.JPG)
 
