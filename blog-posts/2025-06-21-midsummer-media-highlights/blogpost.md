@@ -1,3 +1,7 @@
+# Media Highlights - Midsummer 2025
+
+*2025-06-21 07:16*
+
 I want to share some of the coolest videos I watch, books I read, and anything else I come across, by making blog posts (at irregular intervals), as a sort of peer-to-peer addition to the usual algorithmic content suggestions. This is the first one, I hope you find something that inspires you!
 
 If you have something you'd think I'd be interested in, I'd love to see it!

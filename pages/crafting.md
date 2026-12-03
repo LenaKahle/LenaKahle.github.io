@@ -1,4 +1,4 @@
-# artificer (occasional crafts)
+# Other crafting
 
 ## Woodworking
 

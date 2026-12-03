@@ -1,3 +1,7 @@
+# The process behind creating my travel zines
+
+*2025-07-27 16:44*
+
 ![zine 1](/blog-posts/2025-07-27-travel-zine-process/zine1.jpg)
 # What is a zine?
 Zines are small, self-published booklets and can be about any topic you feel like exploring. They have a history in activism and can be used to spread ideas and art. You could share [photos](https://www.youtube.com/watch?v=3i9YR_qEl7E), drawings, quotes, your favorite recipes, scientific research results - anything goes. I first saw zine making recommended on YouTube and then learned more about them on [the reddit community](https://www.reddit.com/r/zines/top/?t=all) (which is great for inspiration!).
