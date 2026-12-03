@@ -130,14 +130,15 @@ a { color: inherit; }
 }
 
 .portfolio-content p:has(> .gallery-item) {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
   gap: 16px;
   margin: 30px 0;
 }
 
-.gallery-item { position: relative; display: block; min-height: 180px; overflow: hidden; background: #e4dfd2; outline-offset: 4px; }
-.gallery-item img { display: block; width: 100%; height: 250px; object-fit: cover; }
+.gallery-item { position: relative; display: block; flex: 0 1 auto; height: 250px; max-width: 100%; overflow: hidden; background: #e4dfd2; outline-offset: 4px; }
+.gallery-item img { display: block; width: auto; max-width: 100%; height: 100%; object-fit: contain; }
 .gallery-caption {
   position: absolute;
   inset: auto 0 0;
@@ -160,15 +161,20 @@ a { color: inherit; }
 .cv-table ul { margin: 5px 0 0; padding-left: 20px; }
 .cv-table li { margin-bottom: 4px; }
 .blog-table td { padding: 22px 0; }
-.blog-table td:first-child { width: 220px; padding-right: 26px; }
-.blog-table td:empty { display: none; }
+.blog-table td:first-child:not([colspan]) { width: 220px; padding-right: 26px; }
 .blog-table h2 { margin: 0 0 8px; font-size: clamp(20px, 2.5vw, 26px); }
 .blog-table h2 a { text-decoration: none; }
 .blog-table h2 a:hover,
 .blog-table h2 a:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
 .blog-table p { margin: 0 0 10px; }
+.blog-excerpt {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
 .blog-date { color: #716c62; font-size: 14px; }
-.blog-table img { display: block; width: 100%; max-height: 170px; object-fit: cover; }
+.blog-table img { display: block; width: 100%; max-height: 170px; object-fit: contain; }
 .blog-post h1:not(:first-child) { margin: 38px 0 14px; font-size: clamp(22px, 3vw, 30px); }
 .blog-post h1:first-child + p { margin-top: -16px; color: #716c62; font-size: 14px; }
 .portfolio-content iframe { max-width: 100%; }
@@ -207,7 +213,7 @@ a { color: inherit; }
   .site-body.sidebar-open .sidebar-secondary { font-size: 14px; }
   .page-area { padding: 24px 18px; }
   .cv-table td:first-child { width: 116px; padding-right: 12px; white-space: normal; }
-  .blog-table td:first-child { width: 35%; padding-right: 14px; }
+  .blog-table td:first-child:not([colspan]) { width: 35%; padding-right: 14px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
