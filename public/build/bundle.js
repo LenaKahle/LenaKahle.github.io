@@ -1,2 +1,5656 @@
-var app=function(){"use strict";function e(){}function t(e,t){for(const n in t)e[n]=t[n];return e}function n(e){return e()}function r(){return Object.create(null)}function s(e){e.forEach(n)}function i(e){return"function"==typeof e}function o(e,t){return e!=e?t==t:e!==t||e&&"object"==typeof e||"function"==typeof e}let l,a;function c(e,t){return e===t||(l||(l=document.createElement("a")),l.href=t,e===l.href)}function u(e,t){e.appendChild(t)}function p(e,t,n){e.insertBefore(t,n||null)}function h(e){e.parentNode&&e.parentNode.removeChild(e)}function g(e){return document.createElement(e)}function d(e){return document.createTextNode(e)}function f(){return d(" ")}function k(){return d("")}function b(e,t,n){null==n?e.removeAttribute(t):e.getAttribute(t)!==n&&e.setAttribute(t,n)}function m(e,t,n){e.classList.toggle(t,!!n)}function x(e,t){return new e(t)}function w(e){a=e}function $(){if(!a)throw new Error("Function called outside component initialization");return a}function y(){const e=$();return(t,n,{cancelable:r=!1}={})=>{const s=e.$$.callbacks[t];if(s){const i=function(e,t,{bubbles:n=!1,cancelable:r=!1}={}){return new CustomEvent(e,{detail:t,bubbles:n,cancelable:r})}(t,n,{cancelable:r});return s.slice().forEach((t=>{t.call(e,i)})),!i.defaultPrevented}return!0}}function v(e,t){const n=e.$$.callbacks[t.type];n&&n.slice().forEach((e=>e.call(this,t)))}const _=[],R=[];let S=[];const T=[],E=Promise.resolve();let z=!1;function A(){z||(z=!0,E.then(P))}function L(e){S.push(e)}const C=new Set;let I=0;function P(){if(0!==I)return;const e=a;do{try{for(;I<_.length;){const e=_[I];I++,w(e),q(e.$$)}}catch(e){throw _.length=0,I=0,e}for(w(null),_.length=0,I=0;R.length;)R.pop()();for(let e=0;e<S.length;e+=1){const t=S[e];C.has(t)||(C.add(t),t())}S.length=0}while(_.length);for(;T.length;)T.pop()();z=!1,C.clear(),w(e)}function q(e){if(null!==e.fragment){e.update(),s(e.before_update);const t=e.dirty;e.dirty=[-1],e.fragment&&e.fragment.p(e.ctx,t),e.after_update.forEach(L)}}const B=new Set;let O;function j(){O={r:0,c:[],p:O}}function M(){O.r||s(O.c),O=O.p}function Z(e,t){e&&e.i&&(B.delete(e),e.i(t))}function D(e,t,n,r){if(e&&e.o){if(B.has(e))return;B.add(e),O.c.push((()=>{B.delete(e),r&&(n&&e.d(1),r())})),e.o(t)}else r&&r()}function N(e,t){const n={},r={},s={$$scope:1};let i=e.length;for(;i--;){const o=e[i],l=t[i];if(l){for(const e in o)e in l||(r[e]=1);for(const e in l)s[e]||(n[e]=l[e],s[e]=1);e[i]=l}else for(const e in o)s[e]=1}for(const e in r)e in n||(n[e]=void 0);return n}function H(e){return"object"==typeof e&&null!==e?e:{}}function Q(e){e&&e.c()}function G(e,t,r){const{fragment:o,after_update:l}=e.$$;o&&o.m(t,r),L((()=>{const t=e.$$.on_mount.map(n).filter(i);e.$$.on_destroy?e.$$.on_destroy.push(...t):s(t),e.$$.on_mount=[]})),l.forEach(L)}function U(e,t){const n=e.$$;null!==n.fragment&&(!function(e){const t=[],n=[];S.forEach((r=>-1===e.indexOf(r)?t.push(r):n.push(r))),n.forEach((e=>e())),S=t}(n.after_update),s(n.on_destroy),n.fragment&&n.fragment.d(t),n.on_destroy=n.fragment=null,n.ctx=[])}function X(t,n,i,o,l,c,u=null,p=[-1]){const g=a;w(t);const d=t.$$={fragment:null,ctx:[],props:c,update:e,not_equal:l,bound:r(),on_mount:[],on_destroy:[],on_disconnect:[],before_update:[],after_update:[],context:new Map(n.context||(g?g.$$.context:[])),callbacks:r(),dirty:p,skip_bound:!1,root:n.target||g.$$.root};u&&u(d.root);let f=!1;if(d.ctx=i?i(t,n.props||{},((e,n,...r)=>{const s=r.length?r[0]:n;return d.ctx&&l(d.ctx[e],d.ctx[e]=s)&&(!d.skip_bound&&d.bound[e]&&d.bound[e](s),f&&function(e,t){-1===e.$$.dirty[0]&&(_.push(e),A(),e.$$.dirty.fill(0)),e.$$.dirty[t/31|0]|=1<<t%31}(t,e)),n})):[],d.update(),f=!0,s(d.before_update),d.fragment=!!o&&o(d.ctx),n.target){if(n.hydrate){const e=function(e){return Array.from(e.childNodes)}(n.target);d.fragment&&d.fragment.l(e),e.forEach(h)}else d.fragment&&d.fragment.c();n.intro&&Z(t.$$.fragment),G(t,n.target,n.anchor),P()}w(g)}class F{$$=void 0;$$set=void 0;$destroy(){U(this,1),this.$destroy=e}$on(t,n){if(!i(n))return e;const r=this.$$.callbacks[t]||(this.$$.callbacks[t]=[]);return r.push(n),()=>{const e=r.indexOf(n);-1!==e&&r.splice(e,1)}}$set(e){var t;this.$$set&&(t=e,0!==Object.keys(t).length)&&(this.$$.skip_bound=!0,this.$$set(e),this.$$.skip_bound=!1)}}"undefined"!=typeof window&&(window.__svelte||(window.__svelte={v:new Set})).v.add("4");const W=[];function Y(e,t){return{subscribe:K(e,t).subscribe}}function K(t,n=e){let r;const s=new Set;function i(e){if(o(t,e)&&(t=e,r)){const e=!W.length;for(const e of s)e[1](),W.push(e,t);if(e){for(let e=0;e<W.length;e+=2)W[e][0](W[e+1]);W.length=0}}}function l(e){i(e(t))}return{set:i,update:l,subscribe:function(o,a=e){const c=[o,a];return s.add(c),1===s.size&&(r=n(i,l)||e),o(t),()=>{s.delete(c),0===s.size&&r&&(r(),r=null)}}}}function J(t,n,r){const o=!Array.isArray(t),l=o?[t]:t;if(!l.every(Boolean))throw new Error("derived() expects stores as input, got a falsy value");const a=n.length<2;return Y(r,((t,r)=>{let c=!1;const u=[];let p=0,h=e;const g=()=>{if(p)return;h();const s=n(o?u[0]:u,t,r);a?t(s):h=i(s)?s:e},d=l.map(((t,n)=>function(t,...n){if(null==t){for(const e of n)e(void 0);return e}const r=t.subscribe(...n);return r.unsubscribe?()=>r.unsubscribe():r}(t,(e=>{u[n]=e,p&=~(1<<n),c&&g()}),(()=>{p|=1<<n}))));return c=!0,g(),function(){s(d),h(),c=!1}}))}function V(e){let n,r,s;const i=[e[2]];var o=e[0];function l(e,n){let r={};for(let e=0;e<i.length;e+=1)r=t(r,i[e]);return void 0!==n&&4&n&&(r=t(r,N(i,[H(e[2])]))),{props:r}}return o&&(n=x(o,l(e)),n.$on("routeEvent",e[7])),{c(){n&&Q(n.$$.fragment),r=k()},m(e,t){n&&G(n,e,t),p(e,r,t),s=!0},p(e,t){if(1&t&&o!==(o=e[0])){if(n){j();const e=n;D(e.$$.fragment,1,0,(()=>{U(e,1)})),M()}o?(n=x(o,l(e,t)),n.$on("routeEvent",e[7]),Q(n.$$.fragment),Z(n.$$.fragment,1),G(n,r.parentNode,r)):n=null}else if(o){const r=4&t?N(i,[H(e[2])]):{};n.$set(r)}},i(e){s||(n&&Z(n.$$.fragment,e),s=!0)},o(e){n&&D(n.$$.fragment,e),s=!1},d(e){e&&h(r),n&&U(n,e)}}}function ee(e){let n,r,s;const i=[{params:e[1]},e[2]];var o=e[0];function l(e,n){let r={};for(let e=0;e<i.length;e+=1)r=t(r,i[e]);return void 0!==n&&6&n&&(r=t(r,N(i,[2&n&&{params:e[1]},4&n&&H(e[2])]))),{props:r}}return o&&(n=x(o,l(e)),n.$on("routeEvent",e[6])),{c(){n&&Q(n.$$.fragment),r=k()},m(e,t){n&&G(n,e,t),p(e,r,t),s=!0},p(e,t){if(1&t&&o!==(o=e[0])){if(n){j();const e=n;D(e.$$.fragment,1,0,(()=>{U(e,1)})),M()}o?(n=x(o,l(e,t)),n.$on("routeEvent",e[6]),Q(n.$$.fragment),Z(n.$$.fragment,1),G(n,r.parentNode,r)):n=null}else if(o){const r=6&t?N(i,[2&t&&{params:e[1]},4&t&&H(e[2])]):{};n.$set(r)}},i(e){s||(n&&Z(n.$$.fragment,e),s=!0)},o(e){n&&D(n.$$.fragment,e),s=!1},d(e){e&&h(r),n&&U(n,e)}}}function te(e){let t,n,r,s;const i=[ee,V],o=[];function l(e,t){return e[1]?0:1}return t=l(e),n=o[t]=i[t](e),{c(){n.c(),r=k()},m(e,n){o[t].m(e,n),p(e,r,n),s=!0},p(e,[s]){let a=t;t=l(e),t===a?o[t].p(e,s):(j(),D(o[a],1,1,(()=>{o[a]=null})),M(),n=o[t],n?n.p(e,s):(n=o[t]=i[t](e),n.c()),Z(n,1),n.m(r.parentNode,r))},i(e){s||(Z(n),s=!0)},o(e){D(n),s=!1},d(e){e&&h(r),o[t].d(e)}}}function ne(){const e=window.location.href.indexOf("#/");let t=e>-1?window.location.href.substr(e+1):"/";const n=t.indexOf("?");let r="";return n>-1&&(r=t.substr(n+1),t=t.substr(0,n)),{location:t,querystring:r}}const re=Y(null,(function(e){e(ne());const t=()=>{e(ne())};return window.addEventListener("hashchange",t,!1),function(){window.removeEventListener("hashchange",t,!1)}})),se=J(re,(e=>e.location));J(re,(e=>e.querystring));const ie=K(void 0);function oe(e,t,n){let{routes:r={}}=t,{prefix:s=""}=t,{restoreScrollState:i=!1}=t;class o{constructor(e,t){if(!t||"function"!=typeof t&&("object"!=typeof t||!0!==t._sveltesparouter))throw Error("Invalid component object");if(!e||"string"==typeof e&&(e.length<1||"/"!=e.charAt(0)&&"*"!=e.charAt(0))||"object"==typeof e&&!(e instanceof RegExp))throw Error('Invalid value for "path" argument - strings must start with / or *');const{pattern:n,keys:r}=function(e,t){if(e instanceof RegExp)return{keys:!1,pattern:e};var n,r,s,i,o=[],l="",a=e.split("/");for(a[0]||a.shift();s=a.shift();)"*"===(n=s[0])?(o.push("wild"),l+="/(.*)"):":"===n?(r=s.indexOf("?",1),i=s.indexOf(".",1),o.push(s.substring(1,~r?r:~i?i:s.length)),l+=~r&&!~i?"(?:/([^/]+?))?":"/([^/]+?)",~i&&(l+=(~r?"?":"")+"\\"+s.substring(i))):l+="/"+s;return{keys:o,pattern:new RegExp("^"+l+(t?"(?=$|/)":"/?$"),"i")}}(e);this.path=e,"object"==typeof t&&!0===t._sveltesparouter?(this.component=t.component,this.conditions=t.conditions||[],this.userData=t.userData,this.props=t.props||{}):(this.component=()=>Promise.resolve(t),this.conditions=[],this.props={}),this._pattern=n,this._keys=r}match(e){if(s)if("string"==typeof s){if(!e.startsWith(s))return null;e=e.substr(s.length)||"/"}else if(s instanceof RegExp){const t=e.match(s);if(!t||!t[0])return null;e=e.substr(t[0].length)||"/"}const t=this._pattern.exec(e);if(null===t)return null;if(!1===this._keys)return t;const n={};let r=0;for(;r<this._keys.length;){try{n[this._keys[r]]=decodeURIComponent(t[r+1]||"")||null}catch(e){n[this._keys[r]]=null}r++}return n}async checkConditions(e){for(let t=0;t<this.conditions.length;t++)if(!await this.conditions[t](e))return!1;return!0}}const l=[];r instanceof Map?r.forEach(((e,t)=>{l.push(new o(t,e))})):Object.keys(r).forEach((e=>{l.push(new o(e,r[e]))}));let a=null,c=null,u={};const p=y();async function h(e,t){await(A(),E),p(e,t)}let g=null,d=null;var f;i&&(d=e=>{g=e.state&&(e.state.__svelte_spa_router_scrollY||e.state.__svelte_spa_router_scrollX)?e.state:null},window.addEventListener("popstate",d),f=()=>{var e;(e=g)?window.scrollTo(e.__svelte_spa_router_scrollX,e.__svelte_spa_router_scrollY):window.scrollTo(0,0)},$().$$.after_update.push(f));let k=null,b=null;const m=re.subscribe((async e=>{k=e;let t=0;for(;t<l.length;){const r=l[t].match(e.location);if(!r){t++;continue}const s={route:l[t].path,location:e.location,querystring:e.querystring,userData:l[t].userData,params:r&&"object"==typeof r&&Object.keys(r).length?r:null};if(!await l[t].checkConditions(s))return n(0,a=null),b=null,void h("conditionsFailed",s);h("routeLoading",Object.assign({},s));const i=l[t].component;if(b!=i){i.loading?(n(0,a=i.loading),b=i,n(1,c=i.loadingParams),n(2,u={}),h("routeLoaded",Object.assign({},s,{component:a,name:a.name,params:c}))):(n(0,a=null),b=null);const t=await i();if(e!=k)return;n(0,a=t&&t.default||t),b=i}return r&&"object"==typeof r&&Object.keys(r).length?n(1,c=r):n(1,c=null),n(2,u=l[t].props),void h("routeLoaded",Object.assign({},s,{component:a,name:a.name,params:c})).then((()=>{ie.set(c)}))}n(0,a=null),b=null,ie.set(void 0)}));return function(e){$().$$.on_destroy.push(e)}((()=>{m(),d&&window.removeEventListener("popstate",d)})),e.$$set=e=>{"routes"in e&&n(3,r=e.routes),"prefix"in e&&n(4,s=e.prefix),"restoreScrollState"in e&&n(5,i=e.restoreScrollState)},e.$$.update=()=>{32&e.$$.dirty&&(history.scrollRestoration=i?"manual":"auto")},[a,c,u,r,s,i,function(t){v.call(this,e,t)},function(t){v.call(this,e,t)}]}class le extends F{constructor(e){super(),X(this,e,oe,te,o,{routes:3,prefix:4,restoreScrollState:5})}}function ae(){return{async:!1,breaks:!1,extensions:null,gfm:!0,hooks:null,pedantic:!1,renderer:null,silent:!1,tokenizer:null,walkTokens:null}}var ce={async:!1,breaks:!1,extensions:null,gfm:!0,hooks:null,pedantic:!1,renderer:null,silent:!1,tokenizer:null,walkTokens:null};function ue(e){ce=e}var pe={exec:()=>null};function he(e,t=""){let n="string"==typeof e?e:e.source;const r={replace:(e,t)=>{let s="string"==typeof t?t:t.source;return s=s.replace(ge.caret,"$1"),n=n.replace(e,s),r},getRegex:()=>new RegExp(n,t)};return r}var ge={codeRemoveIndent:/^(?: {1,4}| {0,3}\t)/gm,outputLinkReplace:/\\([\[\]])/g,indentCodeCompensation:/^(\s+)(?:```)/,beginningSpace:/^\s+/,endingHash:/#$/,startingSpaceChar:/^ /,endingSpaceChar:/ $/,nonSpaceChar:/[^ ]/,newLineCharGlobal:/\n/g,tabCharGlobal:/\t/g,multipleSpaceGlobal:/\s+/g,blankLine:/^[ \t]*$/,doubleBlankLine:/\n[ \t]*\n[ \t]*$/,blockquoteStart:/^ {0,3}>/,blockquoteSetextReplace:/\n {0,3}((?:=+|-+) *)(?=\n|$)/g,blockquoteSetextReplace2:/^ {0,3}>[ \t]?/gm,listReplaceTabs:/^\t+/,listReplaceNesting:/^ {1,4}(?=( {4})*[^ ])/g,listIsTask:/^\[[ xX]\] /,listReplaceTask:/^\[[ xX]\] +/,anyLine:/\n.*\n/,hrefBrackets:/^<(.*)>$/,tableDelimiter:/[:|]/,tableAlignChars:/^\||\| *$/g,tableRowBlankLine:/\n[ \t]*$/,tableAlignRight:/^ *-+: *$/,tableAlignCenter:/^ *:-+: *$/,tableAlignLeft:/^ *:-+ *$/,startATag:/^<a /i,endATag:/^<\/a>/i,startPreScriptTag:/^<(pre|code|kbd|script)(\s|>)/i,endPreScriptTag:/^<\/(pre|code|kbd|script)(\s|>)/i,startAngleBracket:/^</,endAngleBracket:/>$/,pedanticHrefTitle:/^([^'"]*[^\s])\s+(['"])(.*)\2/,unicodeAlphaNumeric:/[\p{L}\p{N}]/u,escapeTest:/[&<>"']/,escapeReplace:/[&<>"']/g,escapeTestNoEncode:/[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/,escapeReplaceNoEncode:/[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/g,unescapeTest:/&(#(?:\d+)|(?:#x[0-9A-Fa-f]+)|(?:\w+));?/gi,caret:/(^|[^\[])\^/g,percentDecode:/%25/g,findPipe:/\|/g,splitPipe:/ \|/,slashPipe:/\\\|/g,carriageReturn:/\r\n|\r/g,spaceLine:/^ +$/gm,notSpaceStart:/^\S*/,endingNewline:/\n$/,listItemRegex:e=>new RegExp(`^( {0,3}${e})((?:[\t ][^\\n]*)?(?:\\n|$))`),nextBulletRegex:e=>new RegExp(`^ {0,${Math.min(3,e-1)}}(?:[*+-]|\\d{1,9}[.)])((?:[ \t][^\\n]*)?(?:\\n|$))`),hrRegex:e=>new RegExp(`^ {0,${Math.min(3,e-1)}}((?:- *){3,}|(?:_ *){3,}|(?:\\* *){3,})(?:\\n+|$)`),fencesBeginRegex:e=>new RegExp(`^ {0,${Math.min(3,e-1)}}(?:\`\`\`|~~~)`),headingBeginRegex:e=>new RegExp(`^ {0,${Math.min(3,e-1)}}#`),htmlBeginRegex:e=>new RegExp(`^ {0,${Math.min(3,e-1)}}<(?:[a-z].*>|!--)`,"i")},de=/^ {0,3}((?:-[\t ]*){3,}|(?:_[ \t]*){3,}|(?:\*[ \t]*){3,})(?:\n+|$)/,fe=/(?:[*+-]|\d{1,9}[.)])/,ke=/^(?!bull |blockCode|fences|blockquote|heading|html|table)((?:.|\n(?!\s*?\n|bull |blockCode|fences|blockquote|heading|html|table))+?)\n {0,3}(=+|-+) *(?:\n+|$)/,be=he(ke).replace(/bull/g,fe).replace(/blockCode/g,/(?: {4}| {0,3}\t)/).replace(/fences/g,/ {0,3}(?:`{3,}|~{3,})/).replace(/blockquote/g,/ {0,3}>/).replace(/heading/g,/ {0,3}#{1,6}/).replace(/html/g,/ {0,3}<[^\n>]+>\n/).replace(/\|table/g,"").getRegex(),me=he(ke).replace(/bull/g,fe).replace(/blockCode/g,/(?: {4}| {0,3}\t)/).replace(/fences/g,/ {0,3}(?:`{3,}|~{3,})/).replace(/blockquote/g,/ {0,3}>/).replace(/heading/g,/ {0,3}#{1,6}/).replace(/html/g,/ {0,3}<[^\n>]+>\n/).replace(/table/g,/ {0,3}\|?(?:[:\- ]*\|)+[\:\- ]*\n/).getRegex(),xe=/^([^\n]+(?:\n(?!hr|heading|lheading|blockquote|fences|list|html|table| +\n)[^\n]+)*)/,we=/(?!\s*\])(?:\\.|[^\[\]\\])+/,$e=he(/^ {0,3}\[(label)\]: *(?:\n[ \t]*)?([^<\s][^\s]*|<.*?>)(?:(?: +(?:\n[ \t]*)?| *\n[ \t]*)(title))? *(?:\n+|$)/).replace("label",we).replace("title",/(?:"(?:\\"?|[^"\\])*"|'[^'\n]*(?:\n[^'\n]+)*\n?'|\([^()]*\))/).getRegex(),ye=he(/^( {0,3}bull)([ \t][^\n]+?)?(?:\n|$)/).replace(/bull/g,fe).getRegex(),ve="address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|nav|noframes|ol|optgroup|option|p|param|search|section|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul",_e=/<!--(?:-?>|[\s\S]*?(?:-->|$))/,Re=he("^ {0,3}(?:<(script|pre|style|textarea)[\\s>][\\s\\S]*?(?:</\\1>[^\\n]*\\n+|$)|comment[^\\n]*(\\n+|$)|<\\?[\\s\\S]*?(?:\\?>\\n*|$)|<![A-Z][\\s\\S]*?(?:>\\n*|$)|<!\\[CDATA\\[[\\s\\S]*?(?:\\]\\]>\\n*|$)|</?(tag)(?: +|\\n|/?>)[\\s\\S]*?(?:(?:\\n[ \t]*)+\\n|$)|<(?!script|pre|style|textarea)([a-z][\\w-]*)(?:attribute)*? */?>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n[ \t]*)+\\n|$)|</(?!script|pre|style|textarea)[a-z][\\w-]*\\s*>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n[ \t]*)+\\n|$))","i").replace("comment",_e).replace("tag",ve).replace("attribute",/ +[a-zA-Z:_][\w.:-]*(?: *= *"[^"\n]*"| *= *'[^'\n]*'| *= *[^\s"'=<>`]+)?/).getRegex(),Se=he(xe).replace("hr",de).replace("heading"," {0,3}#{1,6}(?:\\s|$)").replace("|lheading","").replace("|table","").replace("blockquote"," {0,3}>").replace("fences"," {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list"," {0,3}(?:[*+-]|1[.)]) ").replace("html","</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag",ve).getRegex(),Te={blockquote:he(/^( {0,3}> ?(paragraph|[^\n]*)(?:\n|$))+/).replace("paragraph",Se).getRegex(),code:/^((?: {4}| {0,3}\t)[^\n]+(?:\n(?:[ \t]*(?:\n|$))*)?)+/,def:$e,fences:/^ {0,3}(`{3,}(?=[^`\n]*(?:\n|$))|~{3,})([^\n]*)(?:\n|$)(?:|([\s\S]*?)(?:\n|$))(?: {0,3}\1[~`]* *(?=\n|$)|$)/,heading:/^ {0,3}(#{1,6})(?=\s|$)(.*)(?:\n+|$)/,hr:de,html:Re,lheading:be,list:ye,newline:/^(?:[ \t]*(?:\n|$))+/,paragraph:Se,table:pe,text:/^[^\n]+/},Ee=he("^ *([^\\n ].*)\\n {0,3}((?:\\| *)?:?-+:? *(?:\\| *:?-+:? *)*(?:\\| *)?)(?:\\n((?:(?! *\\n|hr|heading|blockquote|code|fences|list|html).*(?:\\n|$))*)\\n*|$)").replace("hr",de).replace("heading"," {0,3}#{1,6}(?:\\s|$)").replace("blockquote"," {0,3}>").replace("code","(?: {4}| {0,3}\t)[^\\n]").replace("fences"," {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list"," {0,3}(?:[*+-]|1[.)]) ").replace("html","</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag",ve).getRegex(),ze={...Te,lheading:me,table:Ee,paragraph:he(xe).replace("hr",de).replace("heading"," {0,3}#{1,6}(?:\\s|$)").replace("|lheading","").replace("table",Ee).replace("blockquote"," {0,3}>").replace("fences"," {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list"," {0,3}(?:[*+-]|1[.)]) ").replace("html","</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag",ve).getRegex()},Ae={...Te,html:he("^ *(?:comment *(?:\\n|\\s*$)|<(tag)[\\s\\S]+?</\\1> *(?:\\n{2,}|\\s*$)|<tag(?:\"[^\"]*\"|'[^']*'|\\s[^'\"/>\\s]*)*?/?> *(?:\\n{2,}|\\s*$))").replace("comment",_e).replace(/tag/g,"(?!(?:a|em|strong|small|s|cite|q|dfn|abbr|data|time|code|var|samp|kbd|sub|sup|i|b|u|mark|ruby|rt|rp|bdi|bdo|span|br|wbr|ins|del|img)\\b)\\w+(?!:|[^\\w\\s@]*@)\\b").getRegex(),def:/^ *\[([^\]]+)\]: *<?([^\s>]+)>?(?: +(["(][^\n]+[")]))? *(?:\n+|$)/,heading:/^(#{1,6})(.*)(?:\n+|$)/,fences:pe,lheading:/^(.+?)\n {0,3}(=+|-+) *(?:\n+|$)/,paragraph:he(xe).replace("hr",de).replace("heading"," *#{1,6} *[^\n]").replace("lheading",be).replace("|table","").replace("blockquote"," {0,3}>").replace("|fences","").replace("|list","").replace("|html","").replace("|tag","").getRegex()},Le=/^( {2,}|\\)\n(?!\s*$)/,Ce=/[\p{P}\p{S}]/u,Ie=/[\s\p{P}\p{S}]/u,Pe=/[^\s\p{P}\p{S}]/u,qe=he(/^((?![*_])punctSpace)/,"u").replace(/punctSpace/g,Ie).getRegex(),Be=/(?!~)[\p{P}\p{S}]/u,Oe=/^(?:\*+(?:((?!\*)punct)|[^\s*]))|^_+(?:((?!_)punct)|([^\s_]))/,je=he(Oe,"u").replace(/punct/g,Ce).getRegex(),Me=he(Oe,"u").replace(/punct/g,Be).getRegex(),Ze="^[^_*]*?__[^_*]*?\\*[^_*]*?(?=__)|[^*]+(?=[^*])|(?!\\*)punct(\\*+)(?=[\\s]|$)|notPunctSpace(\\*+)(?!\\*)(?=punctSpace|$)|(?!\\*)punctSpace(\\*+)(?=notPunctSpace)|[\\s](\\*+)(?!\\*)(?=punct)|(?!\\*)punct(\\*+)(?!\\*)(?=punct)|notPunctSpace(\\*+)(?=notPunctSpace)",De=he(Ze,"gu").replace(/notPunctSpace/g,Pe).replace(/punctSpace/g,Ie).replace(/punct/g,Ce).getRegex(),Ne=he(Ze,"gu").replace(/notPunctSpace/g,/(?:[^\s\p{P}\p{S}]|~)/u).replace(/punctSpace/g,/(?!~)[\s\p{P}\p{S}]/u).replace(/punct/g,Be).getRegex(),He=he("^[^_*]*?\\*\\*[^_*]*?_[^_*]*?(?=\\*\\*)|[^_]+(?=[^_])|(?!_)punct(_+)(?=[\\s]|$)|notPunctSpace(_+)(?!_)(?=punctSpace|$)|(?!_)punctSpace(_+)(?=notPunctSpace)|[\\s](_+)(?!_)(?=punct)|(?!_)punct(_+)(?!_)(?=punct)","gu").replace(/notPunctSpace/g,Pe).replace(/punctSpace/g,Ie).replace(/punct/g,Ce).getRegex(),Qe=he(/\\(punct)/,"gu").replace(/punct/g,Ce).getRegex(),Ge=he(/^<(scheme:[^\s\x00-\x1f<>]*|email)>/).replace("scheme",/[a-zA-Z][a-zA-Z0-9+.-]{1,31}/).replace("email",/[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+(@)[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+(?![-_])/).getRegex(),Ue=he(_e).replace("(?:--\x3e|$)","--\x3e").getRegex(),Xe=he("^comment|^</[a-zA-Z][\\w:-]*\\s*>|^<[a-zA-Z][\\w-]*(?:attribute)*?\\s*/?>|^<\\?[\\s\\S]*?\\?>|^<![a-zA-Z]+\\s[\\s\\S]*?>|^<!\\[CDATA\\[[\\s\\S]*?\\]\\]>").replace("comment",Ue).replace("attribute",/\s+[a-zA-Z:_][\w.:-]*(?:\s*=\s*"[^"]*"|\s*=\s*'[^']*'|\s*=\s*[^\s"'=<>`]+)?/).getRegex(),Fe=/(?:\[(?:\\.|[^\[\]\\])*\]|\\.|`[^`]*`|[^\[\]\\`])*?/,We=he(/^!?\[(label)\]\(\s*(href)(?:(?:[ \t]*(?:\n[ \t]*)?)(title))?\s*\)/).replace("label",Fe).replace("href",/<(?:\\.|[^\n<>\\])+>|[^ \t\n\x00-\x1f]*/).replace("title",/"(?:\\"?|[^"\\])*"|'(?:\\'?|[^'\\])*'|\((?:\\\)?|[^)\\])*\)/).getRegex(),Ye=he(/^!?\[(label)\]\[(ref)\]/).replace("label",Fe).replace("ref",we).getRegex(),Ke=he(/^!?\[(ref)\](?:\[\])?/).replace("ref",we).getRegex(),Je={_backpedal:pe,anyPunctuation:Qe,autolink:Ge,blockSkip:/\[[^[\]]*?\]\((?:\\.|[^\\\(\)]|\((?:\\.|[^\\\(\)])*\))*\)|`[^`]*?`|<[^<>]*?>/g,br:Le,code:/^(`+)([^`]|[^`][\s\S]*?[^`])\1(?!`)/,del:pe,emStrongLDelim:je,emStrongRDelimAst:De,emStrongRDelimUnd:He,escape:/^\\([!"#$%&'()*+,\-./:;<=>?@\[\]\\^_`{|}~])/,link:We,nolink:Ke,punctuation:qe,reflink:Ye,reflinkSearch:he("reflink|nolink(?!\\()","g").replace("reflink",Ye).replace("nolink",Ke).getRegex(),tag:Xe,text:/^(`+|[^`])(?:(?= {2,}\n)|[\s\S]*?(?:(?=[\\<!\[`*_]|\b_|$)|[^ ](?= {2,}\n)))/,url:pe},Ve={...Je,link:he(/^!?\[(label)\]\((.*?)\)/).replace("label",Fe).getRegex(),reflink:he(/^!?\[(label)\]\s*\[([^\]]*)\]/).replace("label",Fe).getRegex()},et={...Je,emStrongRDelimAst:Ne,emStrongLDelim:Me,url:he(/^((?:ftp|https?):\/\/|www\.)(?:[a-zA-Z0-9\-]+\.?)+[^\s<]*|^email/,"i").replace("email",/[A-Za-z0-9._+-]+(@)[a-zA-Z0-9-_]+(?:\.[a-zA-Z0-9-_]*[a-zA-Z0-9])+(?![-_])/).getRegex(),_backpedal:/(?:[^?!.,:;*_'"~()&]+|\([^)]*\)|&(?![a-zA-Z0-9]+;$)|[?!.,:;*_'"~)]+(?!$))+/,del:/^(~~?)(?=[^\s~])((?:\\.|[^\\])*?(?:\\.|[^\s~\\]))\1(?=[^~]|$)/,text:/^([`~]+|[^`~])(?:(?= {2,}\n)|(?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)|[\s\S]*?(?:(?=[\\<!\[`*~_]|\b_|https?:\/\/|ftp:\/\/|www\.|$)|[^ ](?= {2,}\n)|[^a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-](?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)))/},tt={...et,br:he(Le).replace("{2,}","*").getRegex(),text:he(et.text).replace("\\b_","\\b_| {2,}\\n").replace(/\{2,\}/g,"*").getRegex()},nt={normal:Te,gfm:ze,pedantic:Ae},rt={normal:Je,gfm:et,breaks:tt,pedantic:Ve},st={"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"},it=e=>st[e];function ot(e,t){if(t){if(ge.escapeTest.test(e))return e.replace(ge.escapeReplace,it)}else if(ge.escapeTestNoEncode.test(e))return e.replace(ge.escapeReplaceNoEncode,it);return e}function lt(e){try{e=encodeURI(e).replace(ge.percentDecode,"%")}catch{return null}return e}function at(e,t){const n=e.replace(ge.findPipe,((e,t,n)=>{let r=!1,s=t;for(;--s>=0&&"\\"===n[s];)r=!r;return r?"|":" |"})).split(ge.splitPipe);let r=0;if(n[0].trim()||n.shift(),n.length>0&&!n.at(-1)?.trim()&&n.pop(),t)if(n.length>t)n.splice(t);else for(;n.length<t;)n.push("");for(;r<n.length;r++)n[r]=n[r].trim().replace(ge.slashPipe,"|");return n}function ct(e,t,n){const r=e.length;if(0===r)return"";let s=0;for(;s<r;){const i=e.charAt(r-s-1);if(i!==t||n){if(i===t||!n)break;s++}else s++}return e.slice(0,r-s)}function ut(e,t,n,r,s){const i=t.href,o=t.title||null,l=e[1].replace(s.other.outputLinkReplace,"$1");r.state.inLink=!0;const a={type:"!"===e[0].charAt(0)?"image":"link",raw:n,href:i,title:o,text:l,tokens:r.inlineTokens(l)};return r.state.inLink=!1,a}var pt=class{options;rules;lexer;constructor(e){this.options=e||ce}space(e){const t=this.rules.block.newline.exec(e);if(t&&t[0].length>0)return{type:"space",raw:t[0]}}code(e){const t=this.rules.block.code.exec(e);if(t){const e=t[0].replace(this.rules.other.codeRemoveIndent,"");return{type:"code",raw:t[0],codeBlockStyle:"indented",text:this.options.pedantic?e:ct(e,"\n")}}}fences(e){const t=this.rules.block.fences.exec(e);if(t){const e=t[0],n=function(e,t,n){const r=e.match(n.other.indentCodeCompensation);if(null===r)return t;const s=r[1];return t.split("\n").map((e=>{const t=e.match(n.other.beginningSpace);if(null===t)return e;const[r]=t;return r.length>=s.length?e.slice(s.length):e})).join("\n")}(e,t[3]||"",this.rules);return{type:"code",raw:e,lang:t[2]?t[2].trim().replace(this.rules.inline.anyPunctuation,"$1"):t[2],text:n}}}heading(e){const t=this.rules.block.heading.exec(e);if(t){let e=t[2].trim();if(this.rules.other.endingHash.test(e)){const t=ct(e,"#");this.options.pedantic?e=t.trim():t&&!this.rules.other.endingSpaceChar.test(t)||(e=t.trim())}return{type:"heading",raw:t[0],depth:t[1].length,text:e,tokens:this.lexer.inline(e)}}}hr(e){const t=this.rules.block.hr.exec(e);if(t)return{type:"hr",raw:ct(t[0],"\n")}}blockquote(e){const t=this.rules.block.blockquote.exec(e);if(t){let e=ct(t[0],"\n").split("\n"),n="",r="";const s=[];for(;e.length>0;){let t=!1;const i=[];let o;for(o=0;o<e.length;o++)if(this.rules.other.blockquoteStart.test(e[o]))i.push(e[o]),t=!0;else{if(t)break;i.push(e[o])}e=e.slice(o);const l=i.join("\n"),a=l.replace(this.rules.other.blockquoteSetextReplace,"\n    $1").replace(this.rules.other.blockquoteSetextReplace2,"");n=n?`${n}\n${l}`:l,r=r?`${r}\n${a}`:a;const c=this.lexer.state.top;if(this.lexer.state.top=!0,this.lexer.blockTokens(a,s,!0),this.lexer.state.top=c,0===e.length)break;const u=s.at(-1);if("code"===u?.type)break;if("blockquote"===u?.type){const t=u,i=t.raw+"\n"+e.join("\n"),o=this.blockquote(i);s[s.length-1]=o,n=n.substring(0,n.length-t.raw.length)+o.raw,r=r.substring(0,r.length-t.text.length)+o.text;break}if("list"!==u?.type);else{const t=u,i=t.raw+"\n"+e.join("\n"),o=this.list(i);s[s.length-1]=o,n=n.substring(0,n.length-u.raw.length)+o.raw,r=r.substring(0,r.length-t.raw.length)+o.raw,e=i.substring(s.at(-1).raw.length).split("\n")}}return{type:"blockquote",raw:n,tokens:s,text:r}}}list(e){let t=this.rules.block.list.exec(e);if(t){let n=t[1].trim();const r=n.length>1,s={type:"list",raw:"",ordered:r,start:r?+n.slice(0,-1):"",loose:!1,items:[]};n=r?`\\d{1,9}\\${n.slice(-1)}`:`\\${n}`,this.options.pedantic&&(n=r?n:"[*+-]");const i=this.rules.other.listItemRegex(n);let o=!1;for(;e;){let n=!1,r="",l="";if(!(t=i.exec(e)))break;if(this.rules.block.hr.test(e))break;r=t[0],e=e.substring(r.length);let a=t[2].split("\n",1)[0].replace(this.rules.other.listReplaceTabs,(e=>" ".repeat(3*e.length))),c=e.split("\n",1)[0],u=!a.trim(),p=0;if(this.options.pedantic?(p=2,l=a.trimStart()):u?p=t[1].length+1:(p=t[2].search(this.rules.other.nonSpaceChar),p=p>4?1:p,l=a.slice(p),p+=t[1].length),u&&this.rules.other.blankLine.test(c)&&(r+=c+"\n",e=e.substring(c.length+1),n=!0),!n){const t=this.rules.other.nextBulletRegex(p),n=this.rules.other.hrRegex(p),s=this.rules.other.fencesBeginRegex(p),i=this.rules.other.headingBeginRegex(p),o=this.rules.other.htmlBeginRegex(p);for(;e;){const h=e.split("\n",1)[0];let g;if(c=h,this.options.pedantic?(c=c.replace(this.rules.other.listReplaceNesting,"  "),g=c):g=c.replace(this.rules.other.tabCharGlobal,"    "),s.test(c))break;if(i.test(c))break;if(o.test(c))break;if(t.test(c))break;if(n.test(c))break;if(g.search(this.rules.other.nonSpaceChar)>=p||!c.trim())l+="\n"+g.slice(p);else{if(u)break;if(a.replace(this.rules.other.tabCharGlobal,"    ").search(this.rules.other.nonSpaceChar)>=4)break;if(s.test(a))break;if(i.test(a))break;if(n.test(a))break;l+="\n"+c}u||c.trim()||(u=!0),r+=h+"\n",e=e.substring(h.length+1),a=g.slice(p)}}s.loose||(o?s.loose=!0:this.rules.other.doubleBlankLine.test(r)&&(o=!0));let h,g=null;this.options.gfm&&(g=this.rules.other.listIsTask.exec(l),g&&(h="[ ] "!==g[0],l=l.replace(this.rules.other.listReplaceTask,""))),s.items.push({type:"list_item",raw:r,task:!!g,checked:h,loose:!1,text:l,tokens:[]}),s.raw+=r}const l=s.items.at(-1);if(!l)return;l.raw=l.raw.trimEnd(),l.text=l.text.trimEnd(),s.raw=s.raw.trimEnd();for(let e=0;e<s.items.length;e++)if(this.lexer.state.top=!1,s.items[e].tokens=this.lexer.blockTokens(s.items[e].text,[]),!s.loose){const t=s.items[e].tokens.filter((e=>"space"===e.type)),n=t.length>0&&t.some((e=>this.rules.other.anyLine.test(e.raw)));s.loose=n}if(s.loose)for(let e=0;e<s.items.length;e++)s.items[e].loose=!0;return s}}html(e){const t=this.rules.block.html.exec(e);if(t){return{type:"html",block:!0,raw:t[0],pre:"pre"===t[1]||"script"===t[1]||"style"===t[1],text:t[0]}}}def(e){const t=this.rules.block.def.exec(e);if(t){const e=t[1].toLowerCase().replace(this.rules.other.multipleSpaceGlobal," "),n=t[2]?t[2].replace(this.rules.other.hrefBrackets,"$1").replace(this.rules.inline.anyPunctuation,"$1"):"",r=t[3]?t[3].substring(1,t[3].length-1).replace(this.rules.inline.anyPunctuation,"$1"):t[3];return{type:"def",tag:e,raw:t[0],href:n,title:r}}}table(e){const t=this.rules.block.table.exec(e);if(!t)return;if(!this.rules.other.tableDelimiter.test(t[2]))return;const n=at(t[1]),r=t[2].replace(this.rules.other.tableAlignChars,"").split("|"),s=t[3]?.trim()?t[3].replace(this.rules.other.tableRowBlankLine,"").split("\n"):[],i={type:"table",raw:t[0],header:[],align:[],rows:[]};if(n.length===r.length){for(const e of r)this.rules.other.tableAlignRight.test(e)?i.align.push("right"):this.rules.other.tableAlignCenter.test(e)?i.align.push("center"):this.rules.other.tableAlignLeft.test(e)?i.align.push("left"):i.align.push(null);for(let e=0;e<n.length;e++)i.header.push({text:n[e],tokens:this.lexer.inline(n[e]),header:!0,align:i.align[e]});for(const e of s)i.rows.push(at(e,i.header.length).map(((e,t)=>({text:e,tokens:this.lexer.inline(e),header:!1,align:i.align[t]}))));return i}}lheading(e){const t=this.rules.block.lheading.exec(e);if(t)return{type:"heading",raw:t[0],depth:"="===t[2].charAt(0)?1:2,text:t[1],tokens:this.lexer.inline(t[1])}}paragraph(e){const t=this.rules.block.paragraph.exec(e);if(t){const e="\n"===t[1].charAt(t[1].length-1)?t[1].slice(0,-1):t[1];return{type:"paragraph",raw:t[0],text:e,tokens:this.lexer.inline(e)}}}text(e){const t=this.rules.block.text.exec(e);if(t)return{type:"text",raw:t[0],text:t[0],tokens:this.lexer.inline(t[0])}}escape(e){const t=this.rules.inline.escape.exec(e);if(t)return{type:"escape",raw:t[0],text:t[1]}}tag(e){const t=this.rules.inline.tag.exec(e);if(t)return!this.lexer.state.inLink&&this.rules.other.startATag.test(t[0])?this.lexer.state.inLink=!0:this.lexer.state.inLink&&this.rules.other.endATag.test(t[0])&&(this.lexer.state.inLink=!1),!this.lexer.state.inRawBlock&&this.rules.other.startPreScriptTag.test(t[0])?this.lexer.state.inRawBlock=!0:this.lexer.state.inRawBlock&&this.rules.other.endPreScriptTag.test(t[0])&&(this.lexer.state.inRawBlock=!1),{type:"html",raw:t[0],inLink:this.lexer.state.inLink,inRawBlock:this.lexer.state.inRawBlock,block:!1,text:t[0]}}link(e){const t=this.rules.inline.link.exec(e);if(t){const e=t[2].trim();if(!this.options.pedantic&&this.rules.other.startAngleBracket.test(e)){if(!this.rules.other.endAngleBracket.test(e))return;const t=ct(e.slice(0,-1),"\\");if((e.length-t.length)%2==0)return}else{const e=function(e,t){if(-1===e.indexOf(t[1]))return-1;let n=0;for(let r=0;r<e.length;r++)if("\\"===e[r])r++;else if(e[r]===t[0])n++;else if(e[r]===t[1]&&(n--,n<0))return r;return n>0?-2:-1}(t[2],"()");if(-2===e)return;if(e>-1){const n=(0===t[0].indexOf("!")?5:4)+t[1].length+e;t[2]=t[2].substring(0,e),t[0]=t[0].substring(0,n).trim(),t[3]=""}}let n=t[2],r="";if(this.options.pedantic){const e=this.rules.other.pedanticHrefTitle.exec(n);e&&(n=e[1],r=e[3])}else r=t[3]?t[3].slice(1,-1):"";return n=n.trim(),this.rules.other.startAngleBracket.test(n)&&(n=this.options.pedantic&&!this.rules.other.endAngleBracket.test(e)?n.slice(1):n.slice(1,-1)),ut(t,{href:n?n.replace(this.rules.inline.anyPunctuation,"$1"):n,title:r?r.replace(this.rules.inline.anyPunctuation,"$1"):r},t[0],this.lexer,this.rules)}}reflink(e,t){let n;if((n=this.rules.inline.reflink.exec(e))||(n=this.rules.inline.nolink.exec(e))){const e=t[(n[2]||n[1]).replace(this.rules.other.multipleSpaceGlobal," ").toLowerCase()];if(!e){const e=n[0].charAt(0);return{type:"text",raw:e,text:e}}return ut(n,e,n[0],this.lexer,this.rules)}}emStrong(e,t,n=""){let r=this.rules.inline.emStrongLDelim.exec(e);if(!r)return;if(r[3]&&n.match(this.rules.other.unicodeAlphaNumeric))return;if(!(r[1]||r[2]||"")||!n||this.rules.inline.punctuation.exec(n)){const n=[...r[0]].length-1;let s,i,o=n,l=0;const a="*"===r[0][0]?this.rules.inline.emStrongRDelimAst:this.rules.inline.emStrongRDelimUnd;for(a.lastIndex=0,t=t.slice(-1*e.length+n);null!=(r=a.exec(t));){if(s=r[1]||r[2]||r[3]||r[4]||r[5]||r[6],!s)continue;if(i=[...s].length,r[3]||r[4]){o+=i;continue}if((r[5]||r[6])&&n%3&&!((n+i)%3)){l+=i;continue}if(o-=i,o>0)continue;i=Math.min(i,i+o+l);const t=[...r[0]][0].length,a=e.slice(0,n+r.index+t+i);if(Math.min(n,i)%2){const e=a.slice(1,-1);return{type:"em",raw:a,text:e,tokens:this.lexer.inlineTokens(e)}}const c=a.slice(2,-2);return{type:"strong",raw:a,text:c,tokens:this.lexer.inlineTokens(c)}}}}codespan(e){const t=this.rules.inline.code.exec(e);if(t){let e=t[2].replace(this.rules.other.newLineCharGlobal," ");const n=this.rules.other.nonSpaceChar.test(e),r=this.rules.other.startingSpaceChar.test(e)&&this.rules.other.endingSpaceChar.test(e);return n&&r&&(e=e.substring(1,e.length-1)),{type:"codespan",raw:t[0],text:e}}}br(e){const t=this.rules.inline.br.exec(e);if(t)return{type:"br",raw:t[0]}}del(e){const t=this.rules.inline.del.exec(e);if(t)return{type:"del",raw:t[0],text:t[2],tokens:this.lexer.inlineTokens(t[2])}}autolink(e){const t=this.rules.inline.autolink.exec(e);if(t){let e,n;return"@"===t[2]?(e=t[1],n="mailto:"+e):(e=t[1],n=e),{type:"link",raw:t[0],text:e,href:n,tokens:[{type:"text",raw:e,text:e}]}}}url(e){let t;if(t=this.rules.inline.url.exec(e)){let e,n;if("@"===t[2])e=t[0],n="mailto:"+e;else{let r;do{r=t[0],t[0]=this.rules.inline._backpedal.exec(t[0])?.[0]??""}while(r!==t[0]);e=t[0],n="www."===t[1]?"http://"+t[0]:t[0]}return{type:"link",raw:t[0],text:e,href:n,tokens:[{type:"text",raw:e,text:e}]}}}inlineText(e){const t=this.rules.inline.text.exec(e);if(t){const e=this.lexer.state.inRawBlock;return{type:"text",raw:t[0],text:t[0],escaped:e}}}},ht=class e{tokens;options;state;tokenizer;inlineQueue;constructor(e){this.tokens=[],this.tokens.links=Object.create(null),this.options=e||ce,this.options.tokenizer=this.options.tokenizer||new pt,this.tokenizer=this.options.tokenizer,this.tokenizer.options=this.options,this.tokenizer.lexer=this,this.inlineQueue=[],this.state={inLink:!1,inRawBlock:!1,top:!0};const t={other:ge,block:nt.normal,inline:rt.normal};this.options.pedantic?(t.block=nt.pedantic,t.inline=rt.pedantic):this.options.gfm&&(t.block=nt.gfm,this.options.breaks?t.inline=rt.breaks:t.inline=rt.gfm),this.tokenizer.rules=t}static get rules(){return{block:nt,inline:rt}}static lex(t,n){return new e(n).lex(t)}static lexInline(t,n){return new e(n).inlineTokens(t)}lex(e){e=e.replace(ge.carriageReturn,"\n"),this.blockTokens(e,this.tokens);for(let e=0;e<this.inlineQueue.length;e++){const t=this.inlineQueue[e];this.inlineTokens(t.src,t.tokens)}return this.inlineQueue=[],this.tokens}blockTokens(e,t=[],n=!1){for(this.options.pedantic&&(e=e.replace(ge.tabCharGlobal,"    ").replace(ge.spaceLine,""));e;){let r;if(this.options.extensions?.block?.some((n=>!!(r=n.call({lexer:this},e,t))&&(e=e.substring(r.raw.length),t.push(r),!0))))continue;if(r=this.tokenizer.space(e)){e=e.substring(r.raw.length);const n=t.at(-1);1===r.raw.length&&void 0!==n?n.raw+="\n":t.push(r);continue}if(r=this.tokenizer.code(e)){e=e.substring(r.raw.length);const n=t.at(-1);"paragraph"===n?.type||"text"===n?.type?(n.raw+="\n"+r.raw,n.text+="\n"+r.text,this.inlineQueue.at(-1).src=n.text):t.push(r);continue}if(r=this.tokenizer.fences(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.heading(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.hr(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.blockquote(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.list(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.html(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.def(e)){e=e.substring(r.raw.length);const n=t.at(-1);"paragraph"===n?.type||"text"===n?.type?(n.raw+="\n"+r.raw,n.text+="\n"+r.raw,this.inlineQueue.at(-1).src=n.text):this.tokens.links[r.tag]||(this.tokens.links[r.tag]={href:r.href,title:r.title});continue}if(r=this.tokenizer.table(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.lheading(e)){e=e.substring(r.raw.length),t.push(r);continue}let s=e;if(this.options.extensions?.startBlock){let t=1/0;const n=e.slice(1);let r;this.options.extensions.startBlock.forEach((e=>{r=e.call({lexer:this},n),"number"==typeof r&&r>=0&&(t=Math.min(t,r))})),t<1/0&&t>=0&&(s=e.substring(0,t+1))}if(this.state.top&&(r=this.tokenizer.paragraph(s))){const i=t.at(-1);n&&"paragraph"===i?.type?(i.raw+="\n"+r.raw,i.text+="\n"+r.text,this.inlineQueue.pop(),this.inlineQueue.at(-1).src=i.text):t.push(r),n=s.length!==e.length,e=e.substring(r.raw.length)}else if(r=this.tokenizer.text(e)){e=e.substring(r.raw.length);const n=t.at(-1);"text"===n?.type?(n.raw+="\n"+r.raw,n.text+="\n"+r.text,this.inlineQueue.pop(),this.inlineQueue.at(-1).src=n.text):t.push(r)}else if(e){const t="Infinite loop on byte: "+e.charCodeAt(0);if(this.options.silent){console.error(t);break}throw new Error(t)}}return this.state.top=!0,t}inline(e,t=[]){return this.inlineQueue.push({src:e,tokens:t}),t}inlineTokens(e,t=[]){let n=e,r=null;if(this.tokens.links){const e=Object.keys(this.tokens.links);if(e.length>0)for(;null!=(r=this.tokenizer.rules.inline.reflinkSearch.exec(n));)e.includes(r[0].slice(r[0].lastIndexOf("[")+1,-1))&&(n=n.slice(0,r.index)+"["+"a".repeat(r[0].length-2)+"]"+n.slice(this.tokenizer.rules.inline.reflinkSearch.lastIndex))}for(;null!=(r=this.tokenizer.rules.inline.anyPunctuation.exec(n));)n=n.slice(0,r.index)+"++"+n.slice(this.tokenizer.rules.inline.anyPunctuation.lastIndex);for(;null!=(r=this.tokenizer.rules.inline.blockSkip.exec(n));)n=n.slice(0,r.index)+"["+"a".repeat(r[0].length-2)+"]"+n.slice(this.tokenizer.rules.inline.blockSkip.lastIndex);let s=!1,i="";for(;e;){let r;if(s||(i=""),s=!1,this.options.extensions?.inline?.some((n=>!!(r=n.call({lexer:this},e,t))&&(e=e.substring(r.raw.length),t.push(r),!0))))continue;if(r=this.tokenizer.escape(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.tag(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.link(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.reflink(e,this.tokens.links)){e=e.substring(r.raw.length);const n=t.at(-1);"text"===r.type&&"text"===n?.type?(n.raw+=r.raw,n.text+=r.text):t.push(r);continue}if(r=this.tokenizer.emStrong(e,n,i)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.codespan(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.br(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.del(e)){e=e.substring(r.raw.length),t.push(r);continue}if(r=this.tokenizer.autolink(e)){e=e.substring(r.raw.length),t.push(r);continue}if(!this.state.inLink&&(r=this.tokenizer.url(e))){e=e.substring(r.raw.length),t.push(r);continue}let o=e;if(this.options.extensions?.startInline){let t=1/0;const n=e.slice(1);let r;this.options.extensions.startInline.forEach((e=>{r=e.call({lexer:this},n),"number"==typeof r&&r>=0&&(t=Math.min(t,r))})),t<1/0&&t>=0&&(o=e.substring(0,t+1))}if(r=this.tokenizer.inlineText(o)){e=e.substring(r.raw.length),"_"!==r.raw.slice(-1)&&(i=r.raw.slice(-1)),s=!0;const n=t.at(-1);"text"===n?.type?(n.raw+=r.raw,n.text+=r.text):t.push(r)}else if(e){const t="Infinite loop on byte: "+e.charCodeAt(0);if(this.options.silent){console.error(t);break}throw new Error(t)}}return t}},gt=class{options;parser;constructor(e){this.options=e||ce}space(e){return""}code({text:e,lang:t,escaped:n}){const r=(t||"").match(ge.notSpaceStart)?.[0],s=e.replace(ge.endingNewline,"")+"\n";return r?'<pre><code class="language-'+ot(r)+'">'+(n?s:ot(s,!0))+"</code></pre>\n":"<pre><code>"+(n?s:ot(s,!0))+"</code></pre>\n"}blockquote({tokens:e}){return`<blockquote>\n${this.parser.parse(e)}</blockquote>\n`}html({text:e}){return e}heading({tokens:e,depth:t}){return`<h${t}>${this.parser.parseInline(e)}</h${t}>\n`}hr(e){return"<hr>\n"}list(e){const t=e.ordered,n=e.start;let r="";for(let t=0;t<e.items.length;t++){const n=e.items[t];r+=this.listitem(n)}const s=t?"ol":"ul";return"<"+s+(t&&1!==n?' start="'+n+'"':"")+">\n"+r+"</"+s+">\n"}listitem(e){let t="";if(e.task){const n=this.checkbox({checked:!!e.checked});e.loose?"paragraph"===e.tokens[0]?.type?(e.tokens[0].text=n+" "+e.tokens[0].text,e.tokens[0].tokens&&e.tokens[0].tokens.length>0&&"text"===e.tokens[0].tokens[0].type&&(e.tokens[0].tokens[0].text=n+" "+ot(e.tokens[0].tokens[0].text),e.tokens[0].tokens[0].escaped=!0)):e.tokens.unshift({type:"text",raw:n+" ",text:n+" ",escaped:!0}):t+=n+" "}return t+=this.parser.parse(e.tokens,!!e.loose),`<li>${t}</li>\n`}checkbox({checked:e}){return"<input "+(e?'checked="" ':"")+'disabled="" type="checkbox">'}paragraph({tokens:e}){return`<p>${this.parser.parseInline(e)}</p>\n`}table(e){let t="",n="";for(let t=0;t<e.header.length;t++)n+=this.tablecell(e.header[t]);t+=this.tablerow({text:n});let r="";for(let t=0;t<e.rows.length;t++){const s=e.rows[t];n="";for(let e=0;e<s.length;e++)n+=this.tablecell(s[e]);r+=this.tablerow({text:n})}return r&&(r=`<tbody>${r}</tbody>`),"<table>\n<thead>\n"+t+"</thead>\n"+r+"</table>\n"}tablerow({text:e}){return`<tr>\n${e}</tr>\n`}tablecell(e){const t=this.parser.parseInline(e.tokens),n=e.header?"th":"td";return(e.align?`<${n} align="${e.align}">`:`<${n}>`)+t+`</${n}>\n`}strong({tokens:e}){return`<strong>${this.parser.parseInline(e)}</strong>`}em({tokens:e}){return`<em>${this.parser.parseInline(e)}</em>`}codespan({text:e}){return`<code>${ot(e,!0)}</code>`}br(e){return"<br>"}del({tokens:e}){return`<del>${this.parser.parseInline(e)}</del>`}link({href:e,title:t,tokens:n}){const r=this.parser.parseInline(n),s=lt(e);if(null===s)return r;let i='<a href="'+(e=s)+'"';return t&&(i+=' title="'+ot(t)+'"'),i+=">"+r+"</a>",i}image({href:e,title:t,text:n,tokens:r}){r&&(n=this.parser.parseInline(r,this.parser.textRenderer));const s=lt(e);if(null===s)return ot(n);let i=`<img src="${e=s}" alt="${n}"`;return t&&(i+=` title="${ot(t)}"`),i+=">",i}text(e){return"tokens"in e&&e.tokens?this.parser.parseInline(e.tokens):"escaped"in e&&e.escaped?e.text:ot(e.text)}},dt=class{strong({text:e}){return e}em({text:e}){return e}codespan({text:e}){return e}del({text:e}){return e}html({text:e}){return e}text({text:e}){return e}link({text:e}){return""+e}image({text:e}){return""+e}br(){return""}},ft=class e{options;renderer;textRenderer;constructor(e){this.options=e||ce,this.options.renderer=this.options.renderer||new gt,this.renderer=this.options.renderer,this.renderer.options=this.options,this.renderer.parser=this,this.textRenderer=new dt}static parse(t,n){return new e(n).parse(t)}static parseInline(t,n){return new e(n).parseInline(t)}parse(e,t=!0){let n="";for(let r=0;r<e.length;r++){const s=e[r];if(this.options.extensions?.renderers?.[s.type]){const e=s,t=this.options.extensions.renderers[e.type].call({parser:this},e);if(!1!==t||!["space","hr","heading","code","table","blockquote","list","html","paragraph","text"].includes(e.type)){n+=t||"";continue}}const i=s;switch(i.type){case"space":n+=this.renderer.space(i);continue;case"hr":n+=this.renderer.hr(i);continue;case"heading":n+=this.renderer.heading(i);continue;case"code":n+=this.renderer.code(i);continue;case"table":n+=this.renderer.table(i);continue;case"blockquote":n+=this.renderer.blockquote(i);continue;case"list":n+=this.renderer.list(i);continue;case"html":n+=this.renderer.html(i);continue;case"paragraph":n+=this.renderer.paragraph(i);continue;case"text":{let s=i,o=this.renderer.text(s);for(;r+1<e.length&&"text"===e[r+1].type;)s=e[++r],o+="\n"+this.renderer.text(s);n+=t?this.renderer.paragraph({type:"paragraph",raw:o,text:o,tokens:[{type:"text",raw:o,text:o,escaped:!0}]}):o;continue}default:{const e='Token with "'+i.type+'" type was not found.';if(this.options.silent)return console.error(e),"";throw new Error(e)}}}return n}parseInline(e,t=this.renderer){let n="";for(let r=0;r<e.length;r++){const s=e[r];if(this.options.extensions?.renderers?.[s.type]){const e=this.options.extensions.renderers[s.type].call({parser:this},s);if(!1!==e||!["escape","html","link","image","strong","em","codespan","br","del","text"].includes(s.type)){n+=e||"";continue}}const i=s;switch(i.type){case"escape":case"text":n+=t.text(i);break;case"html":n+=t.html(i);break;case"link":n+=t.link(i);break;case"image":n+=t.image(i);break;case"strong":n+=t.strong(i);break;case"em":n+=t.em(i);break;case"codespan":n+=t.codespan(i);break;case"br":n+=t.br(i);break;case"del":n+=t.del(i);break;default:{const e='Token with "'+i.type+'" type was not found.';if(this.options.silent)return console.error(e),"";throw new Error(e)}}}return n}},kt=class{options;block;constructor(e){this.options=e||ce}static passThroughHooks=new Set(["preprocess","postprocess","processAllTokens"]);preprocess(e){return e}postprocess(e){return e}processAllTokens(e){return e}provideLexer(){return this.block?ht.lex:ht.lexInline}provideParser(){return this.block?ft.parse:ft.parseInline}},bt=new class{defaults={async:!1,breaks:!1,extensions:null,gfm:!0,hooks:null,pedantic:!1,renderer:null,silent:!1,tokenizer:null,walkTokens:null};options=this.setOptions;parse=this.parseMarkdown(!0);parseInline=this.parseMarkdown(!1);Parser=ft;Renderer=gt;TextRenderer=dt;Lexer=ht;Tokenizer=pt;Hooks=kt;constructor(...e){this.use(...e)}walkTokens(e,t){let n=[];for(const r of e)switch(n=n.concat(t.call(this,r)),r.type){case"table":{const e=r;for(const r of e.header)n=n.concat(this.walkTokens(r.tokens,t));for(const r of e.rows)for(const e of r)n=n.concat(this.walkTokens(e.tokens,t));break}case"list":{const e=r;n=n.concat(this.walkTokens(e.items,t));break}default:{const e=r;this.defaults.extensions?.childTokens?.[e.type]?this.defaults.extensions.childTokens[e.type].forEach((r=>{const s=e[r].flat(1/0);n=n.concat(this.walkTokens(s,t))})):e.tokens&&(n=n.concat(this.walkTokens(e.tokens,t)))}}return n}use(...e){const t=this.defaults.extensions||{renderers:{},childTokens:{}};return e.forEach((e=>{const n={...e};if(n.async=this.defaults.async||n.async||!1,e.extensions&&(e.extensions.forEach((e=>{if(!e.name)throw new Error("extension name required");if("renderer"in e){const n=t.renderers[e.name];t.renderers[e.name]=n?function(...t){let r=e.renderer.apply(this,t);return!1===r&&(r=n.apply(this,t)),r}:e.renderer}if("tokenizer"in e){if(!e.level||"block"!==e.level&&"inline"!==e.level)throw new Error("extension level must be 'block' or 'inline'");const n=t[e.level];n?n.unshift(e.tokenizer):t[e.level]=[e.tokenizer],e.start&&("block"===e.level?t.startBlock?t.startBlock.push(e.start):t.startBlock=[e.start]:"inline"===e.level&&(t.startInline?t.startInline.push(e.start):t.startInline=[e.start]))}"childTokens"in e&&e.childTokens&&(t.childTokens[e.name]=e.childTokens)})),n.extensions=t),e.renderer){const t=this.defaults.renderer||new gt(this.defaults);for(const n in e.renderer){if(!(n in t))throw new Error(`renderer '${n}' does not exist`);if(["options","parser"].includes(n))continue;const r=n,s=e.renderer[r],i=t[r];t[r]=(...e)=>{let n=s.apply(t,e);return!1===n&&(n=i.apply(t,e)),n||""}}n.renderer=t}if(e.tokenizer){const t=this.defaults.tokenizer||new pt(this.defaults);for(const n in e.tokenizer){if(!(n in t))throw new Error(`tokenizer '${n}' does not exist`);if(["options","rules","lexer"].includes(n))continue;const r=n,s=e.tokenizer[r],i=t[r];t[r]=(...e)=>{let n=s.apply(t,e);return!1===n&&(n=i.apply(t,e)),n}}n.tokenizer=t}if(e.hooks){const t=this.defaults.hooks||new kt;for(const n in e.hooks){if(!(n in t))throw new Error(`hook '${n}' does not exist`);if(["options","block"].includes(n))continue;const r=n,s=e.hooks[r],i=t[r];kt.passThroughHooks.has(n)?t[r]=e=>{if(this.defaults.async)return Promise.resolve(s.call(t,e)).then((e=>i.call(t,e)));const n=s.call(t,e);return i.call(t,n)}:t[r]=(...e)=>{let n=s.apply(t,e);return!1===n&&(n=i.apply(t,e)),n}}n.hooks=t}if(e.walkTokens){const t=this.defaults.walkTokens,r=e.walkTokens;n.walkTokens=function(e){let n=[];return n.push(r.call(this,e)),t&&(n=n.concat(t.call(this,e))),n}}this.defaults={...this.defaults,...n}})),this}setOptions(e){return this.defaults={...this.defaults,...e},this}lexer(e,t){return ht.lex(e,t??this.defaults)}parser(e,t){return ft.parse(e,t??this.defaults)}parseMarkdown(e){return(t,n)=>{const r={...n},s={...this.defaults,...r},i=this.onError(!!s.silent,!!s.async);if(!0===this.defaults.async&&!1===r.async)return i(new Error("marked(): The async option was set to true by an extension. Remove async: false from the parse options object to return a Promise."));if(null==t)return i(new Error("marked(): input parameter is undefined or null"));if("string"!=typeof t)return i(new Error("marked(): input parameter is of type "+Object.prototype.toString.call(t)+", string expected"));s.hooks&&(s.hooks.options=s,s.hooks.block=e);const o=s.hooks?s.hooks.provideLexer():e?ht.lex:ht.lexInline,l=s.hooks?s.hooks.provideParser():e?ft.parse:ft.parseInline;if(s.async)return Promise.resolve(s.hooks?s.hooks.preprocess(t):t).then((e=>o(e,s))).then((e=>s.hooks?s.hooks.processAllTokens(e):e)).then((e=>s.walkTokens?Promise.all(this.walkTokens(e,s.walkTokens)).then((()=>e)):e)).then((e=>l(e,s))).then((e=>s.hooks?s.hooks.postprocess(e):e)).catch(i);try{s.hooks&&(t=s.hooks.preprocess(t));let e=o(t,s);s.hooks&&(e=s.hooks.processAllTokens(e)),s.walkTokens&&this.walkTokens(e,s.walkTokens);let n=l(e,s);return s.hooks&&(n=s.hooks.postprocess(n)),n}catch(e){return i(e)}}}onError(e,t){return n=>{if(n.message+="\nPlease report this to https://github.com/markedjs/marked.",e){const e="<p>An error occurred:</p><pre>"+ot(n.message+"",!0)+"</pre>";return t?Promise.resolve(e):e}if(t)return Promise.reject(n);throw n}}};function mt(e,t){return bt.parse(e,t)}function xt(e){let t;return{c(){t=g("article"),b(t,"class","portfolio-content"),m(t,"home-page","home"===e[0]),m(t,"blog-post","blog-post"===e[0]),m(t,"cv-page","cv"===e[0])},m(n,r){p(n,t,r),t.innerHTML=e[1]},p(e,n){2&n&&(t.innerHTML=e[1]),1&n&&m(t,"home-page","home"===e[0]),1&n&&m(t,"blog-post","blog-post"===e[0]),1&n&&m(t,"cv-page","cv"===e[0])},d(e){e&&h(t)}}}function wt(t){let n;return{c(){n=g("p"),n.textContent="Lorem ipsum dolor sit amet.",b(n,"class","page-error")},m(e,t){p(e,n,t)},p:e,d(e){e&&h(n)}}}function $t(t){let n;return{c(){n=g("div"),b(n,"class","page-loading"),b(n,"aria-label","Loading page")},m(e,t){p(e,n,t)},p:e,d(e){e&&h(n)}}}function yt(t){let n;function r(e,t){return"loading"===e[2]?$t:"error"===e[2]?wt:xt}let s=r(t),i=s(t);return{c(){i.c(),n=k()},m(e,t){i.m(e,t),p(e,n,t)},p(e,[t]){s===(s=r(e))&&i?i.p(e,t):(i.d(1),i=s(e),i&&(i.c(),i.m(n.parentNode,n)))},i:e,o:e,d(e){e&&h(n),i.d(e)}}}function vt(e){return String(e).replace(/[&<>"']/g,(e=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[e])))}function _t(e,t,n){let r,s,{params:i={}}=t,{slug:o=""}=t,{src:l=""}=t,a="",c="loading",u=0;async function p(e,t){const r=++u;n(2,c="loading");try{const s=await fetch(e);if(!s.ok)throw new Error(`Could not load page "${e}" (${s.status})`);const i=new gt;i.image=({href:e,title:t,text:n})=>{const r=t||n||"Lorem ipsum";return`<span class="gallery-item" tabindex="0"><img src="${vt(e||"")}" alt="${vt(n||"Lorem ipsum")}" loading="lazy"><span class="gallery-caption">${vt(r)}</span></span>`};let o=await mt.parse(await s.text(),{renderer:i});if("blog"===t){const e=await fetch("/blog-posts/index.json");if(!e.ok)throw new Error(`Could not load blog index (${e.status})`);const t=await e.json(),n=await Promise.all(t.map((async e=>{const t=await fetch(`/blog-posts/${encodeURIComponent(e)}/blogpost.md`);if(!t.ok)throw new Error(`Could not load blog post "${e}" (${t.status})`);return async function(e,t,n){const r=t.trimStart().split(/\r?\n/),s=r[0].replace(/^#\s+/,"").trim(),i=r.findIndex(((e,t)=>t>0&&e.trim()));if(!r[0].startsWith("# ")||i<0)throw new Error(`Blog post "${e}" needs a heading and date`);const o=r[i].trim().replace(/^\*+|\*+$/g,""),l=r.slice(i+1).join("\n"),a=l.match(/!\[([^\]]*)\]\(([^)]+)\)/),c=l.split(/\n\s*\n/).map((e=>e.trim())).find((e=>e&&!e.startsWith("#")&&!e.startsWith("!["))),u=c?(await mt.parse(c,{renderer:n})).replace("<p>",'<p class="blog-excerpt">').replace(/<\/p>\s*$/,"...</p>"):"",p=`/#/blog/${encodeURIComponent(e)}`,h=a?`<td><a href="${p}"><img src="${vt(a[2])}" alt="${vt(a[1])}"></a></td>`:"";return`<tr>${h}<td${a?"":' colspan="2"'}><h2><a href="${p}">${vt(s)}</a></h2><p class="blog-date">${vt(o)}</p>${u}</td></tr>`}(e,await t.text(),i)})));o+=`<table class="blog-table"><tbody>${n.join("")}</tbody></table>`}r===u&&(n(1,a=o),n(2,c="ready"))}catch(e){console.error(e),r===u&&n(2,c="error")}}return e.$$set=e=>{"params"in e&&n(3,i=e.params),"slug"in e&&n(4,o=e.slug),"src"in e&&n(5,l=e.src)},e.$$.update=()=>{24&e.$$.dirty&&n(0,r=o||i.slug||"home"),33&e.$$.dirty&&n(6,s=l||`/pages/${encodeURIComponent(r)}.md`),65&e.$$.dirty&&p(s,r)},[r,a,c,i,o,l,s]}mt.options=mt.setOptions=function(e){return bt.setOptions(e),mt.defaults=bt.defaults,ue(mt.defaults),mt},mt.getDefaults=ae,mt.defaults=ce,mt.use=function(...e){return bt.use(...e),mt.defaults=bt.defaults,ue(mt.defaults),mt},mt.walkTokens=function(e,t){return bt.walkTokens(e,t)},mt.parseInline=bt.parseInline,mt.Parser=ft,mt.parser=ft.parse,mt.Renderer=gt,mt.TextRenderer=dt,mt.Lexer=ht,mt.lexer=ht.lex,mt.Tokenizer=pt,mt.Hooks=kt,mt.parse=mt,mt.options,mt.setOptions,mt.use,mt.walkTokens,mt.parseInline,ft.parse,ht.lex;class Rt extends F{constructor(e){super(),X(this,e,_t,yt,o,{params:3,slug:4,src:5})}}function St(e){let t,n;return t=new Rt({props:{slug:"blog-post",src:`/blog-posts/${encodeURIComponent(e[0].post||"")}/blogpost.md`}}),{c(){Q(t.$$.fragment)},m(e,r){G(t,e,r),n=!0},p(e,[n]){const r={};1&n&&(r.src=`/blog-posts/${encodeURIComponent(e[0].post||"")}/blogpost.md`),t.$set(r)},i(e){n||(Z(t.$$.fragment,e),n=!0)},o(e){D(t.$$.fragment,e),n=!1},d(e){U(t,e)}}}function Tt(e,t,n){let{params:r={}}=t;return e.$$set=e=>{"params"in e&&n(0,r=e.params)},[r]}const Et={"/":Rt,"/blog/:post":class extends F{constructor(e){super(),X(this,e,Tt,St,o,{params:0})}},"/:slug":Rt};function zt(t){let n,r,s,i,o,l,a,c,d,k,m,x;return{c(){n=g("header"),r=g("button"),s=g("span"),i=f(),o=g("span"),l=f(),a=g("span"),d=f(),k=g("a"),k.innerHTML='<img src="/logo/logo_dark.png" alt=""/> <span>Lena Kahle</span>',b(r,"class","sidebar-toggle"),b(r,"aria-label",c=t[0]?"Collapse navigation":"Expand navigation"),b(r,"aria-expanded",t[0]),b(k,"class","site-brand"),b(k,"href","/#/"),b(n,"class","site-header")},m(e,c){var h,g,f,b;p(e,n,c),u(n,r),u(r,s),u(r,i),u(r,o),u(r,l),u(r,a),u(n,d),u(n,k),m||(h=r,g="click",f=t[1],h.addEventListener(g,f,b),x=()=>h.removeEventListener(g,f,b),m=!0)},p(e,[t]){1&t&&c!==(c=e[0]?"Collapse navigation":"Expand navigation")&&b(r,"aria-label",c),1&t&&b(r,"aria-expanded",e[0])},i:e,o:e,d(e){e&&h(n),m=!1,x()}}}function At(e,t,n){let{sidebarOpen:r=!0}=t;return e.$$set=e=>{"sidebarOpen"in e&&n(0,r=e.sidebarOpen)},[r,()=>n(0,r=!r)]}class Lt extends F{constructor(e){super(),X(this,e,At,zt,o,{sidebarOpen:0})}}function Ct(t){let n;return{c(){n=g("aside"),n.innerHTML='<nav aria-label="Portfolio pages"><a href="/#/studying"><span class="sidebar-role">studying computer science and archaeology</span></a> <a href="/#/reading"><span class="sidebar-role">reading</span></a> <a href="/#/painting"><span class="sidebar-role">painting</span> <span class="sidebar-secondary">&amp; printmaking</span></a> <a href="/#/sewing"><span class="sidebar-role">sewing</span> <span class="sidebar-secondary">&amp; weaving &amp; leatherworking &amp; knitting</span></a> <a href="/#/writing"><span class="sidebar-role">writing</span> <span class="sidebar-secondary">&amp; magazing editing &amp; illustrating &amp; recipe testing</span></a> <a href="/#/crafting"><span class="sidebar-role">other crafting</span> <span class="sidebar-secondary">woodworking &amp; stonecarving</span></a></nav> <div class="sidebar-other"><nav aria-label="Other pages"><a href="/#/cv">cv</a> <a href="/#/blog">blog</a></nav></div>',b(n,"class","site-sidebar")},m(e,t){p(e,n,t)},p:e,i:e,o:e,d(e){e&&h(n)}}}class It extends F{constructor(e){super(),X(this,e,null,Ct,o,{})}}function Pt(e){let t,n,r,s,i=e[4]&&qt(e);return{c(){t=g("img"),r=f(),i&&i.c(),s=k(),c(t.src,n=e[2])||b(t,"src",n),b(t,"alt",e[3])},m(e,n){p(e,t,n),p(e,r,n),i&&i.m(e,n),p(e,s,n)},p(e,r){4&r&&!c(t.src,n=e[2])&&b(t,"src",n),8&r&&b(t,"alt",e[3]),e[4]?i?i.p(e,r):(i=qt(e),i.c(),i.m(s.parentNode,s)):i&&(i.d(1),i=null)},d(e){e&&(h(t),h(r),h(s)),i&&i.d(e)}}}function qt(e){let t,n;return{c(){t=g("p"),n=d(e[4]),b(t,"class","image-lightbox-caption")},m(e,r){p(e,t,r),u(t,n)},p(e,t){16&t&&function(e,t){t=""+t,e.data!==t&&(e.data=t)}(n,e[4])},d(e){e&&h(t)}}}function Bt(e){let t,n,r,s,i,o,l,a,c,d,k,x,w,$,y;function v(t){e[5](t)}let _={};void 0!==e[0]&&(_.sidebarOpen=e[0]),n=new Lt({props:_}),R.push((()=>function(e,t,n){const r=e.$$.props[t];void 0!==r&&(e.$$.bound[r]=n,n(e.$$.ctx[r]))}(n,"sidebarOpen",v))),o=new It({}),c=new le({props:{routes:Et}});let S=e[2]&&Pt(e);return{c(){t=g("div"),Q(n.$$.fragment),s=f(),i=g("div"),Q(o.$$.fragment),l=f(),a=g("main"),Q(c.$$.fragment),d=f(),k=g("dialog"),x=g("form"),x.innerHTML='<button class="image-lightbox-close" aria-label="Close image">×</button>',w=f(),S&&S.c(),b(a,"class","page-area"),b(i,"class","site-body"),m(i,"sidebar-collapsed",!e[0]),m(i,"sidebar-open",e[0]),b(t,"class","site-shell"),b(x,"method","dialog"),b(k,"class","image-lightbox"),b(k,"aria-label",$=e[3]||"Image preview"),m(k,"has-caption",e[4])},m(r,h){p(r,t,h),G(n,t,null),u(t,s),u(t,i),G(o,i,null),u(i,l),u(i,a),G(c,a,null),p(r,d,h),p(r,k,h),u(k,x),u(k,w),S&&S.m(k,null),e[6](k),y=!0},p(e,[t]){const s={};var o;!r&&1&t&&(r=!0,s.sidebarOpen=e[0],o=()=>r=!1,T.push(o)),n.$set(s),(!y||1&t)&&m(i,"sidebar-collapsed",!e[0]),(!y||1&t)&&m(i,"sidebar-open",e[0]),e[2]?S?S.p(e,t):(S=Pt(e),S.c(),S.m(k,null)):S&&(S.d(1),S=null),(!y||8&t&&$!==($=e[3]||"Image preview"))&&b(k,"aria-label",$),(!y||16&t)&&m(k,"has-caption",e[4])},i(e){y||(Z(n.$$.fragment,e),Z(o.$$.fragment,e),Z(c.$$.fragment,e),y=!0)},o(e){D(n.$$.fragment,e),D(o.$$.fragment,e),D(c.$$.fragment,e),y=!1},d(r){r&&(h(t),h(d),h(k)),U(n),U(o),U(c),S&&S.d(),e[6](null)}}}function Ot(e,t,n){let r,s=!0,i="",o="",l="",a=[],c=-1;function u(e){a=Array.from(document.querySelectorAll(".portfolio-content img")).filter((e=>!e.closest("a")));const t=a.indexOf(e);t<0||(p(t),r.open||r.showModal())}function p(e){if(e<0||e>=a.length)return;c=e;const t=a[e];n(2,i=t.currentSrc||t.src),n(3,o=t.alt),n(4,l=t.closest(".gallery-item")?.querySelector(".gallery-caption")?.textContent?.trim()||t.alt)}function h(e){p(c+e)}var g;return g=()=>{const e=window.matchMedia("(max-width: 720px)");let t,i;const o=e=>{if(!(e.target instanceof Element))return;const t=e.target.closest(".gallery-item"),n=t?.querySelector("img")||e.target.closest(".portfolio-content img");n instanceof HTMLImageElement&&!n.closest("a")&&u(n)},l=e=>{if(r.open&&("ArrowLeft"===e.key||"ArrowRight"===e.key))return e.preventDefault(),void h("ArrowRight"===e.key?1:-1);if(r.open)return;if("Enter"!==e.key&&" "!==e.key)return;if(!(e.target instanceof Element))return;const t=e.target.closest(".gallery-item"),n=t?.querySelector("img");n&&!t.closest("a")&&(e.preventDefault(),u(n))},a=e=>{if(!(e.target instanceof HTMLImageElement)||1!==e.changedTouches.length)return;const t=e.changedTouches[0];i={x:t.clientX,y:t.clientY}},c=e=>{if(!i||1!==e.changedTouches.length)return;const t=e.changedTouches[0],n=t.clientX-i.x,r=t.clientY-i.y;i=void 0,Math.abs(n)<50||Math.abs(n)<=Math.abs(r)||h(n<0?1:-1)},p=e=>{e.target===r&&r.close()};n(0,s=!e.matches);const g=se.subscribe((r=>{void 0!==t&&r!==t&&e.matches&&n(0,s=!1),t=r})),d=({matches:e})=>{n(0,s=!e)};return e.addEventListener("change",d),document.addEventListener("click",o),document.addEventListener("keydown",l),r.addEventListener("click",p),r.addEventListener("touchstart",a,{passive:!0}),r.addEventListener("touchend",c,{passive:!0}),()=>{g(),e.removeEventListener("change",d),document.removeEventListener("click",o),document.removeEventListener("keydown",l),r.removeEventListener("click",p),r.removeEventListener("touchstart",a),r.removeEventListener("touchend",c)}},$().$$.on_mount.push(g),[s,r,i,o,l,function(e){s=e,n(0,s)},function(e){R[e?"unshift":"push"]((()=>{r=e,n(1,r)}))}]}return new class extends F{constructor(e){super(),X(this,e,Ot,Bt,o,{})}}({target:document.body})}();
+
+(function(l, r) { if (!l || l.getElementById('livereloadscript')) return; r = l.createElement('script'); r.async = 1; r.src = '//' + (self.location.host || 'localhost').split(':')[0] + ':35729/livereload.js?snipver=1'; r.id = 'livereloadscript'; l.getElementsByTagName('head')[0].appendChild(r) })(self.document);
+var app = (function () {
+	'use strict';
+
+	/** @returns {void} */
+	function noop() {}
+
+	/**
+	 * @template T
+	 * @template S
+	 * @param {T} tar
+	 * @param {S} src
+	 * @returns {T & S}
+	 */
+	function assign(tar, src) {
+		// @ts-ignore
+		for (const k in src) tar[k] = src[k];
+		return /** @type {T & S} */ (tar);
+	}
+
+	/** @returns {void} */
+	function add_location(element, file, line, column, char) {
+		element.__svelte_meta = {
+			loc: { file, line, column, char }
+		};
+	}
+
+	function run(fn) {
+		return fn();
+	}
+
+	function blank_object() {
+		return Object.create(null);
+	}
+
+	/**
+	 * @param {Function[]} fns
+	 * @returns {void}
+	 */
+	function run_all(fns) {
+		fns.forEach(run);
+	}
+
+	/**
+	 * @param {any} thing
+	 * @returns {thing is Function}
+	 */
+	function is_function(thing) {
+		return typeof thing === 'function';
+	}
+
+	/** @returns {boolean} */
+	function safe_not_equal(a, b) {
+		return a != a ? b == b : a !== b || (a && typeof a === 'object') || typeof a === 'function';
+	}
+
+	let src_url_equal_anchor;
+
+	/**
+	 * @param {string} element_src
+	 * @param {string} url
+	 * @returns {boolean}
+	 */
+	function src_url_equal(element_src, url) {
+		if (element_src === url) return true;
+		if (!src_url_equal_anchor) {
+			src_url_equal_anchor = document.createElement('a');
+		}
+		// This is actually faster than doing URL(..).href
+		src_url_equal_anchor.href = url;
+		return element_src === src_url_equal_anchor.href;
+	}
+
+	/** @returns {boolean} */
+	function is_empty(obj) {
+		return Object.keys(obj).length === 0;
+	}
+
+	function subscribe(store, ...callbacks) {
+		if (store == null) {
+			for (const callback of callbacks) {
+				callback(undefined);
+			}
+			return noop;
+		}
+		const unsub = store.subscribe(...callbacks);
+		return unsub.unsubscribe ? () => unsub.unsubscribe() : unsub;
+	}
+
+	/** @type {typeof globalThis} */
+	const globals =
+		typeof window !== 'undefined'
+			? window
+			: typeof globalThis !== 'undefined'
+			? globalThis
+			: // @ts-ignore Node typings have this
+			  global;
+
+	/**
+	 * @param {Node} target
+	 * @param {Node} node
+	 * @returns {void}
+	 */
+	function append(target, node) {
+		target.appendChild(node);
+	}
+
+	/**
+	 * @param {Node} target
+	 * @param {Node} node
+	 * @param {Node} [anchor]
+	 * @returns {void}
+	 */
+	function insert(target, node, anchor) {
+		target.insertBefore(node, anchor || null);
+	}
+
+	/**
+	 * @param {Node} node
+	 * @returns {void}
+	 */
+	function detach(node) {
+		if (node.parentNode) {
+			node.parentNode.removeChild(node);
+		}
+	}
+
+	/**
+	 * @template {keyof HTMLElementTagNameMap} K
+	 * @param {K} name
+	 * @returns {HTMLElementTagNameMap[K]}
+	 */
+	function element(name) {
+		return document.createElement(name);
+	}
+
+	/**
+	 * @param {string} data
+	 * @returns {Text}
+	 */
+	function text(data) {
+		return document.createTextNode(data);
+	}
+
+	/**
+	 * @returns {Text} */
+	function space() {
+		return text(' ');
+	}
+
+	/**
+	 * @returns {Text} */
+	function empty() {
+		return text('');
+	}
+
+	/**
+	 * @param {EventTarget} node
+	 * @param {string} event
+	 * @param {EventListenerOrEventListenerObject} handler
+	 * @param {boolean | AddEventListenerOptions | EventListenerOptions} [options]
+	 * @returns {() => void}
+	 */
+	function listen(node, event, handler, options) {
+		node.addEventListener(event, handler, options);
+		return () => node.removeEventListener(event, handler, options);
+	}
+
+	/**
+	 * @param {Element} node
+	 * @param {string} attribute
+	 * @param {string} [value]
+	 * @returns {void}
+	 */
+	function attr(node, attribute, value) {
+		if (value == null) node.removeAttribute(attribute);
+		else if (node.getAttribute(attribute) !== value) node.setAttribute(attribute, value);
+	}
+
+	/**
+	 * @param {Element} element
+	 * @returns {ChildNode[]}
+	 */
+	function children(element) {
+		return Array.from(element.childNodes);
+	}
+
+	/**
+	 * @returns {void} */
+	function toggle_class(element, name, toggle) {
+		// The `!!` is required because an `undefined` flag means flipping the current state.
+		element.classList.toggle(name, !!toggle);
+	}
+
+	/**
+	 * @template T
+	 * @param {string} type
+	 * @param {T} [detail]
+	 * @param {{ bubbles?: boolean, cancelable?: boolean }} [options]
+	 * @returns {CustomEvent<T>}
+	 */
+	function custom_event(type, detail, { bubbles = false, cancelable = false } = {}) {
+		return new CustomEvent(type, { detail, bubbles, cancelable });
+	}
+
+	/**
+	 * @typedef {Node & {
+	 * 	claim_order?: number;
+	 * 	hydrate_init?: true;
+	 * 	actual_end_child?: NodeEx;
+	 * 	childNodes: NodeListOf<NodeEx>;
+	 * }} NodeEx
+	 */
+
+	/** @typedef {ChildNode & NodeEx} ChildNodeEx */
+
+	/** @typedef {NodeEx & { claim_order: number }} NodeEx2 */
+
+	/**
+	 * @typedef {ChildNodeEx[] & {
+	 * 	claim_info?: {
+	 * 		last_index: number;
+	 * 		total_claimed: number;
+	 * 	};
+	 * }} ChildNodeArray
+	 */
+
+	let current_component;
+
+	/** @returns {void} */
+	function set_current_component(component) {
+		current_component = component;
+	}
+
+	function get_current_component() {
+		if (!current_component) throw new Error('Function called outside component initialization');
+		return current_component;
+	}
+
+	/**
+	 * The `onMount` function schedules a callback to run as soon as the component has been mounted to the DOM.
+	 * It must be called during the component's initialisation (but doesn't need to live *inside* the component;
+	 * it can be called from an external module).
+	 *
+	 * If a function is returned _synchronously_ from `onMount`, it will be called when the component is unmounted.
+	 *
+	 * `onMount` does not run inside a [server-side component](https://svelte.dev/docs#run-time-server-side-component-api).
+	 *
+	 * https://svelte.dev/docs/svelte#onmount
+	 * @template T
+	 * @param {() => import('./private.js').NotFunction<T> | Promise<import('./private.js').NotFunction<T>> | (() => any)} fn
+	 * @returns {void}
+	 */
+	function onMount(fn) {
+		get_current_component().$$.on_mount.push(fn);
+	}
+
+	/**
+	 * Schedules a callback to run immediately after the component has been updated.
+	 *
+	 * The first time the callback runs will be after the initial `onMount`
+	 *
+	 * https://svelte.dev/docs/svelte#afterupdate
+	 * @param {() => any} fn
+	 * @returns {void}
+	 */
+	function afterUpdate(fn) {
+		get_current_component().$$.after_update.push(fn);
+	}
+
+	/**
+	 * Schedules a callback to run immediately before the component is unmounted.
+	 *
+	 * Out of `onMount`, `beforeUpdate`, `afterUpdate` and `onDestroy`, this is the
+	 * only one that runs inside a server-side component.
+	 *
+	 * https://svelte.dev/docs/svelte#ondestroy
+	 * @param {() => any} fn
+	 * @returns {void}
+	 */
+	function onDestroy(fn) {
+		get_current_component().$$.on_destroy.push(fn);
+	}
+
+	/**
+	 * Creates an event dispatcher that can be used to dispatch [component events](https://svelte.dev/docs#template-syntax-component-directives-on-eventname).
+	 * Event dispatchers are functions that can take two arguments: `name` and `detail`.
+	 *
+	 * Component events created with `createEventDispatcher` create a
+	 * [CustomEvent](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent).
+	 * These events do not [bubble](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks/Events#Event_bubbling_and_capture).
+	 * The `detail` argument corresponds to the [CustomEvent.detail](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent/detail)
+	 * property and can contain any type of data.
+	 *
+	 * The event dispatcher can be typed to narrow the allowed event names and the type of the `detail` argument:
+	 * ```ts
+	 * const dispatch = createEventDispatcher<{
+	 *  loaded: never; // does not take a detail argument
+	 *  change: string; // takes a detail argument of type string, which is required
+	 *  optional: number | null; // takes an optional detail argument of type number
+	 * }>();
+	 * ```
+	 *
+	 * https://svelte.dev/docs/svelte#createeventdispatcher
+	 * @template {Record<string, any>} [EventMap=any]
+	 * @returns {import('./public.js').EventDispatcher<EventMap>}
+	 */
+	function createEventDispatcher() {
+		const component = get_current_component();
+		return (type, detail, { cancelable = false } = {}) => {
+			const callbacks = component.$$.callbacks[type];
+			if (callbacks) {
+				// TODO are there situations where events could be dispatched
+				// in a server (non-DOM) environment?
+				const event = custom_event(/** @type {string} */ (type), detail, { cancelable });
+				callbacks.slice().forEach((fn) => {
+					fn.call(component, event);
+				});
+				return !event.defaultPrevented;
+			}
+			return true;
+		};
+	}
+
+	// TODO figure out if we still want to support
+	// shorthand events, or if we want to implement
+	// a real bubbling mechanism
+	/**
+	 * @param component
+	 * @param event
+	 * @returns {void}
+	 */
+	function bubble(component, event) {
+		const callbacks = component.$$.callbacks[event.type];
+		if (callbacks) {
+			// @ts-ignore
+			callbacks.slice().forEach((fn) => fn.call(this, event));
+		}
+	}
+
+	const dirty_components = [];
+	const binding_callbacks = [];
+
+	let render_callbacks = [];
+
+	const flush_callbacks = [];
+
+	const resolved_promise = /* @__PURE__ */ Promise.resolve();
+
+	let update_scheduled = false;
+
+	/** @returns {void} */
+	function schedule_update() {
+		if (!update_scheduled) {
+			update_scheduled = true;
+			resolved_promise.then(flush);
+		}
+	}
+
+	/** @returns {Promise<void>} */
+	function tick() {
+		schedule_update();
+		return resolved_promise;
+	}
+
+	/** @returns {void} */
+	function add_render_callback(fn) {
+		render_callbacks.push(fn);
+	}
+
+	/** @returns {void} */
+	function add_flush_callback(fn) {
+		flush_callbacks.push(fn);
+	}
+
+	// flush() calls callbacks in this order:
+	// 1. All beforeUpdate callbacks, in order: parents before children
+	// 2. All bind:this callbacks, in reverse order: children before parents.
+	// 3. All afterUpdate callbacks, in order: parents before children. EXCEPT
+	//    for afterUpdates called during the initial onMount, which are called in
+	//    reverse order: children before parents.
+	// Since callbacks might update component values, which could trigger another
+	// call to flush(), the following steps guard against this:
+	// 1. During beforeUpdate, any updated components will be added to the
+	//    dirty_components array and will cause a reentrant call to flush(). Because
+	//    the flush index is kept outside the function, the reentrant call will pick
+	//    up where the earlier call left off and go through all dirty components. The
+	//    current_component value is saved and restored so that the reentrant call will
+	//    not interfere with the "parent" flush() call.
+	// 2. bind:this callbacks cannot trigger new flush() calls.
+	// 3. During afterUpdate, any updated components will NOT have their afterUpdate
+	//    callback called a second time; the seen_callbacks set, outside the flush()
+	//    function, guarantees this behavior.
+	const seen_callbacks = new Set();
+
+	let flushidx = 0; // Do *not* move this inside the flush() function
+
+	/** @returns {void} */
+	function flush() {
+		// Do not reenter flush while dirty components are updated, as this can
+		// result in an infinite loop. Instead, let the inner flush handle it.
+		// Reentrancy is ok afterwards for bindings etc.
+		if (flushidx !== 0) {
+			return;
+		}
+		const saved_component = current_component;
+		do {
+			// first, call beforeUpdate functions
+			// and update components
+			try {
+				while (flushidx < dirty_components.length) {
+					const component = dirty_components[flushidx];
+					flushidx++;
+					set_current_component(component);
+					update(component.$$);
+				}
+			} catch (e) {
+				// reset dirty state to not end up in a deadlocked state and then rethrow
+				dirty_components.length = 0;
+				flushidx = 0;
+				throw e;
+			}
+			set_current_component(null);
+			dirty_components.length = 0;
+			flushidx = 0;
+			while (binding_callbacks.length) binding_callbacks.pop()();
+			// then, once components are updated, call
+			// afterUpdate functions. This may cause
+			// subsequent updates...
+			for (let i = 0; i < render_callbacks.length; i += 1) {
+				const callback = render_callbacks[i];
+				if (!seen_callbacks.has(callback)) {
+					// ...so guard against infinite loops
+					seen_callbacks.add(callback);
+					callback();
+				}
+			}
+			render_callbacks.length = 0;
+		} while (dirty_components.length);
+		while (flush_callbacks.length) {
+			flush_callbacks.pop()();
+		}
+		update_scheduled = false;
+		seen_callbacks.clear();
+		set_current_component(saved_component);
+	}
+
+	/** @returns {void} */
+	function update($$) {
+		if ($$.fragment !== null) {
+			$$.update();
+			run_all($$.before_update);
+			const dirty = $$.dirty;
+			$$.dirty = [-1];
+			$$.fragment && $$.fragment.p($$.ctx, dirty);
+			$$.after_update.forEach(add_render_callback);
+		}
+	}
+
+	/**
+	 * Useful for example to execute remaining `afterUpdate` callbacks before executing `destroy`.
+	 * @param {Function[]} fns
+	 * @returns {void}
+	 */
+	function flush_render_callbacks(fns) {
+		const filtered = [];
+		const targets = [];
+		render_callbacks.forEach((c) => (fns.indexOf(c) === -1 ? filtered.push(c) : targets.push(c)));
+		targets.forEach((c) => c());
+		render_callbacks = filtered;
+	}
+
+	const outroing = new Set();
+
+	/**
+	 * @type {Outro}
+	 */
+	let outros;
+
+	/**
+	 * @returns {void} */
+	function group_outros() {
+		outros = {
+			r: 0,
+			c: [],
+			p: outros // parent group
+		};
+	}
+
+	/**
+	 * @returns {void} */
+	function check_outros() {
+		if (!outros.r) {
+			run_all(outros.c);
+		}
+		outros = outros.p;
+	}
+
+	/**
+	 * @param {import('./private.js').Fragment} block
+	 * @param {0 | 1} [local]
+	 * @returns {void}
+	 */
+	function transition_in(block, local) {
+		if (block && block.i) {
+			outroing.delete(block);
+			block.i(local);
+		}
+	}
+
+	/**
+	 * @param {import('./private.js').Fragment} block
+	 * @param {0 | 1} local
+	 * @param {0 | 1} [detach]
+	 * @param {() => void} [callback]
+	 * @returns {void}
+	 */
+	function transition_out(block, local, detach, callback) {
+		if (block && block.o) {
+			if (outroing.has(block)) return;
+			outroing.add(block);
+			outros.c.push(() => {
+				outroing.delete(block);
+				if (callback) {
+					if (detach) block.d(1);
+					callback();
+				}
+			});
+			block.o(local);
+		} else if (callback) {
+			callback();
+		}
+	}
+
+	/** @typedef {1} INTRO */
+	/** @typedef {0} OUTRO */
+	/** @typedef {{ direction: 'in' | 'out' | 'both' }} TransitionOptions */
+	/** @typedef {(node: Element, params: any, options: TransitionOptions) => import('../transition/public.js').TransitionConfig} TransitionFn */
+
+	/**
+	 * @typedef {Object} Outro
+	 * @property {number} r
+	 * @property {Function[]} c
+	 * @property {Object} p
+	 */
+
+	/**
+	 * @typedef {Object} PendingProgram
+	 * @property {number} start
+	 * @property {INTRO|OUTRO} b
+	 * @property {Outro} [group]
+	 */
+
+	/**
+	 * @typedef {Object} Program
+	 * @property {number} a
+	 * @property {INTRO|OUTRO} b
+	 * @property {1|-1} d
+	 * @property {number} duration
+	 * @property {number} start
+	 * @property {number} end
+	 * @property {Outro} [group]
+	 */
+
+	/** @returns {{}} */
+	function get_spread_update(levels, updates) {
+		const update = {};
+		const to_null_out = {};
+		const accounted_for = { $$scope: 1 };
+		let i = levels.length;
+		while (i--) {
+			const o = levels[i];
+			const n = updates[i];
+			if (n) {
+				for (const key in o) {
+					if (!(key in n)) to_null_out[key] = 1;
+				}
+				for (const key in n) {
+					if (!accounted_for[key]) {
+						update[key] = n[key];
+						accounted_for[key] = 1;
+					}
+				}
+				levels[i] = n;
+			} else {
+				for (const key in o) {
+					accounted_for[key] = 1;
+				}
+			}
+		}
+		for (const key in to_null_out) {
+			if (!(key in update)) update[key] = undefined;
+		}
+		return update;
+	}
+
+	function get_spread_object(spread_props) {
+		return typeof spread_props === 'object' && spread_props !== null ? spread_props : {};
+	}
+
+	/** @returns {void} */
+	function bind(component, name, callback) {
+		const index = component.$$.props[name];
+		if (index !== undefined) {
+			component.$$.bound[index] = callback;
+			callback(component.$$.ctx[index]);
+		}
+	}
+
+	/** @returns {void} */
+	function create_component(block) {
+		block && block.c();
+	}
+
+	/** @returns {void} */
+	function mount_component(component, target, anchor) {
+		const { fragment, after_update } = component.$$;
+		fragment && fragment.m(target, anchor);
+		// onMount happens before the initial afterUpdate
+		add_render_callback(() => {
+			const new_on_destroy = component.$$.on_mount.map(run).filter(is_function);
+			// if the component was destroyed immediately
+			// it will update the `$$.on_destroy` reference to `null`.
+			// the destructured on_destroy may still reference to the old array
+			if (component.$$.on_destroy) {
+				component.$$.on_destroy.push(...new_on_destroy);
+			} else {
+				// Edge case - component was destroyed immediately,
+				// most likely as a result of a binding initialising
+				run_all(new_on_destroy);
+			}
+			component.$$.on_mount = [];
+		});
+		after_update.forEach(add_render_callback);
+	}
+
+	/** @returns {void} */
+	function destroy_component(component, detaching) {
+		const $$ = component.$$;
+		if ($$.fragment !== null) {
+			flush_render_callbacks($$.after_update);
+			run_all($$.on_destroy);
+			$$.fragment && $$.fragment.d(detaching);
+			// TODO null out other refs, including component.$$ (but need to
+			// preserve final state?)
+			$$.on_destroy = $$.fragment = null;
+			$$.ctx = [];
+		}
+	}
+
+	/** @returns {void} */
+	function make_dirty(component, i) {
+		if (component.$$.dirty[0] === -1) {
+			dirty_components.push(component);
+			schedule_update();
+			component.$$.dirty.fill(0);
+		}
+		component.$$.dirty[(i / 31) | 0] |= 1 << i % 31;
+	}
+
+	// TODO: Document the other params
+	/**
+	 * @param {SvelteComponent} component
+	 * @param {import('./public.js').ComponentConstructorOptions} options
+	 *
+	 * @param {import('./utils.js')['not_equal']} not_equal Used to compare props and state values.
+	 * @param {(target: Element | ShadowRoot) => void} [append_styles] Function that appends styles to the DOM when the component is first initialised.
+	 * This will be the `add_css` function from the compiled component.
+	 *
+	 * @returns {void}
+	 */
+	function init(
+		component,
+		options,
+		instance,
+		create_fragment,
+		not_equal,
+		props,
+		append_styles = null,
+		dirty = [-1]
+	) {
+		const parent_component = current_component;
+		set_current_component(component);
+		/** @type {import('./private.js').T$$} */
+		const $$ = (component.$$ = {
+			fragment: null,
+			ctx: [],
+			// state
+			props,
+			update: noop,
+			not_equal,
+			bound: blank_object(),
+			// lifecycle
+			on_mount: [],
+			on_destroy: [],
+			on_disconnect: [],
+			before_update: [],
+			after_update: [],
+			context: new Map(options.context || (parent_component ? parent_component.$$.context : [])),
+			// everything else
+			callbacks: blank_object(),
+			dirty,
+			skip_bound: false,
+			root: options.target || parent_component.$$.root
+		});
+		append_styles && append_styles($$.root);
+		let ready = false;
+		$$.ctx = instance
+			? instance(component, options.props || {}, (i, ret, ...rest) => {
+					const value = rest.length ? rest[0] : ret;
+					if ($$.ctx && not_equal($$.ctx[i], ($$.ctx[i] = value))) {
+						if (!$$.skip_bound && $$.bound[i]) $$.bound[i](value);
+						if (ready) make_dirty(component, i);
+					}
+					return ret;
+			  })
+			: [];
+		$$.update();
+		ready = true;
+		run_all($$.before_update);
+		// `false` as a special case of no DOM component
+		$$.fragment = create_fragment ? create_fragment($$.ctx) : false;
+		if (options.target) {
+			if (options.hydrate) {
+				// TODO: what is the correct type here?
+				// @ts-expect-error
+				const nodes = children(options.target);
+				$$.fragment && $$.fragment.l(nodes);
+				nodes.forEach(detach);
+			} else {
+				// eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+				$$.fragment && $$.fragment.c();
+			}
+			if (options.intro) transition_in(component.$$.fragment);
+			mount_component(component, options.target, options.anchor);
+			flush();
+		}
+		set_current_component(parent_component);
+	}
+
+	/**
+	 * Base class for Svelte components. Used when dev=false.
+	 *
+	 * @template {Record<string, any>} [Props=any]
+	 * @template {Record<string, any>} [Events=any]
+	 */
+	class SvelteComponent {
+		/**
+		 * ### PRIVATE API
+		 *
+		 * Do not use, may change at any time
+		 *
+		 * @type {any}
+		 */
+		$$ = undefined;
+		/**
+		 * ### PRIVATE API
+		 *
+		 * Do not use, may change at any time
+		 *
+		 * @type {any}
+		 */
+		$$set = undefined;
+
+		/** @returns {void} */
+		$destroy() {
+			destroy_component(this, 1);
+			this.$destroy = noop;
+		}
+
+		/**
+		 * @template {Extract<keyof Events, string>} K
+		 * @param {K} type
+		 * @param {((e: Events[K]) => void) | null | undefined} callback
+		 * @returns {() => void}
+		 */
+		$on(type, callback) {
+			if (!is_function(callback)) {
+				return noop;
+			}
+			const callbacks = this.$$.callbacks[type] || (this.$$.callbacks[type] = []);
+			callbacks.push(callback);
+			return () => {
+				const index = callbacks.indexOf(callback);
+				if (index !== -1) callbacks.splice(index, 1);
+			};
+		}
+
+		/**
+		 * @param {Partial<Props>} props
+		 * @returns {void}
+		 */
+		$set(props) {
+			if (this.$$set && !is_empty(props)) {
+				this.$$.skip_bound = true;
+				this.$$set(props);
+				this.$$.skip_bound = false;
+			}
+		}
+	}
+
+	/**
+	 * @typedef {Object} CustomElementPropDefinition
+	 * @property {string} [attribute]
+	 * @property {boolean} [reflect]
+	 * @property {'String'|'Boolean'|'Number'|'Array'|'Object'} [type]
+	 */
+
+	// generated during release, do not modify
+
+	/**
+	 * The current version, as set in package.json.
+	 *
+	 * https://svelte.dev/docs/svelte-compiler#svelte-version
+	 * @type {string}
+	 */
+	const VERSION = '4.2.18';
+	const PUBLIC_VERSION = '4';
+
+	/**
+	 * @template T
+	 * @param {string} type
+	 * @param {T} [detail]
+	 * @returns {void}
+	 */
+	function dispatch_dev(type, detail) {
+		document.dispatchEvent(custom_event(type, { version: VERSION, ...detail }, { bubbles: true }));
+	}
+
+	/**
+	 * @param {Node} target
+	 * @param {Node} node
+	 * @returns {void}
+	 */
+	function append_dev(target, node) {
+		dispatch_dev('SvelteDOMInsert', { target, node });
+		append(target, node);
+	}
+
+	/**
+	 * @param {Node} target
+	 * @param {Node} node
+	 * @param {Node} [anchor]
+	 * @returns {void}
+	 */
+	function insert_dev(target, node, anchor) {
+		dispatch_dev('SvelteDOMInsert', { target, node, anchor });
+		insert(target, node, anchor);
+	}
+
+	/**
+	 * @param {Node} node
+	 * @returns {void}
+	 */
+	function detach_dev(node) {
+		dispatch_dev('SvelteDOMRemove', { node });
+		detach(node);
+	}
+
+	/**
+	 * @param {Node} node
+	 * @param {string} event
+	 * @param {EventListenerOrEventListenerObject} handler
+	 * @param {boolean | AddEventListenerOptions | EventListenerOptions} [options]
+	 * @param {boolean} [has_prevent_default]
+	 * @param {boolean} [has_stop_propagation]
+	 * @param {boolean} [has_stop_immediate_propagation]
+	 * @returns {() => void}
+	 */
+	function listen_dev(
+		node,
+		event,
+		handler,
+		options,
+		has_prevent_default,
+		has_stop_propagation,
+		has_stop_immediate_propagation
+	) {
+		const modifiers =
+			options === true ? ['capture'] : options ? Array.from(Object.keys(options)) : [];
+		if (has_prevent_default) modifiers.push('preventDefault');
+		if (has_stop_propagation) modifiers.push('stopPropagation');
+		if (has_stop_immediate_propagation) modifiers.push('stopImmediatePropagation');
+		dispatch_dev('SvelteDOMAddEventListener', { node, event, handler, modifiers });
+		const dispose = listen(node, event, handler, options);
+		return () => {
+			dispatch_dev('SvelteDOMRemoveEventListener', { node, event, handler, modifiers });
+			dispose();
+		};
+	}
+
+	/**
+	 * @param {Element} node
+	 * @param {string} attribute
+	 * @param {string} [value]
+	 * @returns {void}
+	 */
+	function attr_dev(node, attribute, value) {
+		attr(node, attribute, value);
+		if (value == null) dispatch_dev('SvelteDOMRemoveAttribute', { node, attribute });
+		else dispatch_dev('SvelteDOMSetAttribute', { node, attribute, value });
+	}
+
+	/**
+	 * @param {Text} text
+	 * @param {unknown} data
+	 * @returns {void}
+	 */
+	function set_data_dev(text, data) {
+		data = '' + data;
+		if (text.data === data) return;
+		dispatch_dev('SvelteDOMSetData', { node: text, data });
+		text.data = /** @type {string} */ (data);
+	}
+
+	/**
+	 * @returns {void} */
+	function validate_slots(name, slot, keys) {
+		for (const slot_key of Object.keys(slot)) {
+			if (!~keys.indexOf(slot_key)) {
+				console.warn(`<${name}> received an unexpected slot "${slot_key}".`);
+			}
+		}
+	}
+
+	function construct_svelte_component_dev(component, props) {
+		const error_message = 'this={...} of <svelte:component> should specify a Svelte component.';
+		try {
+			const instance = new component(props);
+			if (!instance.$$ || !instance.$set || !instance.$on || !instance.$destroy) {
+				throw new Error(error_message);
+			}
+			return instance;
+		} catch (err) {
+			const { message } = err;
+			if (typeof message === 'string' && message.indexOf('is not a constructor') !== -1) {
+				throw new Error(error_message);
+			} else {
+				throw err;
+			}
+		}
+	}
+
+	/**
+	 * Base class for Svelte components with some minor dev-enhancements. Used when dev=true.
+	 *
+	 * Can be used to create strongly typed Svelte components.
+	 *
+	 * #### Example:
+	 *
+	 * You have component library on npm called `component-library`, from which
+	 * you export a component called `MyComponent`. For Svelte+TypeScript users,
+	 * you want to provide typings. Therefore you create a `index.d.ts`:
+	 * ```ts
+	 * import { SvelteComponent } from "svelte";
+	 * export class MyComponent extends SvelteComponent<{foo: string}> {}
+	 * ```
+	 * Typing this makes it possible for IDEs like VS Code with the Svelte extension
+	 * to provide intellisense and to use the component like this in a Svelte file
+	 * with TypeScript:
+	 * ```svelte
+	 * <script lang="ts">
+	 * 	import { MyComponent } from "component-library";
+	 * </script>
+	 * <MyComponent foo={'bar'} />
+	 * ```
+	 * @template {Record<string, any>} [Props=any]
+	 * @template {Record<string, any>} [Events=any]
+	 * @template {Record<string, any>} [Slots=any]
+	 * @extends {SvelteComponent<Props, Events>}
+	 */
+	class SvelteComponentDev extends SvelteComponent {
+		/**
+		 * For type checking capabilities only.
+		 * Does not exist at runtime.
+		 * ### DO NOT USE!
+		 *
+		 * @type {Props}
+		 */
+		$$prop_def;
+		/**
+		 * For type checking capabilities only.
+		 * Does not exist at runtime.
+		 * ### DO NOT USE!
+		 *
+		 * @type {Events}
+		 */
+		$$events_def;
+		/**
+		 * For type checking capabilities only.
+		 * Does not exist at runtime.
+		 * ### DO NOT USE!
+		 *
+		 * @type {Slots}
+		 */
+		$$slot_def;
+
+		/** @param {import('./public.js').ComponentConstructorOptions<Props>} options */
+		constructor(options) {
+			if (!options || (!options.target && !options.$$inline)) {
+				throw new Error("'target' is a required option");
+			}
+			super();
+		}
+
+		/** @returns {void} */
+		$destroy() {
+			super.$destroy();
+			this.$destroy = () => {
+				console.warn('Component was already destroyed'); // eslint-disable-line no-console
+			};
+		}
+
+		/** @returns {void} */
+		$capture_state() {}
+
+		/** @returns {void} */
+		$inject_state() {}
+	}
+
+	if (typeof window !== 'undefined')
+		// @ts-ignore
+		(window.__svelte || (window.__svelte = { v: new Set() })).v.add(PUBLIC_VERSION);
+
+	const subscriber_queue = [];
+
+	/**
+	 * Creates a `Readable` store that allows reading by subscription.
+	 *
+	 * https://svelte.dev/docs/svelte-store#readable
+	 * @template T
+	 * @param {T} [value] initial value
+	 * @param {import('./public.js').StartStopNotifier<T>} [start]
+	 * @returns {import('./public.js').Readable<T>}
+	 */
+	function readable(value, start) {
+		return {
+			subscribe: writable(value, start).subscribe
+		};
+	}
+
+	/**
+	 * Create a `Writable` store that allows both updating and reading by subscription.
+	 *
+	 * https://svelte.dev/docs/svelte-store#writable
+	 * @template T
+	 * @param {T} [value] initial value
+	 * @param {import('./public.js').StartStopNotifier<T>} [start]
+	 * @returns {import('./public.js').Writable<T>}
+	 */
+	function writable(value, start = noop) {
+		/** @type {import('./public.js').Unsubscriber} */
+		let stop;
+		/** @type {Set<import('./private.js').SubscribeInvalidateTuple<T>>} */
+		const subscribers = new Set();
+		/** @param {T} new_value
+		 * @returns {void}
+		 */
+		function set(new_value) {
+			if (safe_not_equal(value, new_value)) {
+				value = new_value;
+				if (stop) {
+					// store is ready
+					const run_queue = !subscriber_queue.length;
+					for (const subscriber of subscribers) {
+						subscriber[1]();
+						subscriber_queue.push(subscriber, value);
+					}
+					if (run_queue) {
+						for (let i = 0; i < subscriber_queue.length; i += 2) {
+							subscriber_queue[i][0](subscriber_queue[i + 1]);
+						}
+						subscriber_queue.length = 0;
+					}
+				}
+			}
+		}
+
+		/**
+		 * @param {import('./public.js').Updater<T>} fn
+		 * @returns {void}
+		 */
+		function update(fn) {
+			set(fn(value));
+		}
+
+		/**
+		 * @param {import('./public.js').Subscriber<T>} run
+		 * @param {import('./private.js').Invalidator<T>} [invalidate]
+		 * @returns {import('./public.js').Unsubscriber}
+		 */
+		function subscribe(run, invalidate = noop) {
+			/** @type {import('./private.js').SubscribeInvalidateTuple<T>} */
+			const subscriber = [run, invalidate];
+			subscribers.add(subscriber);
+			if (subscribers.size === 1) {
+				stop = start(set, update) || noop;
+			}
+			run(value);
+			return () => {
+				subscribers.delete(subscriber);
+				if (subscribers.size === 0 && stop) {
+					stop();
+					stop = null;
+				}
+			};
+		}
+		return { set, update, subscribe };
+	}
+
+	/**
+	 * Derived value store by synchronizing one or more readable stores and
+	 * applying an aggregation function over its input values.
+	 *
+	 * https://svelte.dev/docs/svelte-store#derived
+	 * @template {import('./private.js').Stores} S
+	 * @template T
+	 * @overload
+	 * @param {S} stores - input stores
+	 * @param {(values: import('./private.js').StoresValues<S>, set: (value: T) => void, update: (fn: import('./public.js').Updater<T>) => void) => import('./public.js').Unsubscriber | void} fn - function callback that aggregates the values
+	 * @param {T} [initial_value] - initial value
+	 * @returns {import('./public.js').Readable<T>}
+	 */
+
+	/**
+	 * Derived value store by synchronizing one or more readable stores and
+	 * applying an aggregation function over its input values.
+	 *
+	 * https://svelte.dev/docs/svelte-store#derived
+	 * @template {import('./private.js').Stores} S
+	 * @template T
+	 * @overload
+	 * @param {S} stores - input stores
+	 * @param {(values: import('./private.js').StoresValues<S>) => T} fn - function callback that aggregates the values
+	 * @param {T} [initial_value] - initial value
+	 * @returns {import('./public.js').Readable<T>}
+	 */
+
+	/**
+	 * @template {import('./private.js').Stores} S
+	 * @template T
+	 * @param {S} stores
+	 * @param {Function} fn
+	 * @param {T} [initial_value]
+	 * @returns {import('./public.js').Readable<T>}
+	 */
+	function derived(stores, fn, initial_value) {
+		const single = !Array.isArray(stores);
+		/** @type {Array<import('./public.js').Readable<any>>} */
+		const stores_array = single ? [stores] : stores;
+		if (!stores_array.every(Boolean)) {
+			throw new Error('derived() expects stores as input, got a falsy value');
+		}
+		const auto = fn.length < 2;
+		return readable(initial_value, (set, update) => {
+			let started = false;
+			const values = [];
+			let pending = 0;
+			let cleanup = noop;
+			const sync = () => {
+				if (pending) {
+					return;
+				}
+				cleanup();
+				const result = fn(single ? values[0] : values, set, update);
+				if (auto) {
+					set(result);
+				} else {
+					cleanup = is_function(result) ? result : noop;
+				}
+			};
+			const unsubscribers = stores_array.map((store, i) =>
+				subscribe(
+					store,
+					(value) => {
+						values[i] = value;
+						pending &= ~(1 << i);
+						if (started) {
+							sync();
+						}
+					},
+					() => {
+						pending |= 1 << i;
+					}
+				)
+			);
+			started = true;
+			sync();
+			return function stop() {
+				run_all(unsubscribers);
+				cleanup();
+				// We need to set this to false because callbacks can still happen despite having unsubscribed:
+				// Callbacks might already be placed in the queue which doesn't know it should no longer
+				// invoke this derived store.
+				started = false;
+			};
+		});
+	}
+
+	function parse(str, loose) {
+		if (str instanceof RegExp) return { keys:false, pattern:str };
+		var c, o, tmp, ext, keys=[], pattern='', arr = str.split('/');
+		arr[0] || arr.shift();
+
+		while (tmp = arr.shift()) {
+			c = tmp[0];
+			if (c === '*') {
+				keys.push('wild');
+				pattern += '/(.*)';
+			} else if (c === ':') {
+				o = tmp.indexOf('?', 1);
+				ext = tmp.indexOf('.', 1);
+				keys.push( tmp.substring(1, !!~o ? o : !!~ext ? ext : tmp.length) );
+				pattern += !!~o && !~ext ? '(?:/([^/]+?))?' : '/([^/]+?)';
+				if (!!~ext) pattern += (!!~o ? '?' : '') + '\\' + tmp.substring(ext);
+			} else {
+				pattern += '/' + tmp;
+			}
+		}
+
+		return {
+			keys: keys,
+			pattern: new RegExp('^' + pattern + (loose ? '(?=$|\/)' : '\/?$'), 'i')
+		};
+	}
+
+	/* node_modules/svelte-spa-router/Router.svelte generated by Svelte v4.2.18 */
+
+	const { Error: Error_1$1, Object: Object_1, console: console_1$1 } = globals;
+
+	// (246:0) {:else}
+	function create_else_block$1(ctx) {
+		let switch_instance;
+		let switch_instance_anchor;
+		let current;
+		const switch_instance_spread_levels = [/*props*/ ctx[2]];
+		var switch_value = /*component*/ ctx[0];
+
+		function switch_props(ctx, dirty) {
+			let switch_instance_props = {};
+
+			for (let i = 0; i < switch_instance_spread_levels.length; i += 1) {
+				switch_instance_props = assign(switch_instance_props, switch_instance_spread_levels[i]);
+			}
+
+			if (dirty !== undefined && dirty & /*props*/ 4) {
+				switch_instance_props = assign(switch_instance_props, get_spread_update(switch_instance_spread_levels, [get_spread_object(/*props*/ ctx[2])]));
+			}
+
+			return {
+				props: switch_instance_props,
+				$$inline: true
+			};
+		}
+
+		if (switch_value) {
+			switch_instance = construct_svelte_component_dev(switch_value, switch_props(ctx));
+			switch_instance.$on("routeEvent", /*routeEvent_handler_1*/ ctx[7]);
+		}
+
+		const block = {
+			c: function create() {
+				if (switch_instance) create_component(switch_instance.$$.fragment);
+				switch_instance_anchor = empty();
+			},
+			m: function mount(target, anchor) {
+				if (switch_instance) mount_component(switch_instance, target, anchor);
+				insert_dev(target, switch_instance_anchor, anchor);
+				current = true;
+			},
+			p: function update(ctx, dirty) {
+				if (dirty & /*component*/ 1 && switch_value !== (switch_value = /*component*/ ctx[0])) {
+					if (switch_instance) {
+						group_outros();
+						const old_component = switch_instance;
+
+						transition_out(old_component.$$.fragment, 1, 0, () => {
+							destroy_component(old_component, 1);
+						});
+
+						check_outros();
+					}
+
+					if (switch_value) {
+						switch_instance = construct_svelte_component_dev(switch_value, switch_props(ctx, dirty));
+						switch_instance.$on("routeEvent", /*routeEvent_handler_1*/ ctx[7]);
+						create_component(switch_instance.$$.fragment);
+						transition_in(switch_instance.$$.fragment, 1);
+						mount_component(switch_instance, switch_instance_anchor.parentNode, switch_instance_anchor);
+					} else {
+						switch_instance = null;
+					}
+				} else if (switch_value) {
+					const switch_instance_changes = (dirty & /*props*/ 4)
+					? get_spread_update(switch_instance_spread_levels, [get_spread_object(/*props*/ ctx[2])])
+					: {};
+
+					switch_instance.$set(switch_instance_changes);
+				}
+			},
+			i: function intro(local) {
+				if (current) return;
+				if (switch_instance) transition_in(switch_instance.$$.fragment, local);
+				current = true;
+			},
+			o: function outro(local) {
+				if (switch_instance) transition_out(switch_instance.$$.fragment, local);
+				current = false;
+			},
+			d: function destroy(detaching) {
+				if (detaching) {
+					detach_dev(switch_instance_anchor);
+				}
+
+				if (switch_instance) destroy_component(switch_instance, detaching);
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_else_block$1.name,
+			type: "else",
+			source: "(246:0) {:else}",
+			ctx
+		});
+
+		return block;
+	}
+
+	// (239:0) {#if componentParams}
+	function create_if_block$2(ctx) {
+		let switch_instance;
+		let switch_instance_anchor;
+		let current;
+		const switch_instance_spread_levels = [{ params: /*componentParams*/ ctx[1] }, /*props*/ ctx[2]];
+		var switch_value = /*component*/ ctx[0];
+
+		function switch_props(ctx, dirty) {
+			let switch_instance_props = {};
+
+			for (let i = 0; i < switch_instance_spread_levels.length; i += 1) {
+				switch_instance_props = assign(switch_instance_props, switch_instance_spread_levels[i]);
+			}
+
+			if (dirty !== undefined && dirty & /*componentParams, props*/ 6) {
+				switch_instance_props = assign(switch_instance_props, get_spread_update(switch_instance_spread_levels, [
+					dirty & /*componentParams*/ 2 && { params: /*componentParams*/ ctx[1] },
+					dirty & /*props*/ 4 && get_spread_object(/*props*/ ctx[2])
+				]));
+			}
+
+			return {
+				props: switch_instance_props,
+				$$inline: true
+			};
+		}
+
+		if (switch_value) {
+			switch_instance = construct_svelte_component_dev(switch_value, switch_props(ctx));
+			switch_instance.$on("routeEvent", /*routeEvent_handler*/ ctx[6]);
+		}
+
+		const block = {
+			c: function create() {
+				if (switch_instance) create_component(switch_instance.$$.fragment);
+				switch_instance_anchor = empty();
+			},
+			m: function mount(target, anchor) {
+				if (switch_instance) mount_component(switch_instance, target, anchor);
+				insert_dev(target, switch_instance_anchor, anchor);
+				current = true;
+			},
+			p: function update(ctx, dirty) {
+				if (dirty & /*component*/ 1 && switch_value !== (switch_value = /*component*/ ctx[0])) {
+					if (switch_instance) {
+						group_outros();
+						const old_component = switch_instance;
+
+						transition_out(old_component.$$.fragment, 1, 0, () => {
+							destroy_component(old_component, 1);
+						});
+
+						check_outros();
+					}
+
+					if (switch_value) {
+						switch_instance = construct_svelte_component_dev(switch_value, switch_props(ctx, dirty));
+						switch_instance.$on("routeEvent", /*routeEvent_handler*/ ctx[6]);
+						create_component(switch_instance.$$.fragment);
+						transition_in(switch_instance.$$.fragment, 1);
+						mount_component(switch_instance, switch_instance_anchor.parentNode, switch_instance_anchor);
+					} else {
+						switch_instance = null;
+					}
+				} else if (switch_value) {
+					const switch_instance_changes = (dirty & /*componentParams, props*/ 6)
+					? get_spread_update(switch_instance_spread_levels, [
+							dirty & /*componentParams*/ 2 && { params: /*componentParams*/ ctx[1] },
+							dirty & /*props*/ 4 && get_spread_object(/*props*/ ctx[2])
+						])
+					: {};
+
+					switch_instance.$set(switch_instance_changes);
+				}
+			},
+			i: function intro(local) {
+				if (current) return;
+				if (switch_instance) transition_in(switch_instance.$$.fragment, local);
+				current = true;
+			},
+			o: function outro(local) {
+				if (switch_instance) transition_out(switch_instance.$$.fragment, local);
+				current = false;
+			},
+			d: function destroy(detaching) {
+				if (detaching) {
+					detach_dev(switch_instance_anchor);
+				}
+
+				if (switch_instance) destroy_component(switch_instance, detaching);
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_if_block$2.name,
+			type: "if",
+			source: "(239:0) {#if componentParams}",
+			ctx
+		});
+
+		return block;
+	}
+
+	function create_fragment$5(ctx) {
+		let current_block_type_index;
+		let if_block;
+		let if_block_anchor;
+		let current;
+		const if_block_creators = [create_if_block$2, create_else_block$1];
+		const if_blocks = [];
+
+		function select_block_type(ctx, dirty) {
+			if (/*componentParams*/ ctx[1]) return 0;
+			return 1;
+		}
+
+		current_block_type_index = select_block_type(ctx);
+		if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+
+		const block = {
+			c: function create() {
+				if_block.c();
+				if_block_anchor = empty();
+			},
+			l: function claim(nodes) {
+				throw new Error_1$1("options.hydrate only works if the component was compiled with the `hydratable: true` option");
+			},
+			m: function mount(target, anchor) {
+				if_blocks[current_block_type_index].m(target, anchor);
+				insert_dev(target, if_block_anchor, anchor);
+				current = true;
+			},
+			p: function update(ctx, [dirty]) {
+				let previous_block_index = current_block_type_index;
+				current_block_type_index = select_block_type(ctx);
+
+				if (current_block_type_index === previous_block_index) {
+					if_blocks[current_block_type_index].p(ctx, dirty);
+				} else {
+					group_outros();
+
+					transition_out(if_blocks[previous_block_index], 1, 1, () => {
+						if_blocks[previous_block_index] = null;
+					});
+
+					check_outros();
+					if_block = if_blocks[current_block_type_index];
+
+					if (!if_block) {
+						if_block = if_blocks[current_block_type_index] = if_block_creators[current_block_type_index](ctx);
+						if_block.c();
+					} else {
+						if_block.p(ctx, dirty);
+					}
+
+					transition_in(if_block, 1);
+					if_block.m(if_block_anchor.parentNode, if_block_anchor);
+				}
+			},
+			i: function intro(local) {
+				if (current) return;
+				transition_in(if_block);
+				current = true;
+			},
+			o: function outro(local) {
+				transition_out(if_block);
+				current = false;
+			},
+			d: function destroy(detaching) {
+				if (detaching) {
+					detach_dev(if_block_anchor);
+				}
+
+				if_blocks[current_block_type_index].d(detaching);
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_fragment$5.name,
+			type: "component",
+			source: "",
+			ctx
+		});
+
+		return block;
+	}
+
+	function getLocation() {
+		const hashPosition = window.location.href.indexOf('#/');
+
+		let location = hashPosition > -1
+		? window.location.href.substr(hashPosition + 1)
+		: '/';
+
+		// Check if there's a querystring
+		const qsPosition = location.indexOf('?');
+
+		let querystring = '';
+
+		if (qsPosition > -1) {
+			querystring = location.substr(qsPosition + 1);
+			location = location.substr(0, qsPosition);
+		}
+
+		return { location, querystring };
+	}
+
+	const loc = readable(null, // eslint-disable-next-line prefer-arrow-callback
+	function start(set) {
+		set(getLocation());
+
+		const update = () => {
+			set(getLocation());
+		};
+
+		window.addEventListener('hashchange', update, false);
+
+		return function stop() {
+			window.removeEventListener('hashchange', update, false);
+		};
+	});
+
+	const location = derived(loc, _loc => _loc.location);
+	const querystring = derived(loc, _loc => _loc.querystring);
+	const params = writable(undefined);
+
+	async function push(location) {
+		if (!location || location.length < 1 || location.charAt(0) != '/' && location.indexOf('#/') !== 0) {
+			throw Error('Invalid parameter location');
+		}
+
+		// Execute this code when the current call stack is complete
+		await tick();
+
+		// Note: this will include scroll state in history even when restoreScrollState is false
+		history.replaceState(
+			{
+				...history.state,
+				__svelte_spa_router_scrollX: window.scrollX,
+				__svelte_spa_router_scrollY: window.scrollY
+			},
+			undefined
+		);
+
+		window.location.hash = (location.charAt(0) == '#' ? '' : '#') + location;
+	}
+
+	async function pop() {
+		// Execute this code when the current call stack is complete
+		await tick();
+
+		window.history.back();
+	}
+
+	async function replace(location) {
+		if (!location || location.length < 1 || location.charAt(0) != '/' && location.indexOf('#/') !== 0) {
+			throw Error('Invalid parameter location');
+		}
+
+		// Execute this code when the current call stack is complete
+		await tick();
+
+		const dest = (location.charAt(0) == '#' ? '' : '#') + location;
+
+		try {
+			const newState = { ...history.state };
+			delete newState['__svelte_spa_router_scrollX'];
+			delete newState['__svelte_spa_router_scrollY'];
+			window.history.replaceState(newState, undefined, dest);
+		} catch(e) {
+			// eslint-disable-next-line no-console
+			console.warn('Caught exception while replacing the current page. If you\'re running this in the Svelte REPL, please note that the `replace` method might not work in this environment.');
+		}
+
+		// The method above doesn't trigger the hashchange event, so let's do that manually
+		window.dispatchEvent(new Event('hashchange'));
+	}
+
+	function link$1(node, opts) {
+		opts = linkOpts(opts);
+
+		// Only apply to <a> tags
+		if (!node || !node.tagName || node.tagName.toLowerCase() != 'a') {
+			throw Error('Action "link" can only be used with <a> tags');
+		}
+
+		updateLink(node, opts);
+
+		return {
+			update(updated) {
+				updated = linkOpts(updated);
+				updateLink(node, updated);
+			}
+		};
+	}
+
+	function restoreScroll(state) {
+		// If this exists, then this is a back navigation: restore the scroll position
+		if (state) {
+			window.scrollTo(state.__svelte_spa_router_scrollX, state.__svelte_spa_router_scrollY);
+		} else {
+			// Otherwise this is a forward navigation: scroll to top
+			window.scrollTo(0, 0);
+		}
+	}
+
+	// Internal function used by the link function
+	function updateLink(node, opts) {
+		let href = opts.href || node.getAttribute('href');
+
+		// Destination must start with '/' or '#/'
+		if (href && href.charAt(0) == '/') {
+			// Add # to the href attribute
+			href = '#' + href;
+		} else if (!href || href.length < 2 || href.slice(0, 2) != '#/') {
+			throw Error('Invalid value for "href" attribute: ' + href);
+		}
+
+		node.setAttribute('href', href);
+
+		node.addEventListener('click', event => {
+			// Prevent default anchor onclick behaviour
+			event.preventDefault();
+
+			if (!opts.disabled) {
+				scrollstateHistoryHandler(event.currentTarget.getAttribute('href'));
+			}
+		});
+	}
+
+	// Internal function that ensures the argument of the link action is always an object
+	function linkOpts(val) {
+		if (val && typeof val == 'string') {
+			return { href: val };
+		} else {
+			return val || {};
+		}
+	}
+
+	/**
+	 * The handler attached to an anchor tag responsible for updating the
+	 * current history state with the current scroll state
+	 *
+	 * @param {string} href - Destination
+	 */
+	function scrollstateHistoryHandler(href) {
+		// Setting the url (3rd arg) to href will break clicking for reasons, so don't try to do that
+		history.replaceState(
+			{
+				...history.state,
+				__svelte_spa_router_scrollX: window.scrollX,
+				__svelte_spa_router_scrollY: window.scrollY
+			},
+			undefined
+		);
+
+		// This will force an update as desired, but this time our scroll state will be attached
+		window.location.hash = href;
+	}
+
+	function instance$5($$self, $$props, $$invalidate) {
+		let { $$slots: slots = {}, $$scope } = $$props;
+		validate_slots('Router', slots, []);
+		let { routes = {} } = $$props;
+		let { prefix = '' } = $$props;
+		let { restoreScrollState = false } = $$props;
+
+		/**
+	 * Container for a route: path, component
+	 */
+		class RouteItem {
+			/**
+	 * Initializes the object and creates a regular expression from the path, using regexparam.
+	 *
+	 * @param {string} path - Path to the route (must start with '/' or '*')
+	 * @param {SvelteComponent|WrappedComponent} component - Svelte component for the route, optionally wrapped
+	 */
+			constructor(path, component) {
+				if (!component || typeof component != 'function' && (typeof component != 'object' || component._sveltesparouter !== true)) {
+					throw Error('Invalid component object');
+				}
+
+				// Path must be a regular or expression, or a string starting with '/' or '*'
+				if (!path || typeof path == 'string' && (path.length < 1 || path.charAt(0) != '/' && path.charAt(0) != '*') || typeof path == 'object' && !(path instanceof RegExp)) {
+					throw Error('Invalid value for "path" argument - strings must start with / or *');
+				}
+
+				const { pattern, keys } = parse(path);
+				this.path = path;
+
+				// Check if the component is wrapped and we have conditions
+				if (typeof component == 'object' && component._sveltesparouter === true) {
+					this.component = component.component;
+					this.conditions = component.conditions || [];
+					this.userData = component.userData;
+					this.props = component.props || {};
+				} else {
+					// Convert the component to a function that returns a Promise, to normalize it
+					this.component = () => Promise.resolve(component);
+
+					this.conditions = [];
+					this.props = {};
+				}
+
+				this._pattern = pattern;
+				this._keys = keys;
+			}
+
+			/**
+	 * Checks if `path` matches the current route.
+	 * If there's a match, will return the list of parameters from the URL (if any).
+	 * In case of no match, the method will return `null`.
+	 *
+	 * @param {string} path - Path to test
+	 * @returns {null|Object.<string, string>} List of paramters from the URL if there's a match, or `null` otherwise.
+	 */
+			match(path) {
+				// If there's a prefix, check if it matches the start of the path.
+				// If not, bail early, else remove it before we run the matching.
+				if (prefix) {
+					if (typeof prefix == 'string') {
+						if (path.startsWith(prefix)) {
+							path = path.substr(prefix.length) || '/';
+						} else {
+							return null;
+						}
+					} else if (prefix instanceof RegExp) {
+						const match = path.match(prefix);
+
+						if (match && match[0]) {
+							path = path.substr(match[0].length) || '/';
+						} else {
+							return null;
+						}
+					}
+				}
+
+				// Check if the pattern matches
+				const matches = this._pattern.exec(path);
+
+				if (matches === null) {
+					return null;
+				}
+
+				// If the input was a regular expression, this._keys would be false, so return matches as is
+				if (this._keys === false) {
+					return matches;
+				}
+
+				const out = {};
+				let i = 0;
+
+				while (i < this._keys.length) {
+					// In the match parameters, URL-decode all values
+					try {
+						out[this._keys[i]] = decodeURIComponent(matches[i + 1] || '') || null;
+					} catch(e) {
+						out[this._keys[i]] = null;
+					}
+
+					i++;
+				}
+
+				return out;
+			}
+
+			/**
+	 * Dictionary with route details passed to the pre-conditions functions, as well as the `routeLoading`, `routeLoaded` and `conditionsFailed` events
+	 * @typedef {Object} RouteDetail
+	 * @property {string|RegExp} route - Route matched as defined in the route definition (could be a string or a reguar expression object)
+	 * @property {string} location - Location path
+	 * @property {string} querystring - Querystring from the hash
+	 * @property {object} [userData] - Custom data passed by the user
+	 * @property {SvelteComponent} [component] - Svelte component (only in `routeLoaded` events)
+	 * @property {string} [name] - Name of the Svelte component (only in `routeLoaded` events)
+	 */
+			/**
+	 * Executes all conditions (if any) to control whether the route can be shown. Conditions are executed in the order they are defined, and if a condition fails, the following ones aren't executed.
+	 * 
+	 * @param {RouteDetail} detail - Route detail
+	 * @returns {boolean} Returns true if all the conditions succeeded
+	 */
+			async checkConditions(detail) {
+				for (let i = 0; i < this.conditions.length; i++) {
+					if (!await this.conditions[i](detail)) {
+						return false;
+					}
+				}
+
+				return true;
+			}
+		}
+
+		// Set up all routes
+		const routesList = [];
+
+		if (routes instanceof Map) {
+			// If it's a map, iterate on it right away
+			routes.forEach((route, path) => {
+				routesList.push(new RouteItem(path, route));
+			});
+		} else {
+			// We have an object, so iterate on its own properties
+			Object.keys(routes).forEach(path => {
+				routesList.push(new RouteItem(path, routes[path]));
+			});
+		}
+
+		// Props for the component to render
+		let component = null;
+
+		let componentParams = null;
+		let props = {};
+
+		// Event dispatcher from Svelte
+		const dispatch = createEventDispatcher();
+
+		// Just like dispatch, but executes on the next iteration of the event loop
+		async function dispatchNextTick(name, detail) {
+			// Execute this code when the current call stack is complete
+			await tick();
+
+			dispatch(name, detail);
+		}
+
+		// If this is set, then that means we have popped into this var the state of our last scroll position
+		let previousScrollState = null;
+
+		let popStateChanged = null;
+
+		if (restoreScrollState) {
+			popStateChanged = event => {
+				// If this event was from our history.replaceState, event.state will contain
+				// our scroll history. Otherwise, event.state will be null (like on forward
+				// navigation)
+				if (event.state && (event.state.__svelte_spa_router_scrollY || event.state.__svelte_spa_router_scrollX)) {
+					previousScrollState = event.state;
+				} else {
+					previousScrollState = null;
+				}
+			};
+
+			// This is removed in the destroy() invocation below
+			window.addEventListener('popstate', popStateChanged);
+
+			afterUpdate(() => {
+				restoreScroll(previousScrollState);
+			});
+		}
+
+		// Always have the latest value of loc
+		let lastLoc = null;
+
+		// Current object of the component loaded
+		let componentObj = null;
+
+		// Handle hash change events
+		// Listen to changes in the $loc store and update the page
+		// Do not use the $: syntax because it gets triggered by too many things
+		const unsubscribeLoc = loc.subscribe(async newLoc => {
+			lastLoc = newLoc;
+
+			// Find a route matching the location
+			let i = 0;
+
+			while (i < routesList.length) {
+				const match = routesList[i].match(newLoc.location);
+
+				if (!match) {
+					i++;
+					continue;
+				}
+
+				const detail = {
+					route: routesList[i].path,
+					location: newLoc.location,
+					querystring: newLoc.querystring,
+					userData: routesList[i].userData,
+					params: match && typeof match == 'object' && Object.keys(match).length
+					? match
+					: null
+				};
+
+				// Check if the route can be loaded - if all conditions succeed
+				if (!await routesList[i].checkConditions(detail)) {
+					// Don't display anything
+					$$invalidate(0, component = null);
+
+					componentObj = null;
+
+					// Trigger an event to notify the user, then exit
+					dispatchNextTick('conditionsFailed', detail);
+
+					return;
+				}
+
+				// Trigger an event to alert that we're loading the route
+				// We need to clone the object on every event invocation so we don't risk the object to be modified in the next tick
+				dispatchNextTick('routeLoading', Object.assign({}, detail));
+
+				// If there's a component to show while we're loading the route, display it
+				const obj = routesList[i].component;
+
+				// Do not replace the component if we're loading the same one as before, to avoid the route being unmounted and re-mounted
+				if (componentObj != obj) {
+					if (obj.loading) {
+						$$invalidate(0, component = obj.loading);
+						componentObj = obj;
+						$$invalidate(1, componentParams = obj.loadingParams);
+						$$invalidate(2, props = {});
+
+						// Trigger the routeLoaded event for the loading component
+						// Create a copy of detail so we don't modify the object for the dynamic route (and the dynamic route doesn't modify our object too)
+						dispatchNextTick('routeLoaded', Object.assign({}, detail, {
+							component,
+							name: component.name,
+							params: componentParams
+						}));
+					} else {
+						$$invalidate(0, component = null);
+						componentObj = null;
+					}
+
+					// Invoke the Promise
+					const loaded = await obj();
+
+					// Now that we're here, after the promise resolved, check if we still want this component, as the user might have navigated to another page in the meanwhile
+					if (newLoc != lastLoc) {
+						// Don't update the component, just exit
+						return;
+					}
+
+					// If there is a "default" property, which is used by async routes, then pick that
+					$$invalidate(0, component = loaded && loaded.default || loaded);
+
+					componentObj = obj;
+				}
+
+				// Set componentParams only if we have a match, to avoid a warning similar to `<Component> was created with unknown prop 'params'`
+				// Of course, this assumes that developers always add a "params" prop when they are expecting parameters
+				if (match && typeof match == 'object' && Object.keys(match).length) {
+					$$invalidate(1, componentParams = match);
+				} else {
+					$$invalidate(1, componentParams = null);
+				}
+
+				// Set static props, if any
+				$$invalidate(2, props = routesList[i].props);
+
+				// Dispatch the routeLoaded event then exit
+				// We need to clone the object on every event invocation so we don't risk the object to be modified in the next tick
+				dispatchNextTick('routeLoaded', Object.assign({}, detail, {
+					component,
+					name: component.name,
+					params: componentParams
+				})).then(() => {
+					params.set(componentParams);
+				});
+
+				return;
+			}
+
+			// If we're still here, there was no match, so show the empty component
+			$$invalidate(0, component = null);
+
+			componentObj = null;
+			params.set(undefined);
+		});
+
+		onDestroy(() => {
+			unsubscribeLoc();
+			popStateChanged && window.removeEventListener('popstate', popStateChanged);
+		});
+
+		const writable_props = ['routes', 'prefix', 'restoreScrollState'];
+
+		Object_1.keys($$props).forEach(key => {
+			if (!~writable_props.indexOf(key) && key.slice(0, 2) !== '$$' && key !== 'slot') console_1$1.warn(`<Router> was created with unknown prop '${key}'`);
+		});
+
+		function routeEvent_handler(event) {
+			bubble.call(this, $$self, event);
+		}
+
+		function routeEvent_handler_1(event) {
+			bubble.call(this, $$self, event);
+		}
+
+		$$self.$$set = $$props => {
+			if ('routes' in $$props) $$invalidate(3, routes = $$props.routes);
+			if ('prefix' in $$props) $$invalidate(4, prefix = $$props.prefix);
+			if ('restoreScrollState' in $$props) $$invalidate(5, restoreScrollState = $$props.restoreScrollState);
+		};
+
+		$$self.$capture_state = () => ({
+			readable,
+			writable,
+			derived,
+			tick,
+			getLocation,
+			loc,
+			location,
+			querystring,
+			params,
+			push,
+			pop,
+			replace,
+			link: link$1,
+			restoreScroll,
+			updateLink,
+			linkOpts,
+			scrollstateHistoryHandler,
+			onDestroy,
+			createEventDispatcher,
+			afterUpdate,
+			parse,
+			routes,
+			prefix,
+			restoreScrollState,
+			RouteItem,
+			routesList,
+			component,
+			componentParams,
+			props,
+			dispatch,
+			dispatchNextTick,
+			previousScrollState,
+			popStateChanged,
+			lastLoc,
+			componentObj,
+			unsubscribeLoc
+		});
+
+		$$self.$inject_state = $$props => {
+			if ('routes' in $$props) $$invalidate(3, routes = $$props.routes);
+			if ('prefix' in $$props) $$invalidate(4, prefix = $$props.prefix);
+			if ('restoreScrollState' in $$props) $$invalidate(5, restoreScrollState = $$props.restoreScrollState);
+			if ('component' in $$props) $$invalidate(0, component = $$props.component);
+			if ('componentParams' in $$props) $$invalidate(1, componentParams = $$props.componentParams);
+			if ('props' in $$props) $$invalidate(2, props = $$props.props);
+			if ('previousScrollState' in $$props) previousScrollState = $$props.previousScrollState;
+			if ('popStateChanged' in $$props) popStateChanged = $$props.popStateChanged;
+			if ('lastLoc' in $$props) lastLoc = $$props.lastLoc;
+			if ('componentObj' in $$props) componentObj = $$props.componentObj;
+		};
+
+		if ($$props && "$$inject" in $$props) {
+			$$self.$inject_state($$props.$$inject);
+		}
+
+		$$self.$$.update = () => {
+			if ($$self.$$.dirty & /*restoreScrollState*/ 32) {
+				// Update history.scrollRestoration depending on restoreScrollState
+				history.scrollRestoration = restoreScrollState ? 'manual' : 'auto';
+			}
+		};
+
+		return [
+			component,
+			componentParams,
+			props,
+			routes,
+			prefix,
+			restoreScrollState,
+			routeEvent_handler,
+			routeEvent_handler_1
+		];
+	}
+
+	class Router extends SvelteComponentDev {
+		constructor(options) {
+			super(options);
+
+			init(this, options, instance$5, create_fragment$5, safe_not_equal, {
+				routes: 3,
+				prefix: 4,
+				restoreScrollState: 5
+			});
+
+			dispatch_dev("SvelteRegisterComponent", {
+				component: this,
+				tagName: "Router",
+				options,
+				id: create_fragment$5.name
+			});
+		}
+
+		get routes() {
+			throw new Error_1$1("<Router>: Props cannot be read directly from the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+
+		set routes(value) {
+			throw new Error_1$1("<Router>: Props cannot be set directly on the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+
+		get prefix() {
+			throw new Error_1$1("<Router>: Props cannot be read directly from the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+
+		set prefix(value) {
+			throw new Error_1$1("<Router>: Props cannot be set directly on the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+
+		get restoreScrollState() {
+			throw new Error_1$1("<Router>: Props cannot be read directly from the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+
+		set restoreScrollState(value) {
+			throw new Error_1$1("<Router>: Props cannot be set directly on the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+	}
+
+	/**
+	 * marked v15.0.12 - a markdown parser
+	 * Copyright (c) 2011-2025, Christopher Jeffrey. (MIT Licensed)
+	 * https://github.com/markedjs/marked
+	 */
+
+	/**
+	 * DO NOT EDIT THIS FILE
+	 * The code in this file is generated from files in ./src/
+	 */
+
+
+	// src/defaults.ts
+	function _getDefaults() {
+	  return {
+	    async: false,
+	    breaks: false,
+	    extensions: null,
+	    gfm: true,
+	    hooks: null,
+	    pedantic: false,
+	    renderer: null,
+	    silent: false,
+	    tokenizer: null,
+	    walkTokens: null
+	  };
+	}
+	var _defaults = _getDefaults();
+	function changeDefaults(newDefaults) {
+	  _defaults = newDefaults;
+	}
+
+	// src/rules.ts
+	var noopTest = { exec: () => null };
+	function edit(regex, opt = "") {
+	  let source = typeof regex === "string" ? regex : regex.source;
+	  const obj = {
+	    replace: (name, val) => {
+	      let valSource = typeof val === "string" ? val : val.source;
+	      valSource = valSource.replace(other.caret, "$1");
+	      source = source.replace(name, valSource);
+	      return obj;
+	    },
+	    getRegex: () => {
+	      return new RegExp(source, opt);
+	    }
+	  };
+	  return obj;
+	}
+	var other = {
+	  codeRemoveIndent: /^(?: {1,4}| {0,3}\t)/gm,
+	  outputLinkReplace: /\\([\[\]])/g,
+	  indentCodeCompensation: /^(\s+)(?:```)/,
+	  beginningSpace: /^\s+/,
+	  endingHash: /#$/,
+	  startingSpaceChar: /^ /,
+	  endingSpaceChar: / $/,
+	  nonSpaceChar: /[^ ]/,
+	  newLineCharGlobal: /\n/g,
+	  tabCharGlobal: /\t/g,
+	  multipleSpaceGlobal: /\s+/g,
+	  blankLine: /^[ \t]*$/,
+	  doubleBlankLine: /\n[ \t]*\n[ \t]*$/,
+	  blockquoteStart: /^ {0,3}>/,
+	  blockquoteSetextReplace: /\n {0,3}((?:=+|-+) *)(?=\n|$)/g,
+	  blockquoteSetextReplace2: /^ {0,3}>[ \t]?/gm,
+	  listReplaceTabs: /^\t+/,
+	  listReplaceNesting: /^ {1,4}(?=( {4})*[^ ])/g,
+	  listIsTask: /^\[[ xX]\] /,
+	  listReplaceTask: /^\[[ xX]\] +/,
+	  anyLine: /\n.*\n/,
+	  hrefBrackets: /^<(.*)>$/,
+	  tableDelimiter: /[:|]/,
+	  tableAlignChars: /^\||\| *$/g,
+	  tableRowBlankLine: /\n[ \t]*$/,
+	  tableAlignRight: /^ *-+: *$/,
+	  tableAlignCenter: /^ *:-+: *$/,
+	  tableAlignLeft: /^ *:-+ *$/,
+	  startATag: /^<a /i,
+	  endATag: /^<\/a>/i,
+	  startPreScriptTag: /^<(pre|code|kbd|script)(\s|>)/i,
+	  endPreScriptTag: /^<\/(pre|code|kbd|script)(\s|>)/i,
+	  startAngleBracket: /^</,
+	  endAngleBracket: />$/,
+	  pedanticHrefTitle: /^([^'"]*[^\s])\s+(['"])(.*)\2/,
+	  unicodeAlphaNumeric: /[\p{L}\p{N}]/u,
+	  escapeTest: /[&<>"']/,
+	  escapeReplace: /[&<>"']/g,
+	  escapeTestNoEncode: /[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/,
+	  escapeReplaceNoEncode: /[<>"']|&(?!(#\d{1,7}|#[Xx][a-fA-F0-9]{1,6}|\w+);)/g,
+	  unescapeTest: /&(#(?:\d+)|(?:#x[0-9A-Fa-f]+)|(?:\w+));?/ig,
+	  caret: /(^|[^\[])\^/g,
+	  percentDecode: /%25/g,
+	  findPipe: /\|/g,
+	  splitPipe: / \|/,
+	  slashPipe: /\\\|/g,
+	  carriageReturn: /\r\n|\r/g,
+	  spaceLine: /^ +$/gm,
+	  notSpaceStart: /^\S*/,
+	  endingNewline: /\n$/,
+	  listItemRegex: (bull) => new RegExp(`^( {0,3}${bull})((?:[	 ][^\\n]*)?(?:\\n|$))`),
+	  nextBulletRegex: (indent) => new RegExp(`^ {0,${Math.min(3, indent - 1)}}(?:[*+-]|\\d{1,9}[.)])((?:[ 	][^\\n]*)?(?:\\n|$))`),
+	  hrRegex: (indent) => new RegExp(`^ {0,${Math.min(3, indent - 1)}}((?:- *){3,}|(?:_ *){3,}|(?:\\* *){3,})(?:\\n+|$)`),
+	  fencesBeginRegex: (indent) => new RegExp(`^ {0,${Math.min(3, indent - 1)}}(?:\`\`\`|~~~)`),
+	  headingBeginRegex: (indent) => new RegExp(`^ {0,${Math.min(3, indent - 1)}}#`),
+	  htmlBeginRegex: (indent) => new RegExp(`^ {0,${Math.min(3, indent - 1)}}<(?:[a-z].*>|!--)`, "i")
+	};
+	var newline = /^(?:[ \t]*(?:\n|$))+/;
+	var blockCode = /^((?: {4}| {0,3}\t)[^\n]+(?:\n(?:[ \t]*(?:\n|$))*)?)+/;
+	var fences = /^ {0,3}(`{3,}(?=[^`\n]*(?:\n|$))|~{3,})([^\n]*)(?:\n|$)(?:|([\s\S]*?)(?:\n|$))(?: {0,3}\1[~`]* *(?=\n|$)|$)/;
+	var hr = /^ {0,3}((?:-[\t ]*){3,}|(?:_[ \t]*){3,}|(?:\*[ \t]*){3,})(?:\n+|$)/;
+	var heading = /^ {0,3}(#{1,6})(?=\s|$)(.*)(?:\n+|$)/;
+	var bullet = /(?:[*+-]|\d{1,9}[.)])/;
+	var lheadingCore = /^(?!bull |blockCode|fences|blockquote|heading|html|table)((?:.|\n(?!\s*?\n|bull |blockCode|fences|blockquote|heading|html|table))+?)\n {0,3}(=+|-+) *(?:\n+|$)/;
+	var lheading = edit(lheadingCore).replace(/bull/g, bullet).replace(/blockCode/g, /(?: {4}| {0,3}\t)/).replace(/fences/g, / {0,3}(?:`{3,}|~{3,})/).replace(/blockquote/g, / {0,3}>/).replace(/heading/g, / {0,3}#{1,6}/).replace(/html/g, / {0,3}<[^\n>]+>\n/).replace(/\|table/g, "").getRegex();
+	var lheadingGfm = edit(lheadingCore).replace(/bull/g, bullet).replace(/blockCode/g, /(?: {4}| {0,3}\t)/).replace(/fences/g, / {0,3}(?:`{3,}|~{3,})/).replace(/blockquote/g, / {0,3}>/).replace(/heading/g, / {0,3}#{1,6}/).replace(/html/g, / {0,3}<[^\n>]+>\n/).replace(/table/g, / {0,3}\|?(?:[:\- ]*\|)+[\:\- ]*\n/).getRegex();
+	var _paragraph = /^([^\n]+(?:\n(?!hr|heading|lheading|blockquote|fences|list|html|table| +\n)[^\n]+)*)/;
+	var blockText = /^[^\n]+/;
+	var _blockLabel = /(?!\s*\])(?:\\.|[^\[\]\\])+/;
+	var def = edit(/^ {0,3}\[(label)\]: *(?:\n[ \t]*)?([^<\s][^\s]*|<.*?>)(?:(?: +(?:\n[ \t]*)?| *\n[ \t]*)(title))? *(?:\n+|$)/).replace("label", _blockLabel).replace("title", /(?:"(?:\\"?|[^"\\])*"|'[^'\n]*(?:\n[^'\n]+)*\n?'|\([^()]*\))/).getRegex();
+	var list = edit(/^( {0,3}bull)([ \t][^\n]+?)?(?:\n|$)/).replace(/bull/g, bullet).getRegex();
+	var _tag = "address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|nav|noframes|ol|optgroup|option|p|param|search|section|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul";
+	var _comment = /<!--(?:-?>|[\s\S]*?(?:-->|$))/;
+	var html = edit(
+	  "^ {0,3}(?:<(script|pre|style|textarea)[\\s>][\\s\\S]*?(?:</\\1>[^\\n]*\\n+|$)|comment[^\\n]*(\\n+|$)|<\\?[\\s\\S]*?(?:\\?>\\n*|$)|<![A-Z][\\s\\S]*?(?:>\\n*|$)|<!\\[CDATA\\[[\\s\\S]*?(?:\\]\\]>\\n*|$)|</?(tag)(?: +|\\n|/?>)[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$)|<(?!script|pre|style|textarea)([a-z][\\w-]*)(?:attribute)*? */?>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$)|</(?!script|pre|style|textarea)[a-z][\\w-]*\\s*>(?=[ \\t]*(?:\\n|$))[\\s\\S]*?(?:(?:\\n[ 	]*)+\\n|$))",
+	  "i"
+	).replace("comment", _comment).replace("tag", _tag).replace("attribute", / +[a-zA-Z:_][\w.:-]*(?: *= *"[^"\n]*"| *= *'[^'\n]*'| *= *[^\s"'=<>`]+)?/).getRegex();
+	var paragraph = edit(_paragraph).replace("hr", hr).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("|lheading", "").replace("|table", "").replace("blockquote", " {0,3}>").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)]) ").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", _tag).getRegex();
+	var blockquote = edit(/^( {0,3}> ?(paragraph|[^\n]*)(?:\n|$))+/).replace("paragraph", paragraph).getRegex();
+	var blockNormal = {
+	  blockquote,
+	  code: blockCode,
+	  def,
+	  fences,
+	  heading,
+	  hr,
+	  html,
+	  lheading,
+	  list,
+	  newline,
+	  paragraph,
+	  table: noopTest,
+	  text: blockText
+	};
+	var gfmTable = edit(
+	  "^ *([^\\n ].*)\\n {0,3}((?:\\| *)?:?-+:? *(?:\\| *:?-+:? *)*(?:\\| *)?)(?:\\n((?:(?! *\\n|hr|heading|blockquote|code|fences|list|html).*(?:\\n|$))*)\\n*|$)"
+	).replace("hr", hr).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("blockquote", " {0,3}>").replace("code", "(?: {4}| {0,3}	)[^\\n]").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)]) ").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", _tag).getRegex();
+	var blockGfm = {
+	  ...blockNormal,
+	  lheading: lheadingGfm,
+	  table: gfmTable,
+	  paragraph: edit(_paragraph).replace("hr", hr).replace("heading", " {0,3}#{1,6}(?:\\s|$)").replace("|lheading", "").replace("table", gfmTable).replace("blockquote", " {0,3}>").replace("fences", " {0,3}(?:`{3,}(?=[^`\\n]*\\n)|~{3,})[^\\n]*\\n").replace("list", " {0,3}(?:[*+-]|1[.)]) ").replace("html", "</?(?:tag)(?: +|\\n|/?>)|<(?:script|pre|style|textarea|!--)").replace("tag", _tag).getRegex()
+	};
+	var blockPedantic = {
+	  ...blockNormal,
+	  html: edit(
+	    `^ *(?:comment *(?:\\n|\\s*$)|<(tag)[\\s\\S]+?</\\1> *(?:\\n{2,}|\\s*$)|<tag(?:"[^"]*"|'[^']*'|\\s[^'"/>\\s]*)*?/?> *(?:\\n{2,}|\\s*$))`
+	  ).replace("comment", _comment).replace(/tag/g, "(?!(?:a|em|strong|small|s|cite|q|dfn|abbr|data|time|code|var|samp|kbd|sub|sup|i|b|u|mark|ruby|rt|rp|bdi|bdo|span|br|wbr|ins|del|img)\\b)\\w+(?!:|[^\\w\\s@]*@)\\b").getRegex(),
+	  def: /^ *\[([^\]]+)\]: *<?([^\s>]+)>?(?: +(["(][^\n]+[")]))? *(?:\n+|$)/,
+	  heading: /^(#{1,6})(.*)(?:\n+|$)/,
+	  fences: noopTest,
+	  // fences not supported
+	  lheading: /^(.+?)\n {0,3}(=+|-+) *(?:\n+|$)/,
+	  paragraph: edit(_paragraph).replace("hr", hr).replace("heading", " *#{1,6} *[^\n]").replace("lheading", lheading).replace("|table", "").replace("blockquote", " {0,3}>").replace("|fences", "").replace("|list", "").replace("|html", "").replace("|tag", "").getRegex()
+	};
+	var escape = /^\\([!"#$%&'()*+,\-./:;<=>?@\[\]\\^_`{|}~])/;
+	var inlineCode = /^(`+)([^`]|[^`][\s\S]*?[^`])\1(?!`)/;
+	var br = /^( {2,}|\\)\n(?!\s*$)/;
+	var inlineText = /^(`+|[^`])(?:(?= {2,}\n)|[\s\S]*?(?:(?=[\\<!\[`*_]|\b_|$)|[^ ](?= {2,}\n)))/;
+	var _punctuation = /[\p{P}\p{S}]/u;
+	var _punctuationOrSpace = /[\s\p{P}\p{S}]/u;
+	var _notPunctuationOrSpace = /[^\s\p{P}\p{S}]/u;
+	var punctuation = edit(/^((?![*_])punctSpace)/, "u").replace(/punctSpace/g, _punctuationOrSpace).getRegex();
+	var _punctuationGfmStrongEm = /(?!~)[\p{P}\p{S}]/u;
+	var _punctuationOrSpaceGfmStrongEm = /(?!~)[\s\p{P}\p{S}]/u;
+	var _notPunctuationOrSpaceGfmStrongEm = /(?:[^\s\p{P}\p{S}]|~)/u;
+	var blockSkip = /\[[^[\]]*?\]\((?:\\.|[^\\\(\)]|\((?:\\.|[^\\\(\)])*\))*\)|`[^`]*?`|<[^<>]*?>/g;
+	var emStrongLDelimCore = /^(?:\*+(?:((?!\*)punct)|[^\s*]))|^_+(?:((?!_)punct)|([^\s_]))/;
+	var emStrongLDelim = edit(emStrongLDelimCore, "u").replace(/punct/g, _punctuation).getRegex();
+	var emStrongLDelimGfm = edit(emStrongLDelimCore, "u").replace(/punct/g, _punctuationGfmStrongEm).getRegex();
+	var emStrongRDelimAstCore = "^[^_*]*?__[^_*]*?\\*[^_*]*?(?=__)|[^*]+(?=[^*])|(?!\\*)punct(\\*+)(?=[\\s]|$)|notPunctSpace(\\*+)(?!\\*)(?=punctSpace|$)|(?!\\*)punctSpace(\\*+)(?=notPunctSpace)|[\\s](\\*+)(?!\\*)(?=punct)|(?!\\*)punct(\\*+)(?!\\*)(?=punct)|notPunctSpace(\\*+)(?=notPunctSpace)";
+	var emStrongRDelimAst = edit(emStrongRDelimAstCore, "gu").replace(/notPunctSpace/g, _notPunctuationOrSpace).replace(/punctSpace/g, _punctuationOrSpace).replace(/punct/g, _punctuation).getRegex();
+	var emStrongRDelimAstGfm = edit(emStrongRDelimAstCore, "gu").replace(/notPunctSpace/g, _notPunctuationOrSpaceGfmStrongEm).replace(/punctSpace/g, _punctuationOrSpaceGfmStrongEm).replace(/punct/g, _punctuationGfmStrongEm).getRegex();
+	var emStrongRDelimUnd = edit(
+	  "^[^_*]*?\\*\\*[^_*]*?_[^_*]*?(?=\\*\\*)|[^_]+(?=[^_])|(?!_)punct(_+)(?=[\\s]|$)|notPunctSpace(_+)(?!_)(?=punctSpace|$)|(?!_)punctSpace(_+)(?=notPunctSpace)|[\\s](_+)(?!_)(?=punct)|(?!_)punct(_+)(?!_)(?=punct)",
+	  "gu"
+	).replace(/notPunctSpace/g, _notPunctuationOrSpace).replace(/punctSpace/g, _punctuationOrSpace).replace(/punct/g, _punctuation).getRegex();
+	var anyPunctuation = edit(/\\(punct)/, "gu").replace(/punct/g, _punctuation).getRegex();
+	var autolink = edit(/^<(scheme:[^\s\x00-\x1f<>]*|email)>/).replace("scheme", /[a-zA-Z][a-zA-Z0-9+.-]{1,31}/).replace("email", /[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+(@)[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+(?![-_])/).getRegex();
+	var _inlineComment = edit(_comment).replace("(?:-->|$)", "-->").getRegex();
+	var tag = edit(
+	  "^comment|^</[a-zA-Z][\\w:-]*\\s*>|^<[a-zA-Z][\\w-]*(?:attribute)*?\\s*/?>|^<\\?[\\s\\S]*?\\?>|^<![a-zA-Z]+\\s[\\s\\S]*?>|^<!\\[CDATA\\[[\\s\\S]*?\\]\\]>"
+	).replace("comment", _inlineComment).replace("attribute", /\s+[a-zA-Z:_][\w.:-]*(?:\s*=\s*"[^"]*"|\s*=\s*'[^']*'|\s*=\s*[^\s"'=<>`]+)?/).getRegex();
+	var _inlineLabel = /(?:\[(?:\\.|[^\[\]\\])*\]|\\.|`[^`]*`|[^\[\]\\`])*?/;
+	var link = edit(/^!?\[(label)\]\(\s*(href)(?:(?:[ \t]*(?:\n[ \t]*)?)(title))?\s*\)/).replace("label", _inlineLabel).replace("href", /<(?:\\.|[^\n<>\\])+>|[^ \t\n\x00-\x1f]*/).replace("title", /"(?:\\"?|[^"\\])*"|'(?:\\'?|[^'\\])*'|\((?:\\\)?|[^)\\])*\)/).getRegex();
+	var reflink = edit(/^!?\[(label)\]\[(ref)\]/).replace("label", _inlineLabel).replace("ref", _blockLabel).getRegex();
+	var nolink = edit(/^!?\[(ref)\](?:\[\])?/).replace("ref", _blockLabel).getRegex();
+	var reflinkSearch = edit("reflink|nolink(?!\\()", "g").replace("reflink", reflink).replace("nolink", nolink).getRegex();
+	var inlineNormal = {
+	  _backpedal: noopTest,
+	  // only used for GFM url
+	  anyPunctuation,
+	  autolink,
+	  blockSkip,
+	  br,
+	  code: inlineCode,
+	  del: noopTest,
+	  emStrongLDelim,
+	  emStrongRDelimAst,
+	  emStrongRDelimUnd,
+	  escape,
+	  link,
+	  nolink,
+	  punctuation,
+	  reflink,
+	  reflinkSearch,
+	  tag,
+	  text: inlineText,
+	  url: noopTest
+	};
+	var inlinePedantic = {
+	  ...inlineNormal,
+	  link: edit(/^!?\[(label)\]\((.*?)\)/).replace("label", _inlineLabel).getRegex(),
+	  reflink: edit(/^!?\[(label)\]\s*\[([^\]]*)\]/).replace("label", _inlineLabel).getRegex()
+	};
+	var inlineGfm = {
+	  ...inlineNormal,
+	  emStrongRDelimAst: emStrongRDelimAstGfm,
+	  emStrongLDelim: emStrongLDelimGfm,
+	  url: edit(/^((?:ftp|https?):\/\/|www\.)(?:[a-zA-Z0-9\-]+\.?)+[^\s<]*|^email/, "i").replace("email", /[A-Za-z0-9._+-]+(@)[a-zA-Z0-9-_]+(?:\.[a-zA-Z0-9-_]*[a-zA-Z0-9])+(?![-_])/).getRegex(),
+	  _backpedal: /(?:[^?!.,:;*_'"~()&]+|\([^)]*\)|&(?![a-zA-Z0-9]+;$)|[?!.,:;*_'"~)]+(?!$))+/,
+	  del: /^(~~?)(?=[^\s~])((?:\\.|[^\\])*?(?:\\.|[^\s~\\]))\1(?=[^~]|$)/,
+	  text: /^([`~]+|[^`~])(?:(?= {2,}\n)|(?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)|[\s\S]*?(?:(?=[\\<!\[`*~_]|\b_|https?:\/\/|ftp:\/\/|www\.|$)|[^ ](?= {2,}\n)|[^a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-](?=[a-zA-Z0-9.!#$%&'*+\/=?_`{\|}~-]+@)))/
+	};
+	var inlineBreaks = {
+	  ...inlineGfm,
+	  br: edit(br).replace("{2,}", "*").getRegex(),
+	  text: edit(inlineGfm.text).replace("\\b_", "\\b_| {2,}\\n").replace(/\{2,\}/g, "*").getRegex()
+	};
+	var block = {
+	  normal: blockNormal,
+	  gfm: blockGfm,
+	  pedantic: blockPedantic
+	};
+	var inline = {
+	  normal: inlineNormal,
+	  gfm: inlineGfm,
+	  breaks: inlineBreaks,
+	  pedantic: inlinePedantic
+	};
+
+	// src/helpers.ts
+	var escapeReplacements = {
+	  "&": "&amp;",
+	  "<": "&lt;",
+	  ">": "&gt;",
+	  '"': "&quot;",
+	  "'": "&#39;"
+	};
+	var getEscapeReplacement = (ch) => escapeReplacements[ch];
+	function escape2(html2, encode) {
+	  if (encode) {
+	    if (other.escapeTest.test(html2)) {
+	      return html2.replace(other.escapeReplace, getEscapeReplacement);
+	    }
+	  } else {
+	    if (other.escapeTestNoEncode.test(html2)) {
+	      return html2.replace(other.escapeReplaceNoEncode, getEscapeReplacement);
+	    }
+	  }
+	  return html2;
+	}
+	function cleanUrl(href) {
+	  try {
+	    href = encodeURI(href).replace(other.percentDecode, "%");
+	  } catch {
+	    return null;
+	  }
+	  return href;
+	}
+	function splitCells(tableRow, count) {
+	  const row = tableRow.replace(other.findPipe, (match, offset, str) => {
+	    let escaped = false;
+	    let curr = offset;
+	    while (--curr >= 0 && str[curr] === "\\") escaped = !escaped;
+	    if (escaped) {
+	      return "|";
+	    } else {
+	      return " |";
+	    }
+	  }), cells = row.split(other.splitPipe);
+	  let i = 0;
+	  if (!cells[0].trim()) {
+	    cells.shift();
+	  }
+	  if (cells.length > 0 && !cells.at(-1)?.trim()) {
+	    cells.pop();
+	  }
+	  if (count) {
+	    if (cells.length > count) {
+	      cells.splice(count);
+	    } else {
+	      while (cells.length < count) cells.push("");
+	    }
+	  }
+	  for (; i < cells.length; i++) {
+	    cells[i] = cells[i].trim().replace(other.slashPipe, "|");
+	  }
+	  return cells;
+	}
+	function rtrim(str, c, invert) {
+	  const l = str.length;
+	  if (l === 0) {
+	    return "";
+	  }
+	  let suffLen = 0;
+	  while (suffLen < l) {
+	    const currChar = str.charAt(l - suffLen - 1);
+	    if (currChar === c && !invert) {
+	      suffLen++;
+	    } else if (currChar !== c && invert) {
+	      suffLen++;
+	    } else {
+	      break;
+	    }
+	  }
+	  return str.slice(0, l - suffLen);
+	}
+	function findClosingBracket(str, b) {
+	  if (str.indexOf(b[1]) === -1) {
+	    return -1;
+	  }
+	  let level = 0;
+	  for (let i = 0; i < str.length; i++) {
+	    if (str[i] === "\\") {
+	      i++;
+	    } else if (str[i] === b[0]) {
+	      level++;
+	    } else if (str[i] === b[1]) {
+	      level--;
+	      if (level < 0) {
+	        return i;
+	      }
+	    }
+	  }
+	  if (level > 0) {
+	    return -2;
+	  }
+	  return -1;
+	}
+
+	// src/Tokenizer.ts
+	function outputLink(cap, link2, raw, lexer2, rules) {
+	  const href = link2.href;
+	  const title = link2.title || null;
+	  const text = cap[1].replace(rules.other.outputLinkReplace, "$1");
+	  lexer2.state.inLink = true;
+	  const token = {
+	    type: cap[0].charAt(0) === "!" ? "image" : "link",
+	    raw,
+	    href,
+	    title,
+	    text,
+	    tokens: lexer2.inlineTokens(text)
+	  };
+	  lexer2.state.inLink = false;
+	  return token;
+	}
+	function indentCodeCompensation(raw, text, rules) {
+	  const matchIndentToCode = raw.match(rules.other.indentCodeCompensation);
+	  if (matchIndentToCode === null) {
+	    return text;
+	  }
+	  const indentToCode = matchIndentToCode[1];
+	  return text.split("\n").map((node) => {
+	    const matchIndentInNode = node.match(rules.other.beginningSpace);
+	    if (matchIndentInNode === null) {
+	      return node;
+	    }
+	    const [indentInNode] = matchIndentInNode;
+	    if (indentInNode.length >= indentToCode.length) {
+	      return node.slice(indentToCode.length);
+	    }
+	    return node;
+	  }).join("\n");
+	}
+	var _Tokenizer = class {
+	  options;
+	  rules;
+	  // set by the lexer
+	  lexer;
+	  // set by the lexer
+	  constructor(options2) {
+	    this.options = options2 || _defaults;
+	  }
+	  space(src) {
+	    const cap = this.rules.block.newline.exec(src);
+	    if (cap && cap[0].length > 0) {
+	      return {
+	        type: "space",
+	        raw: cap[0]
+	      };
+	    }
+	  }
+	  code(src) {
+	    const cap = this.rules.block.code.exec(src);
+	    if (cap) {
+	      const text = cap[0].replace(this.rules.other.codeRemoveIndent, "");
+	      return {
+	        type: "code",
+	        raw: cap[0],
+	        codeBlockStyle: "indented",
+	        text: !this.options.pedantic ? rtrim(text, "\n") : text
+	      };
+	    }
+	  }
+	  fences(src) {
+	    const cap = this.rules.block.fences.exec(src);
+	    if (cap) {
+	      const raw = cap[0];
+	      const text = indentCodeCompensation(raw, cap[3] || "", this.rules);
+	      return {
+	        type: "code",
+	        raw,
+	        lang: cap[2] ? cap[2].trim().replace(this.rules.inline.anyPunctuation, "$1") : cap[2],
+	        text
+	      };
+	    }
+	  }
+	  heading(src) {
+	    const cap = this.rules.block.heading.exec(src);
+	    if (cap) {
+	      let text = cap[2].trim();
+	      if (this.rules.other.endingHash.test(text)) {
+	        const trimmed = rtrim(text, "#");
+	        if (this.options.pedantic) {
+	          text = trimmed.trim();
+	        } else if (!trimmed || this.rules.other.endingSpaceChar.test(trimmed)) {
+	          text = trimmed.trim();
+	        }
+	      }
+	      return {
+	        type: "heading",
+	        raw: cap[0],
+	        depth: cap[1].length,
+	        text,
+	        tokens: this.lexer.inline(text)
+	      };
+	    }
+	  }
+	  hr(src) {
+	    const cap = this.rules.block.hr.exec(src);
+	    if (cap) {
+	      return {
+	        type: "hr",
+	        raw: rtrim(cap[0], "\n")
+	      };
+	    }
+	  }
+	  blockquote(src) {
+	    const cap = this.rules.block.blockquote.exec(src);
+	    if (cap) {
+	      let lines = rtrim(cap[0], "\n").split("\n");
+	      let raw = "";
+	      let text = "";
+	      const tokens = [];
+	      while (lines.length > 0) {
+	        let inBlockquote = false;
+	        const currentLines = [];
+	        let i;
+	        for (i = 0; i < lines.length; i++) {
+	          if (this.rules.other.blockquoteStart.test(lines[i])) {
+	            currentLines.push(lines[i]);
+	            inBlockquote = true;
+	          } else if (!inBlockquote) {
+	            currentLines.push(lines[i]);
+	          } else {
+	            break;
+	          }
+	        }
+	        lines = lines.slice(i);
+	        const currentRaw = currentLines.join("\n");
+	        const currentText = currentRaw.replace(this.rules.other.blockquoteSetextReplace, "\n    $1").replace(this.rules.other.blockquoteSetextReplace2, "");
+	        raw = raw ? `${raw}
+${currentRaw}` : currentRaw;
+	        text = text ? `${text}
+${currentText}` : currentText;
+	        const top = this.lexer.state.top;
+	        this.lexer.state.top = true;
+	        this.lexer.blockTokens(currentText, tokens, true);
+	        this.lexer.state.top = top;
+	        if (lines.length === 0) {
+	          break;
+	        }
+	        const lastToken = tokens.at(-1);
+	        if (lastToken?.type === "code") {
+	          break;
+	        } else if (lastToken?.type === "blockquote") {
+	          const oldToken = lastToken;
+	          const newText = oldToken.raw + "\n" + lines.join("\n");
+	          const newToken = this.blockquote(newText);
+	          tokens[tokens.length - 1] = newToken;
+	          raw = raw.substring(0, raw.length - oldToken.raw.length) + newToken.raw;
+	          text = text.substring(0, text.length - oldToken.text.length) + newToken.text;
+	          break;
+	        } else if (lastToken?.type === "list") {
+	          const oldToken = lastToken;
+	          const newText = oldToken.raw + "\n" + lines.join("\n");
+	          const newToken = this.list(newText);
+	          tokens[tokens.length - 1] = newToken;
+	          raw = raw.substring(0, raw.length - lastToken.raw.length) + newToken.raw;
+	          text = text.substring(0, text.length - oldToken.raw.length) + newToken.raw;
+	          lines = newText.substring(tokens.at(-1).raw.length).split("\n");
+	          continue;
+	        }
+	      }
+	      return {
+	        type: "blockquote",
+	        raw,
+	        tokens,
+	        text
+	      };
+	    }
+	  }
+	  list(src) {
+	    let cap = this.rules.block.list.exec(src);
+	    if (cap) {
+	      let bull = cap[1].trim();
+	      const isordered = bull.length > 1;
+	      const list2 = {
+	        type: "list",
+	        raw: "",
+	        ordered: isordered,
+	        start: isordered ? +bull.slice(0, -1) : "",
+	        loose: false,
+	        items: []
+	      };
+	      bull = isordered ? `\\d{1,9}\\${bull.slice(-1)}` : `\\${bull}`;
+	      if (this.options.pedantic) {
+	        bull = isordered ? bull : "[*+-]";
+	      }
+	      const itemRegex = this.rules.other.listItemRegex(bull);
+	      let endsWithBlankLine = false;
+	      while (src) {
+	        let endEarly = false;
+	        let raw = "";
+	        let itemContents = "";
+	        if (!(cap = itemRegex.exec(src))) {
+	          break;
+	        }
+	        if (this.rules.block.hr.test(src)) {
+	          break;
+	        }
+	        raw = cap[0];
+	        src = src.substring(raw.length);
+	        let line = cap[2].split("\n", 1)[0].replace(this.rules.other.listReplaceTabs, (t) => " ".repeat(3 * t.length));
+	        let nextLine = src.split("\n", 1)[0];
+	        let blankLine = !line.trim();
+	        let indent = 0;
+	        if (this.options.pedantic) {
+	          indent = 2;
+	          itemContents = line.trimStart();
+	        } else if (blankLine) {
+	          indent = cap[1].length + 1;
+	        } else {
+	          indent = cap[2].search(this.rules.other.nonSpaceChar);
+	          indent = indent > 4 ? 1 : indent;
+	          itemContents = line.slice(indent);
+	          indent += cap[1].length;
+	        }
+	        if (blankLine && this.rules.other.blankLine.test(nextLine)) {
+	          raw += nextLine + "\n";
+	          src = src.substring(nextLine.length + 1);
+	          endEarly = true;
+	        }
+	        if (!endEarly) {
+	          const nextBulletRegex = this.rules.other.nextBulletRegex(indent);
+	          const hrRegex = this.rules.other.hrRegex(indent);
+	          const fencesBeginRegex = this.rules.other.fencesBeginRegex(indent);
+	          const headingBeginRegex = this.rules.other.headingBeginRegex(indent);
+	          const htmlBeginRegex = this.rules.other.htmlBeginRegex(indent);
+	          while (src) {
+	            const rawLine = src.split("\n", 1)[0];
+	            let nextLineWithoutTabs;
+	            nextLine = rawLine;
+	            if (this.options.pedantic) {
+	              nextLine = nextLine.replace(this.rules.other.listReplaceNesting, "  ");
+	              nextLineWithoutTabs = nextLine;
+	            } else {
+	              nextLineWithoutTabs = nextLine.replace(this.rules.other.tabCharGlobal, "    ");
+	            }
+	            if (fencesBeginRegex.test(nextLine)) {
+	              break;
+	            }
+	            if (headingBeginRegex.test(nextLine)) {
+	              break;
+	            }
+	            if (htmlBeginRegex.test(nextLine)) {
+	              break;
+	            }
+	            if (nextBulletRegex.test(nextLine)) {
+	              break;
+	            }
+	            if (hrRegex.test(nextLine)) {
+	              break;
+	            }
+	            if (nextLineWithoutTabs.search(this.rules.other.nonSpaceChar) >= indent || !nextLine.trim()) {
+	              itemContents += "\n" + nextLineWithoutTabs.slice(indent);
+	            } else {
+	              if (blankLine) {
+	                break;
+	              }
+	              if (line.replace(this.rules.other.tabCharGlobal, "    ").search(this.rules.other.nonSpaceChar) >= 4) {
+	                break;
+	              }
+	              if (fencesBeginRegex.test(line)) {
+	                break;
+	              }
+	              if (headingBeginRegex.test(line)) {
+	                break;
+	              }
+	              if (hrRegex.test(line)) {
+	                break;
+	              }
+	              itemContents += "\n" + nextLine;
+	            }
+	            if (!blankLine && !nextLine.trim()) {
+	              blankLine = true;
+	            }
+	            raw += rawLine + "\n";
+	            src = src.substring(rawLine.length + 1);
+	            line = nextLineWithoutTabs.slice(indent);
+	          }
+	        }
+	        if (!list2.loose) {
+	          if (endsWithBlankLine) {
+	            list2.loose = true;
+	          } else if (this.rules.other.doubleBlankLine.test(raw)) {
+	            endsWithBlankLine = true;
+	          }
+	        }
+	        let istask = null;
+	        let ischecked;
+	        if (this.options.gfm) {
+	          istask = this.rules.other.listIsTask.exec(itemContents);
+	          if (istask) {
+	            ischecked = istask[0] !== "[ ] ";
+	            itemContents = itemContents.replace(this.rules.other.listReplaceTask, "");
+	          }
+	        }
+	        list2.items.push({
+	          type: "list_item",
+	          raw,
+	          task: !!istask,
+	          checked: ischecked,
+	          loose: false,
+	          text: itemContents,
+	          tokens: []
+	        });
+	        list2.raw += raw;
+	      }
+	      const lastItem = list2.items.at(-1);
+	      if (lastItem) {
+	        lastItem.raw = lastItem.raw.trimEnd();
+	        lastItem.text = lastItem.text.trimEnd();
+	      } else {
+	        return;
+	      }
+	      list2.raw = list2.raw.trimEnd();
+	      for (let i = 0; i < list2.items.length; i++) {
+	        this.lexer.state.top = false;
+	        list2.items[i].tokens = this.lexer.blockTokens(list2.items[i].text, []);
+	        if (!list2.loose) {
+	          const spacers = list2.items[i].tokens.filter((t) => t.type === "space");
+	          const hasMultipleLineBreaks = spacers.length > 0 && spacers.some((t) => this.rules.other.anyLine.test(t.raw));
+	          list2.loose = hasMultipleLineBreaks;
+	        }
+	      }
+	      if (list2.loose) {
+	        for (let i = 0; i < list2.items.length; i++) {
+	          list2.items[i].loose = true;
+	        }
+	      }
+	      return list2;
+	    }
+	  }
+	  html(src) {
+	    const cap = this.rules.block.html.exec(src);
+	    if (cap) {
+	      const token = {
+	        type: "html",
+	        block: true,
+	        raw: cap[0],
+	        pre: cap[1] === "pre" || cap[1] === "script" || cap[1] === "style",
+	        text: cap[0]
+	      };
+	      return token;
+	    }
+	  }
+	  def(src) {
+	    const cap = this.rules.block.def.exec(src);
+	    if (cap) {
+	      const tag2 = cap[1].toLowerCase().replace(this.rules.other.multipleSpaceGlobal, " ");
+	      const href = cap[2] ? cap[2].replace(this.rules.other.hrefBrackets, "$1").replace(this.rules.inline.anyPunctuation, "$1") : "";
+	      const title = cap[3] ? cap[3].substring(1, cap[3].length - 1).replace(this.rules.inline.anyPunctuation, "$1") : cap[3];
+	      return {
+	        type: "def",
+	        tag: tag2,
+	        raw: cap[0],
+	        href,
+	        title
+	      };
+	    }
+	  }
+	  table(src) {
+	    const cap = this.rules.block.table.exec(src);
+	    if (!cap) {
+	      return;
+	    }
+	    if (!this.rules.other.tableDelimiter.test(cap[2])) {
+	      return;
+	    }
+	    const headers = splitCells(cap[1]);
+	    const aligns = cap[2].replace(this.rules.other.tableAlignChars, "").split("|");
+	    const rows = cap[3]?.trim() ? cap[3].replace(this.rules.other.tableRowBlankLine, "").split("\n") : [];
+	    const item = {
+	      type: "table",
+	      raw: cap[0],
+	      header: [],
+	      align: [],
+	      rows: []
+	    };
+	    if (headers.length !== aligns.length) {
+	      return;
+	    }
+	    for (const align of aligns) {
+	      if (this.rules.other.tableAlignRight.test(align)) {
+	        item.align.push("right");
+	      } else if (this.rules.other.tableAlignCenter.test(align)) {
+	        item.align.push("center");
+	      } else if (this.rules.other.tableAlignLeft.test(align)) {
+	        item.align.push("left");
+	      } else {
+	        item.align.push(null);
+	      }
+	    }
+	    for (let i = 0; i < headers.length; i++) {
+	      item.header.push({
+	        text: headers[i],
+	        tokens: this.lexer.inline(headers[i]),
+	        header: true,
+	        align: item.align[i]
+	      });
+	    }
+	    for (const row of rows) {
+	      item.rows.push(splitCells(row, item.header.length).map((cell, i) => {
+	        return {
+	          text: cell,
+	          tokens: this.lexer.inline(cell),
+	          header: false,
+	          align: item.align[i]
+	        };
+	      }));
+	    }
+	    return item;
+	  }
+	  lheading(src) {
+	    const cap = this.rules.block.lheading.exec(src);
+	    if (cap) {
+	      return {
+	        type: "heading",
+	        raw: cap[0],
+	        depth: cap[2].charAt(0) === "=" ? 1 : 2,
+	        text: cap[1],
+	        tokens: this.lexer.inline(cap[1])
+	      };
+	    }
+	  }
+	  paragraph(src) {
+	    const cap = this.rules.block.paragraph.exec(src);
+	    if (cap) {
+	      const text = cap[1].charAt(cap[1].length - 1) === "\n" ? cap[1].slice(0, -1) : cap[1];
+	      return {
+	        type: "paragraph",
+	        raw: cap[0],
+	        text,
+	        tokens: this.lexer.inline(text)
+	      };
+	    }
+	  }
+	  text(src) {
+	    const cap = this.rules.block.text.exec(src);
+	    if (cap) {
+	      return {
+	        type: "text",
+	        raw: cap[0],
+	        text: cap[0],
+	        tokens: this.lexer.inline(cap[0])
+	      };
+	    }
+	  }
+	  escape(src) {
+	    const cap = this.rules.inline.escape.exec(src);
+	    if (cap) {
+	      return {
+	        type: "escape",
+	        raw: cap[0],
+	        text: cap[1]
+	      };
+	    }
+	  }
+	  tag(src) {
+	    const cap = this.rules.inline.tag.exec(src);
+	    if (cap) {
+	      if (!this.lexer.state.inLink && this.rules.other.startATag.test(cap[0])) {
+	        this.lexer.state.inLink = true;
+	      } else if (this.lexer.state.inLink && this.rules.other.endATag.test(cap[0])) {
+	        this.lexer.state.inLink = false;
+	      }
+	      if (!this.lexer.state.inRawBlock && this.rules.other.startPreScriptTag.test(cap[0])) {
+	        this.lexer.state.inRawBlock = true;
+	      } else if (this.lexer.state.inRawBlock && this.rules.other.endPreScriptTag.test(cap[0])) {
+	        this.lexer.state.inRawBlock = false;
+	      }
+	      return {
+	        type: "html",
+	        raw: cap[0],
+	        inLink: this.lexer.state.inLink,
+	        inRawBlock: this.lexer.state.inRawBlock,
+	        block: false,
+	        text: cap[0]
+	      };
+	    }
+	  }
+	  link(src) {
+	    const cap = this.rules.inline.link.exec(src);
+	    if (cap) {
+	      const trimmedUrl = cap[2].trim();
+	      if (!this.options.pedantic && this.rules.other.startAngleBracket.test(trimmedUrl)) {
+	        if (!this.rules.other.endAngleBracket.test(trimmedUrl)) {
+	          return;
+	        }
+	        const rtrimSlash = rtrim(trimmedUrl.slice(0, -1), "\\");
+	        if ((trimmedUrl.length - rtrimSlash.length) % 2 === 0) {
+	          return;
+	        }
+	      } else {
+	        const lastParenIndex = findClosingBracket(cap[2], "()");
+	        if (lastParenIndex === -2) {
+	          return;
+	        }
+	        if (lastParenIndex > -1) {
+	          const start = cap[0].indexOf("!") === 0 ? 5 : 4;
+	          const linkLen = start + cap[1].length + lastParenIndex;
+	          cap[2] = cap[2].substring(0, lastParenIndex);
+	          cap[0] = cap[0].substring(0, linkLen).trim();
+	          cap[3] = "";
+	        }
+	      }
+	      let href = cap[2];
+	      let title = "";
+	      if (this.options.pedantic) {
+	        const link2 = this.rules.other.pedanticHrefTitle.exec(href);
+	        if (link2) {
+	          href = link2[1];
+	          title = link2[3];
+	        }
+	      } else {
+	        title = cap[3] ? cap[3].slice(1, -1) : "";
+	      }
+	      href = href.trim();
+	      if (this.rules.other.startAngleBracket.test(href)) {
+	        if (this.options.pedantic && !this.rules.other.endAngleBracket.test(trimmedUrl)) {
+	          href = href.slice(1);
+	        } else {
+	          href = href.slice(1, -1);
+	        }
+	      }
+	      return outputLink(cap, {
+	        href: href ? href.replace(this.rules.inline.anyPunctuation, "$1") : href,
+	        title: title ? title.replace(this.rules.inline.anyPunctuation, "$1") : title
+	      }, cap[0], this.lexer, this.rules);
+	    }
+	  }
+	  reflink(src, links) {
+	    let cap;
+	    if ((cap = this.rules.inline.reflink.exec(src)) || (cap = this.rules.inline.nolink.exec(src))) {
+	      const linkString = (cap[2] || cap[1]).replace(this.rules.other.multipleSpaceGlobal, " ");
+	      const link2 = links[linkString.toLowerCase()];
+	      if (!link2) {
+	        const text = cap[0].charAt(0);
+	        return {
+	          type: "text",
+	          raw: text,
+	          text
+	        };
+	      }
+	      return outputLink(cap, link2, cap[0], this.lexer, this.rules);
+	    }
+	  }
+	  emStrong(src, maskedSrc, prevChar = "") {
+	    let match = this.rules.inline.emStrongLDelim.exec(src);
+	    if (!match) return;
+	    if (match[3] && prevChar.match(this.rules.other.unicodeAlphaNumeric)) return;
+	    const nextChar = match[1] || match[2] || "";
+	    if (!nextChar || !prevChar || this.rules.inline.punctuation.exec(prevChar)) {
+	      const lLength = [...match[0]].length - 1;
+	      let rDelim, rLength, delimTotal = lLength, midDelimTotal = 0;
+	      const endReg = match[0][0] === "*" ? this.rules.inline.emStrongRDelimAst : this.rules.inline.emStrongRDelimUnd;
+	      endReg.lastIndex = 0;
+	      maskedSrc = maskedSrc.slice(-1 * src.length + lLength);
+	      while ((match = endReg.exec(maskedSrc)) != null) {
+	        rDelim = match[1] || match[2] || match[3] || match[4] || match[5] || match[6];
+	        if (!rDelim) continue;
+	        rLength = [...rDelim].length;
+	        if (match[3] || match[4]) {
+	          delimTotal += rLength;
+	          continue;
+	        } else if (match[5] || match[6]) {
+	          if (lLength % 3 && !((lLength + rLength) % 3)) {
+	            midDelimTotal += rLength;
+	            continue;
+	          }
+	        }
+	        delimTotal -= rLength;
+	        if (delimTotal > 0) continue;
+	        rLength = Math.min(rLength, rLength + delimTotal + midDelimTotal);
+	        const lastCharLength = [...match[0]][0].length;
+	        const raw = src.slice(0, lLength + match.index + lastCharLength + rLength);
+	        if (Math.min(lLength, rLength) % 2) {
+	          const text2 = raw.slice(1, -1);
+	          return {
+	            type: "em",
+	            raw,
+	            text: text2,
+	            tokens: this.lexer.inlineTokens(text2)
+	          };
+	        }
+	        const text = raw.slice(2, -2);
+	        return {
+	          type: "strong",
+	          raw,
+	          text,
+	          tokens: this.lexer.inlineTokens(text)
+	        };
+	      }
+	    }
+	  }
+	  codespan(src) {
+	    const cap = this.rules.inline.code.exec(src);
+	    if (cap) {
+	      let text = cap[2].replace(this.rules.other.newLineCharGlobal, " ");
+	      const hasNonSpaceChars = this.rules.other.nonSpaceChar.test(text);
+	      const hasSpaceCharsOnBothEnds = this.rules.other.startingSpaceChar.test(text) && this.rules.other.endingSpaceChar.test(text);
+	      if (hasNonSpaceChars && hasSpaceCharsOnBothEnds) {
+	        text = text.substring(1, text.length - 1);
+	      }
+	      return {
+	        type: "codespan",
+	        raw: cap[0],
+	        text
+	      };
+	    }
+	  }
+	  br(src) {
+	    const cap = this.rules.inline.br.exec(src);
+	    if (cap) {
+	      return {
+	        type: "br",
+	        raw: cap[0]
+	      };
+	    }
+	  }
+	  del(src) {
+	    const cap = this.rules.inline.del.exec(src);
+	    if (cap) {
+	      return {
+	        type: "del",
+	        raw: cap[0],
+	        text: cap[2],
+	        tokens: this.lexer.inlineTokens(cap[2])
+	      };
+	    }
+	  }
+	  autolink(src) {
+	    const cap = this.rules.inline.autolink.exec(src);
+	    if (cap) {
+	      let text, href;
+	      if (cap[2] === "@") {
+	        text = cap[1];
+	        href = "mailto:" + text;
+	      } else {
+	        text = cap[1];
+	        href = text;
+	      }
+	      return {
+	        type: "link",
+	        raw: cap[0],
+	        text,
+	        href,
+	        tokens: [
+	          {
+	            type: "text",
+	            raw: text,
+	            text
+	          }
+	        ]
+	      };
+	    }
+	  }
+	  url(src) {
+	    let cap;
+	    if (cap = this.rules.inline.url.exec(src)) {
+	      let text, href;
+	      if (cap[2] === "@") {
+	        text = cap[0];
+	        href = "mailto:" + text;
+	      } else {
+	        let prevCapZero;
+	        do {
+	          prevCapZero = cap[0];
+	          cap[0] = this.rules.inline._backpedal.exec(cap[0])?.[0] ?? "";
+	        } while (prevCapZero !== cap[0]);
+	        text = cap[0];
+	        if (cap[1] === "www.") {
+	          href = "http://" + cap[0];
+	        } else {
+	          href = cap[0];
+	        }
+	      }
+	      return {
+	        type: "link",
+	        raw: cap[0],
+	        text,
+	        href,
+	        tokens: [
+	          {
+	            type: "text",
+	            raw: text,
+	            text
+	          }
+	        ]
+	      };
+	    }
+	  }
+	  inlineText(src) {
+	    const cap = this.rules.inline.text.exec(src);
+	    if (cap) {
+	      const escaped = this.lexer.state.inRawBlock;
+	      return {
+	        type: "text",
+	        raw: cap[0],
+	        text: cap[0],
+	        escaped
+	      };
+	    }
+	  }
+	};
+
+	// src/Lexer.ts
+	var _Lexer = class __Lexer {
+	  tokens;
+	  options;
+	  state;
+	  tokenizer;
+	  inlineQueue;
+	  constructor(options2) {
+	    this.tokens = [];
+	    this.tokens.links = /* @__PURE__ */ Object.create(null);
+	    this.options = options2 || _defaults;
+	    this.options.tokenizer = this.options.tokenizer || new _Tokenizer();
+	    this.tokenizer = this.options.tokenizer;
+	    this.tokenizer.options = this.options;
+	    this.tokenizer.lexer = this;
+	    this.inlineQueue = [];
+	    this.state = {
+	      inLink: false,
+	      inRawBlock: false,
+	      top: true
+	    };
+	    const rules = {
+	      other,
+	      block: block.normal,
+	      inline: inline.normal
+	    };
+	    if (this.options.pedantic) {
+	      rules.block = block.pedantic;
+	      rules.inline = inline.pedantic;
+	    } else if (this.options.gfm) {
+	      rules.block = block.gfm;
+	      if (this.options.breaks) {
+	        rules.inline = inline.breaks;
+	      } else {
+	        rules.inline = inline.gfm;
+	      }
+	    }
+	    this.tokenizer.rules = rules;
+	  }
+	  /**
+	   * Expose Rules
+	   */
+	  static get rules() {
+	    return {
+	      block,
+	      inline
+	    };
+	  }
+	  /**
+	   * Static Lex Method
+	   */
+	  static lex(src, options2) {
+	    const lexer2 = new __Lexer(options2);
+	    return lexer2.lex(src);
+	  }
+	  /**
+	   * Static Lex Inline Method
+	   */
+	  static lexInline(src, options2) {
+	    const lexer2 = new __Lexer(options2);
+	    return lexer2.inlineTokens(src);
+	  }
+	  /**
+	   * Preprocessing
+	   */
+	  lex(src) {
+	    src = src.replace(other.carriageReturn, "\n");
+	    this.blockTokens(src, this.tokens);
+	    for (let i = 0; i < this.inlineQueue.length; i++) {
+	      const next = this.inlineQueue[i];
+	      this.inlineTokens(next.src, next.tokens);
+	    }
+	    this.inlineQueue = [];
+	    return this.tokens;
+	  }
+	  blockTokens(src, tokens = [], lastParagraphClipped = false) {
+	    if (this.options.pedantic) {
+	      src = src.replace(other.tabCharGlobal, "    ").replace(other.spaceLine, "");
+	    }
+	    while (src) {
+	      let token;
+	      if (this.options.extensions?.block?.some((extTokenizer) => {
+	        if (token = extTokenizer.call({ lexer: this }, src, tokens)) {
+	          src = src.substring(token.raw.length);
+	          tokens.push(token);
+	          return true;
+	        }
+	        return false;
+	      })) {
+	        continue;
+	      }
+	      if (token = this.tokenizer.space(src)) {
+	        src = src.substring(token.raw.length);
+	        const lastToken = tokens.at(-1);
+	        if (token.raw.length === 1 && lastToken !== void 0) {
+	          lastToken.raw += "\n";
+	        } else {
+	          tokens.push(token);
+	        }
+	        continue;
+	      }
+	      if (token = this.tokenizer.code(src)) {
+	        src = src.substring(token.raw.length);
+	        const lastToken = tokens.at(-1);
+	        if (lastToken?.type === "paragraph" || lastToken?.type === "text") {
+	          lastToken.raw += "\n" + token.raw;
+	          lastToken.text += "\n" + token.text;
+	          this.inlineQueue.at(-1).src = lastToken.text;
+	        } else {
+	          tokens.push(token);
+	        }
+	        continue;
+	      }
+	      if (token = this.tokenizer.fences(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.heading(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.hr(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.blockquote(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.list(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.html(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.def(src)) {
+	        src = src.substring(token.raw.length);
+	        const lastToken = tokens.at(-1);
+	        if (lastToken?.type === "paragraph" || lastToken?.type === "text") {
+	          lastToken.raw += "\n" + token.raw;
+	          lastToken.text += "\n" + token.raw;
+	          this.inlineQueue.at(-1).src = lastToken.text;
+	        } else if (!this.tokens.links[token.tag]) {
+	          this.tokens.links[token.tag] = {
+	            href: token.href,
+	            title: token.title
+	          };
+	        }
+	        continue;
+	      }
+	      if (token = this.tokenizer.table(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.lheading(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      let cutSrc = src;
+	      if (this.options.extensions?.startBlock) {
+	        let startIndex = Infinity;
+	        const tempSrc = src.slice(1);
+	        let tempStart;
+	        this.options.extensions.startBlock.forEach((getStartIndex) => {
+	          tempStart = getStartIndex.call({ lexer: this }, tempSrc);
+	          if (typeof tempStart === "number" && tempStart >= 0) {
+	            startIndex = Math.min(startIndex, tempStart);
+	          }
+	        });
+	        if (startIndex < Infinity && startIndex >= 0) {
+	          cutSrc = src.substring(0, startIndex + 1);
+	        }
+	      }
+	      if (this.state.top && (token = this.tokenizer.paragraph(cutSrc))) {
+	        const lastToken = tokens.at(-1);
+	        if (lastParagraphClipped && lastToken?.type === "paragraph") {
+	          lastToken.raw += "\n" + token.raw;
+	          lastToken.text += "\n" + token.text;
+	          this.inlineQueue.pop();
+	          this.inlineQueue.at(-1).src = lastToken.text;
+	        } else {
+	          tokens.push(token);
+	        }
+	        lastParagraphClipped = cutSrc.length !== src.length;
+	        src = src.substring(token.raw.length);
+	        continue;
+	      }
+	      if (token = this.tokenizer.text(src)) {
+	        src = src.substring(token.raw.length);
+	        const lastToken = tokens.at(-1);
+	        if (lastToken?.type === "text") {
+	          lastToken.raw += "\n" + token.raw;
+	          lastToken.text += "\n" + token.text;
+	          this.inlineQueue.pop();
+	          this.inlineQueue.at(-1).src = lastToken.text;
+	        } else {
+	          tokens.push(token);
+	        }
+	        continue;
+	      }
+	      if (src) {
+	        const errMsg = "Infinite loop on byte: " + src.charCodeAt(0);
+	        if (this.options.silent) {
+	          console.error(errMsg);
+	          break;
+	        } else {
+	          throw new Error(errMsg);
+	        }
+	      }
+	    }
+	    this.state.top = true;
+	    return tokens;
+	  }
+	  inline(src, tokens = []) {
+	    this.inlineQueue.push({ src, tokens });
+	    return tokens;
+	  }
+	  /**
+	   * Lexing/Compiling
+	   */
+	  inlineTokens(src, tokens = []) {
+	    let maskedSrc = src;
+	    let match = null;
+	    if (this.tokens.links) {
+	      const links = Object.keys(this.tokens.links);
+	      if (links.length > 0) {
+	        while ((match = this.tokenizer.rules.inline.reflinkSearch.exec(maskedSrc)) != null) {
+	          if (links.includes(match[0].slice(match[0].lastIndexOf("[") + 1, -1))) {
+	            maskedSrc = maskedSrc.slice(0, match.index) + "[" + "a".repeat(match[0].length - 2) + "]" + maskedSrc.slice(this.tokenizer.rules.inline.reflinkSearch.lastIndex);
+	          }
+	        }
+	      }
+	    }
+	    while ((match = this.tokenizer.rules.inline.anyPunctuation.exec(maskedSrc)) != null) {
+	      maskedSrc = maskedSrc.slice(0, match.index) + "++" + maskedSrc.slice(this.tokenizer.rules.inline.anyPunctuation.lastIndex);
+	    }
+	    while ((match = this.tokenizer.rules.inline.blockSkip.exec(maskedSrc)) != null) {
+	      maskedSrc = maskedSrc.slice(0, match.index) + "[" + "a".repeat(match[0].length - 2) + "]" + maskedSrc.slice(this.tokenizer.rules.inline.blockSkip.lastIndex);
+	    }
+	    let keepPrevChar = false;
+	    let prevChar = "";
+	    while (src) {
+	      if (!keepPrevChar) {
+	        prevChar = "";
+	      }
+	      keepPrevChar = false;
+	      let token;
+	      if (this.options.extensions?.inline?.some((extTokenizer) => {
+	        if (token = extTokenizer.call({ lexer: this }, src, tokens)) {
+	          src = src.substring(token.raw.length);
+	          tokens.push(token);
+	          return true;
+	        }
+	        return false;
+	      })) {
+	        continue;
+	      }
+	      if (token = this.tokenizer.escape(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.tag(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.link(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.reflink(src, this.tokens.links)) {
+	        src = src.substring(token.raw.length);
+	        const lastToken = tokens.at(-1);
+	        if (token.type === "text" && lastToken?.type === "text") {
+	          lastToken.raw += token.raw;
+	          lastToken.text += token.text;
+	        } else {
+	          tokens.push(token);
+	        }
+	        continue;
+	      }
+	      if (token = this.tokenizer.emStrong(src, maskedSrc, prevChar)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.codespan(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.br(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.del(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (token = this.tokenizer.autolink(src)) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      if (!this.state.inLink && (token = this.tokenizer.url(src))) {
+	        src = src.substring(token.raw.length);
+	        tokens.push(token);
+	        continue;
+	      }
+	      let cutSrc = src;
+	      if (this.options.extensions?.startInline) {
+	        let startIndex = Infinity;
+	        const tempSrc = src.slice(1);
+	        let tempStart;
+	        this.options.extensions.startInline.forEach((getStartIndex) => {
+	          tempStart = getStartIndex.call({ lexer: this }, tempSrc);
+	          if (typeof tempStart === "number" && tempStart >= 0) {
+	            startIndex = Math.min(startIndex, tempStart);
+	          }
+	        });
+	        if (startIndex < Infinity && startIndex >= 0) {
+	          cutSrc = src.substring(0, startIndex + 1);
+	        }
+	      }
+	      if (token = this.tokenizer.inlineText(cutSrc)) {
+	        src = src.substring(token.raw.length);
+	        if (token.raw.slice(-1) !== "_") {
+	          prevChar = token.raw.slice(-1);
+	        }
+	        keepPrevChar = true;
+	        const lastToken = tokens.at(-1);
+	        if (lastToken?.type === "text") {
+	          lastToken.raw += token.raw;
+	          lastToken.text += token.text;
+	        } else {
+	          tokens.push(token);
+	        }
+	        continue;
+	      }
+	      if (src) {
+	        const errMsg = "Infinite loop on byte: " + src.charCodeAt(0);
+	        if (this.options.silent) {
+	          console.error(errMsg);
+	          break;
+	        } else {
+	          throw new Error(errMsg);
+	        }
+	      }
+	    }
+	    return tokens;
+	  }
+	};
+
+	// src/Renderer.ts
+	var _Renderer = class {
+	  options;
+	  parser;
+	  // set by the parser
+	  constructor(options2) {
+	    this.options = options2 || _defaults;
+	  }
+	  space(token) {
+	    return "";
+	  }
+	  code({ text, lang, escaped }) {
+	    const langString = (lang || "").match(other.notSpaceStart)?.[0];
+	    const code = text.replace(other.endingNewline, "") + "\n";
+	    if (!langString) {
+	      return "<pre><code>" + (escaped ? code : escape2(code, true)) + "</code></pre>\n";
+	    }
+	    return '<pre><code class="language-' + escape2(langString) + '">' + (escaped ? code : escape2(code, true)) + "</code></pre>\n";
+	  }
+	  blockquote({ tokens }) {
+	    const body = this.parser.parse(tokens);
+	    return `<blockquote>
+${body}</blockquote>
+`;
+	  }
+	  html({ text }) {
+	    return text;
+	  }
+	  heading({ tokens, depth }) {
+	    return `<h${depth}>${this.parser.parseInline(tokens)}</h${depth}>
+`;
+	  }
+	  hr(token) {
+	    return "<hr>\n";
+	  }
+	  list(token) {
+	    const ordered = token.ordered;
+	    const start = token.start;
+	    let body = "";
+	    for (let j = 0; j < token.items.length; j++) {
+	      const item = token.items[j];
+	      body += this.listitem(item);
+	    }
+	    const type = ordered ? "ol" : "ul";
+	    const startAttr = ordered && start !== 1 ? ' start="' + start + '"' : "";
+	    return "<" + type + startAttr + ">\n" + body + "</" + type + ">\n";
+	  }
+	  listitem(item) {
+	    let itemBody = "";
+	    if (item.task) {
+	      const checkbox = this.checkbox({ checked: !!item.checked });
+	      if (item.loose) {
+	        if (item.tokens[0]?.type === "paragraph") {
+	          item.tokens[0].text = checkbox + " " + item.tokens[0].text;
+	          if (item.tokens[0].tokens && item.tokens[0].tokens.length > 0 && item.tokens[0].tokens[0].type === "text") {
+	            item.tokens[0].tokens[0].text = checkbox + " " + escape2(item.tokens[0].tokens[0].text);
+	            item.tokens[0].tokens[0].escaped = true;
+	          }
+	        } else {
+	          item.tokens.unshift({
+	            type: "text",
+	            raw: checkbox + " ",
+	            text: checkbox + " ",
+	            escaped: true
+	          });
+	        }
+	      } else {
+	        itemBody += checkbox + " ";
+	      }
+	    }
+	    itemBody += this.parser.parse(item.tokens, !!item.loose);
+	    return `<li>${itemBody}</li>
+`;
+	  }
+	  checkbox({ checked }) {
+	    return "<input " + (checked ? 'checked="" ' : "") + 'disabled="" type="checkbox">';
+	  }
+	  paragraph({ tokens }) {
+	    return `<p>${this.parser.parseInline(tokens)}</p>
+`;
+	  }
+	  table(token) {
+	    let header = "";
+	    let cell = "";
+	    for (let j = 0; j < token.header.length; j++) {
+	      cell += this.tablecell(token.header[j]);
+	    }
+	    header += this.tablerow({ text: cell });
+	    let body = "";
+	    for (let j = 0; j < token.rows.length; j++) {
+	      const row = token.rows[j];
+	      cell = "";
+	      for (let k = 0; k < row.length; k++) {
+	        cell += this.tablecell(row[k]);
+	      }
+	      body += this.tablerow({ text: cell });
+	    }
+	    if (body) body = `<tbody>${body}</tbody>`;
+	    return "<table>\n<thead>\n" + header + "</thead>\n" + body + "</table>\n";
+	  }
+	  tablerow({ text }) {
+	    return `<tr>
+${text}</tr>
+`;
+	  }
+	  tablecell(token) {
+	    const content = this.parser.parseInline(token.tokens);
+	    const type = token.header ? "th" : "td";
+	    const tag2 = token.align ? `<${type} align="${token.align}">` : `<${type}>`;
+	    return tag2 + content + `</${type}>
+`;
+	  }
+	  /**
+	   * span level renderer
+	   */
+	  strong({ tokens }) {
+	    return `<strong>${this.parser.parseInline(tokens)}</strong>`;
+	  }
+	  em({ tokens }) {
+	    return `<em>${this.parser.parseInline(tokens)}</em>`;
+	  }
+	  codespan({ text }) {
+	    return `<code>${escape2(text, true)}</code>`;
+	  }
+	  br(token) {
+	    return "<br>";
+	  }
+	  del({ tokens }) {
+	    return `<del>${this.parser.parseInline(tokens)}</del>`;
+	  }
+	  link({ href, title, tokens }) {
+	    const text = this.parser.parseInline(tokens);
+	    const cleanHref = cleanUrl(href);
+	    if (cleanHref === null) {
+	      return text;
+	    }
+	    href = cleanHref;
+	    let out = '<a href="' + href + '"';
+	    if (title) {
+	      out += ' title="' + escape2(title) + '"';
+	    }
+	    out += ">" + text + "</a>";
+	    return out;
+	  }
+	  image({ href, title, text, tokens }) {
+	    if (tokens) {
+	      text = this.parser.parseInline(tokens, this.parser.textRenderer);
+	    }
+	    const cleanHref = cleanUrl(href);
+	    if (cleanHref === null) {
+	      return escape2(text);
+	    }
+	    href = cleanHref;
+	    let out = `<img src="${href}" alt="${text}"`;
+	    if (title) {
+	      out += ` title="${escape2(title)}"`;
+	    }
+	    out += ">";
+	    return out;
+	  }
+	  text(token) {
+	    return "tokens" in token && token.tokens ? this.parser.parseInline(token.tokens) : "escaped" in token && token.escaped ? token.text : escape2(token.text);
+	  }
+	};
+
+	// src/TextRenderer.ts
+	var _TextRenderer = class {
+	  // no need for block level renderers
+	  strong({ text }) {
+	    return text;
+	  }
+	  em({ text }) {
+	    return text;
+	  }
+	  codespan({ text }) {
+	    return text;
+	  }
+	  del({ text }) {
+	    return text;
+	  }
+	  html({ text }) {
+	    return text;
+	  }
+	  text({ text }) {
+	    return text;
+	  }
+	  link({ text }) {
+	    return "" + text;
+	  }
+	  image({ text }) {
+	    return "" + text;
+	  }
+	  br() {
+	    return "";
+	  }
+	};
+
+	// src/Parser.ts
+	var _Parser = class __Parser {
+	  options;
+	  renderer;
+	  textRenderer;
+	  constructor(options2) {
+	    this.options = options2 || _defaults;
+	    this.options.renderer = this.options.renderer || new _Renderer();
+	    this.renderer = this.options.renderer;
+	    this.renderer.options = this.options;
+	    this.renderer.parser = this;
+	    this.textRenderer = new _TextRenderer();
+	  }
+	  /**
+	   * Static Parse Method
+	   */
+	  static parse(tokens, options2) {
+	    const parser2 = new __Parser(options2);
+	    return parser2.parse(tokens);
+	  }
+	  /**
+	   * Static Parse Inline Method
+	   */
+	  static parseInline(tokens, options2) {
+	    const parser2 = new __Parser(options2);
+	    return parser2.parseInline(tokens);
+	  }
+	  /**
+	   * Parse Loop
+	   */
+	  parse(tokens, top = true) {
+	    let out = "";
+	    for (let i = 0; i < tokens.length; i++) {
+	      const anyToken = tokens[i];
+	      if (this.options.extensions?.renderers?.[anyToken.type]) {
+	        const genericToken = anyToken;
+	        const ret = this.options.extensions.renderers[genericToken.type].call({ parser: this }, genericToken);
+	        if (ret !== false || !["space", "hr", "heading", "code", "table", "blockquote", "list", "html", "paragraph", "text"].includes(genericToken.type)) {
+	          out += ret || "";
+	          continue;
+	        }
+	      }
+	      const token = anyToken;
+	      switch (token.type) {
+	        case "space": {
+	          out += this.renderer.space(token);
+	          continue;
+	        }
+	        case "hr": {
+	          out += this.renderer.hr(token);
+	          continue;
+	        }
+	        case "heading": {
+	          out += this.renderer.heading(token);
+	          continue;
+	        }
+	        case "code": {
+	          out += this.renderer.code(token);
+	          continue;
+	        }
+	        case "table": {
+	          out += this.renderer.table(token);
+	          continue;
+	        }
+	        case "blockquote": {
+	          out += this.renderer.blockquote(token);
+	          continue;
+	        }
+	        case "list": {
+	          out += this.renderer.list(token);
+	          continue;
+	        }
+	        case "html": {
+	          out += this.renderer.html(token);
+	          continue;
+	        }
+	        case "paragraph": {
+	          out += this.renderer.paragraph(token);
+	          continue;
+	        }
+	        case "text": {
+	          let textToken = token;
+	          let body = this.renderer.text(textToken);
+	          while (i + 1 < tokens.length && tokens[i + 1].type === "text") {
+	            textToken = tokens[++i];
+	            body += "\n" + this.renderer.text(textToken);
+	          }
+	          if (top) {
+	            out += this.renderer.paragraph({
+	              type: "paragraph",
+	              raw: body,
+	              text: body,
+	              tokens: [{ type: "text", raw: body, text: body, escaped: true }]
+	            });
+	          } else {
+	            out += body;
+	          }
+	          continue;
+	        }
+	        default: {
+	          const errMsg = 'Token with "' + token.type + '" type was not found.';
+	          if (this.options.silent) {
+	            console.error(errMsg);
+	            return "";
+	          } else {
+	            throw new Error(errMsg);
+	          }
+	        }
+	      }
+	    }
+	    return out;
+	  }
+	  /**
+	   * Parse Inline Tokens
+	   */
+	  parseInline(tokens, renderer = this.renderer) {
+	    let out = "";
+	    for (let i = 0; i < tokens.length; i++) {
+	      const anyToken = tokens[i];
+	      if (this.options.extensions?.renderers?.[anyToken.type]) {
+	        const ret = this.options.extensions.renderers[anyToken.type].call({ parser: this }, anyToken);
+	        if (ret !== false || !["escape", "html", "link", "image", "strong", "em", "codespan", "br", "del", "text"].includes(anyToken.type)) {
+	          out += ret || "";
+	          continue;
+	        }
+	      }
+	      const token = anyToken;
+	      switch (token.type) {
+	        case "escape": {
+	          out += renderer.text(token);
+	          break;
+	        }
+	        case "html": {
+	          out += renderer.html(token);
+	          break;
+	        }
+	        case "link": {
+	          out += renderer.link(token);
+	          break;
+	        }
+	        case "image": {
+	          out += renderer.image(token);
+	          break;
+	        }
+	        case "strong": {
+	          out += renderer.strong(token);
+	          break;
+	        }
+	        case "em": {
+	          out += renderer.em(token);
+	          break;
+	        }
+	        case "codespan": {
+	          out += renderer.codespan(token);
+	          break;
+	        }
+	        case "br": {
+	          out += renderer.br(token);
+	          break;
+	        }
+	        case "del": {
+	          out += renderer.del(token);
+	          break;
+	        }
+	        case "text": {
+	          out += renderer.text(token);
+	          break;
+	        }
+	        default: {
+	          const errMsg = 'Token with "' + token.type + '" type was not found.';
+	          if (this.options.silent) {
+	            console.error(errMsg);
+	            return "";
+	          } else {
+	            throw new Error(errMsg);
+	          }
+	        }
+	      }
+	    }
+	    return out;
+	  }
+	};
+
+	// src/Hooks.ts
+	var _Hooks = class {
+	  options;
+	  block;
+	  constructor(options2) {
+	    this.options = options2 || _defaults;
+	  }
+	  static passThroughHooks = /* @__PURE__ */ new Set([
+	    "preprocess",
+	    "postprocess",
+	    "processAllTokens"
+	  ]);
+	  /**
+	   * Process markdown before marked
+	   */
+	  preprocess(markdown) {
+	    return markdown;
+	  }
+	  /**
+	   * Process HTML after marked is finished
+	   */
+	  postprocess(html2) {
+	    return html2;
+	  }
+	  /**
+	   * Process all tokens before walk tokens
+	   */
+	  processAllTokens(tokens) {
+	    return tokens;
+	  }
+	  /**
+	   * Provide function to tokenize markdown
+	   */
+	  provideLexer() {
+	    return this.block ? _Lexer.lex : _Lexer.lexInline;
+	  }
+	  /**
+	   * Provide function to parse tokens
+	   */
+	  provideParser() {
+	    return this.block ? _Parser.parse : _Parser.parseInline;
+	  }
+	};
+
+	// src/Instance.ts
+	var Marked = class {
+	  defaults = _getDefaults();
+	  options = this.setOptions;
+	  parse = this.parseMarkdown(true);
+	  parseInline = this.parseMarkdown(false);
+	  Parser = _Parser;
+	  Renderer = _Renderer;
+	  TextRenderer = _TextRenderer;
+	  Lexer = _Lexer;
+	  Tokenizer = _Tokenizer;
+	  Hooks = _Hooks;
+	  constructor(...args) {
+	    this.use(...args);
+	  }
+	  /**
+	   * Run callback for every token
+	   */
+	  walkTokens(tokens, callback) {
+	    let values = [];
+	    for (const token of tokens) {
+	      values = values.concat(callback.call(this, token));
+	      switch (token.type) {
+	        case "table": {
+	          const tableToken = token;
+	          for (const cell of tableToken.header) {
+	            values = values.concat(this.walkTokens(cell.tokens, callback));
+	          }
+	          for (const row of tableToken.rows) {
+	            for (const cell of row) {
+	              values = values.concat(this.walkTokens(cell.tokens, callback));
+	            }
+	          }
+	          break;
+	        }
+	        case "list": {
+	          const listToken = token;
+	          values = values.concat(this.walkTokens(listToken.items, callback));
+	          break;
+	        }
+	        default: {
+	          const genericToken = token;
+	          if (this.defaults.extensions?.childTokens?.[genericToken.type]) {
+	            this.defaults.extensions.childTokens[genericToken.type].forEach((childTokens) => {
+	              const tokens2 = genericToken[childTokens].flat(Infinity);
+	              values = values.concat(this.walkTokens(tokens2, callback));
+	            });
+	          } else if (genericToken.tokens) {
+	            values = values.concat(this.walkTokens(genericToken.tokens, callback));
+	          }
+	        }
+	      }
+	    }
+	    return values;
+	  }
+	  use(...args) {
+	    const extensions = this.defaults.extensions || { renderers: {}, childTokens: {} };
+	    args.forEach((pack) => {
+	      const opts = { ...pack };
+	      opts.async = this.defaults.async || opts.async || false;
+	      if (pack.extensions) {
+	        pack.extensions.forEach((ext) => {
+	          if (!ext.name) {
+	            throw new Error("extension name required");
+	          }
+	          if ("renderer" in ext) {
+	            const prevRenderer = extensions.renderers[ext.name];
+	            if (prevRenderer) {
+	              extensions.renderers[ext.name] = function(...args2) {
+	                let ret = ext.renderer.apply(this, args2);
+	                if (ret === false) {
+	                  ret = prevRenderer.apply(this, args2);
+	                }
+	                return ret;
+	              };
+	            } else {
+	              extensions.renderers[ext.name] = ext.renderer;
+	            }
+	          }
+	          if ("tokenizer" in ext) {
+	            if (!ext.level || ext.level !== "block" && ext.level !== "inline") {
+	              throw new Error("extension level must be 'block' or 'inline'");
+	            }
+	            const extLevel = extensions[ext.level];
+	            if (extLevel) {
+	              extLevel.unshift(ext.tokenizer);
+	            } else {
+	              extensions[ext.level] = [ext.tokenizer];
+	            }
+	            if (ext.start) {
+	              if (ext.level === "block") {
+	                if (extensions.startBlock) {
+	                  extensions.startBlock.push(ext.start);
+	                } else {
+	                  extensions.startBlock = [ext.start];
+	                }
+	              } else if (ext.level === "inline") {
+	                if (extensions.startInline) {
+	                  extensions.startInline.push(ext.start);
+	                } else {
+	                  extensions.startInline = [ext.start];
+	                }
+	              }
+	            }
+	          }
+	          if ("childTokens" in ext && ext.childTokens) {
+	            extensions.childTokens[ext.name] = ext.childTokens;
+	          }
+	        });
+	        opts.extensions = extensions;
+	      }
+	      if (pack.renderer) {
+	        const renderer = this.defaults.renderer || new _Renderer(this.defaults);
+	        for (const prop in pack.renderer) {
+	          if (!(prop in renderer)) {
+	            throw new Error(`renderer '${prop}' does not exist`);
+	          }
+	          if (["options", "parser"].includes(prop)) {
+	            continue;
+	          }
+	          const rendererProp = prop;
+	          const rendererFunc = pack.renderer[rendererProp];
+	          const prevRenderer = renderer[rendererProp];
+	          renderer[rendererProp] = (...args2) => {
+	            let ret = rendererFunc.apply(renderer, args2);
+	            if (ret === false) {
+	              ret = prevRenderer.apply(renderer, args2);
+	            }
+	            return ret || "";
+	          };
+	        }
+	        opts.renderer = renderer;
+	      }
+	      if (pack.tokenizer) {
+	        const tokenizer = this.defaults.tokenizer || new _Tokenizer(this.defaults);
+	        for (const prop in pack.tokenizer) {
+	          if (!(prop in tokenizer)) {
+	            throw new Error(`tokenizer '${prop}' does not exist`);
+	          }
+	          if (["options", "rules", "lexer"].includes(prop)) {
+	            continue;
+	          }
+	          const tokenizerProp = prop;
+	          const tokenizerFunc = pack.tokenizer[tokenizerProp];
+	          const prevTokenizer = tokenizer[tokenizerProp];
+	          tokenizer[tokenizerProp] = (...args2) => {
+	            let ret = tokenizerFunc.apply(tokenizer, args2);
+	            if (ret === false) {
+	              ret = prevTokenizer.apply(tokenizer, args2);
+	            }
+	            return ret;
+	          };
+	        }
+	        opts.tokenizer = tokenizer;
+	      }
+	      if (pack.hooks) {
+	        const hooks = this.defaults.hooks || new _Hooks();
+	        for (const prop in pack.hooks) {
+	          if (!(prop in hooks)) {
+	            throw new Error(`hook '${prop}' does not exist`);
+	          }
+	          if (["options", "block"].includes(prop)) {
+	            continue;
+	          }
+	          const hooksProp = prop;
+	          const hooksFunc = pack.hooks[hooksProp];
+	          const prevHook = hooks[hooksProp];
+	          if (_Hooks.passThroughHooks.has(prop)) {
+	            hooks[hooksProp] = (arg) => {
+	              if (this.defaults.async) {
+	                return Promise.resolve(hooksFunc.call(hooks, arg)).then((ret2) => {
+	                  return prevHook.call(hooks, ret2);
+	                });
+	              }
+	              const ret = hooksFunc.call(hooks, arg);
+	              return prevHook.call(hooks, ret);
+	            };
+	          } else {
+	            hooks[hooksProp] = (...args2) => {
+	              let ret = hooksFunc.apply(hooks, args2);
+	              if (ret === false) {
+	                ret = prevHook.apply(hooks, args2);
+	              }
+	              return ret;
+	            };
+	          }
+	        }
+	        opts.hooks = hooks;
+	      }
+	      if (pack.walkTokens) {
+	        const walkTokens2 = this.defaults.walkTokens;
+	        const packWalktokens = pack.walkTokens;
+	        opts.walkTokens = function(token) {
+	          let values = [];
+	          values.push(packWalktokens.call(this, token));
+	          if (walkTokens2) {
+	            values = values.concat(walkTokens2.call(this, token));
+	          }
+	          return values;
+	        };
+	      }
+	      this.defaults = { ...this.defaults, ...opts };
+	    });
+	    return this;
+	  }
+	  setOptions(opt) {
+	    this.defaults = { ...this.defaults, ...opt };
+	    return this;
+	  }
+	  lexer(src, options2) {
+	    return _Lexer.lex(src, options2 ?? this.defaults);
+	  }
+	  parser(tokens, options2) {
+	    return _Parser.parse(tokens, options2 ?? this.defaults);
+	  }
+	  parseMarkdown(blockType) {
+	    const parse2 = (src, options2) => {
+	      const origOpt = { ...options2 };
+	      const opt = { ...this.defaults, ...origOpt };
+	      const throwError = this.onError(!!opt.silent, !!opt.async);
+	      if (this.defaults.async === true && origOpt.async === false) {
+	        return throwError(new Error("marked(): The async option was set to true by an extension. Remove async: false from the parse options object to return a Promise."));
+	      }
+	      if (typeof src === "undefined" || src === null) {
+	        return throwError(new Error("marked(): input parameter is undefined or null"));
+	      }
+	      if (typeof src !== "string") {
+	        return throwError(new Error("marked(): input parameter is of type " + Object.prototype.toString.call(src) + ", string expected"));
+	      }
+	      if (opt.hooks) {
+	        opt.hooks.options = opt;
+	        opt.hooks.block = blockType;
+	      }
+	      const lexer2 = opt.hooks ? opt.hooks.provideLexer() : blockType ? _Lexer.lex : _Lexer.lexInline;
+	      const parser2 = opt.hooks ? opt.hooks.provideParser() : blockType ? _Parser.parse : _Parser.parseInline;
+	      if (opt.async) {
+	        return Promise.resolve(opt.hooks ? opt.hooks.preprocess(src) : src).then((src2) => lexer2(src2, opt)).then((tokens) => opt.hooks ? opt.hooks.processAllTokens(tokens) : tokens).then((tokens) => opt.walkTokens ? Promise.all(this.walkTokens(tokens, opt.walkTokens)).then(() => tokens) : tokens).then((tokens) => parser2(tokens, opt)).then((html2) => opt.hooks ? opt.hooks.postprocess(html2) : html2).catch(throwError);
+	      }
+	      try {
+	        if (opt.hooks) {
+	          src = opt.hooks.preprocess(src);
+	        }
+	        let tokens = lexer2(src, opt);
+	        if (opt.hooks) {
+	          tokens = opt.hooks.processAllTokens(tokens);
+	        }
+	        if (opt.walkTokens) {
+	          this.walkTokens(tokens, opt.walkTokens);
+	        }
+	        let html2 = parser2(tokens, opt);
+	        if (opt.hooks) {
+	          html2 = opt.hooks.postprocess(html2);
+	        }
+	        return html2;
+	      } catch (e) {
+	        return throwError(e);
+	      }
+	    };
+	    return parse2;
+	  }
+	  onError(silent, async) {
+	    return (e) => {
+	      e.message += "\nPlease report this to https://github.com/markedjs/marked.";
+	      if (silent) {
+	        const msg = "<p>An error occurred:</p><pre>" + escape2(e.message + "", true) + "</pre>";
+	        if (async) {
+	          return Promise.resolve(msg);
+	        }
+	        return msg;
+	      }
+	      if (async) {
+	        return Promise.reject(e);
+	      }
+	      throw e;
+	    };
+	  }
+	};
+
+	// src/marked.ts
+	var markedInstance = new Marked();
+	function marked(src, opt) {
+	  return markedInstance.parse(src, opt);
+	}
+	marked.options = marked.setOptions = function(options2) {
+	  markedInstance.setOptions(options2);
+	  marked.defaults = markedInstance.defaults;
+	  changeDefaults(marked.defaults);
+	  return marked;
+	};
+	marked.getDefaults = _getDefaults;
+	marked.defaults = _defaults;
+	marked.use = function(...args) {
+	  markedInstance.use(...args);
+	  marked.defaults = markedInstance.defaults;
+	  changeDefaults(marked.defaults);
+	  return marked;
+	};
+	marked.walkTokens = function(tokens, callback) {
+	  return markedInstance.walkTokens(tokens, callback);
+	};
+	marked.parseInline = markedInstance.parseInline;
+	marked.Parser = _Parser;
+	marked.parser = _Parser.parse;
+	marked.Renderer = _Renderer;
+	marked.TextRenderer = _TextRenderer;
+	marked.Lexer = _Lexer;
+	marked.lexer = _Lexer.lex;
+	marked.Tokenizer = _Tokenizer;
+	marked.Hooks = _Hooks;
+	marked.parse = marked;
+	marked.options;
+	marked.setOptions;
+	marked.use;
+	marked.walkTokens;
+	marked.parseInline;
+	_Parser.parse;
+	_Lexer.lex;
+
+	/* src/pages/MarkdownPage.svelte generated by Svelte v4.2.18 */
+
+	const { Error: Error_1, console: console_1 } = globals;
+	const file$3 = "src/pages/MarkdownPage.svelte";
+
+	// (105:0) {:else}
+	function create_else_block(ctx) {
+		let article;
+
+		const block = {
+			c: function create() {
+				article = element("article");
+				attr_dev(article, "class", "portfolio-content");
+				toggle_class(article, "blog-post", /*pageSlug*/ ctx[0] === 'blog-post');
+				toggle_class(article, "cv-page", /*pageSlug*/ ctx[0] === 'cv');
+				add_location(article, file$3, 105, 4, 4278);
+			},
+			m: function mount(target, anchor) {
+				insert_dev(target, article, anchor);
+				article.innerHTML = /*html*/ ctx[1];
+			},
+			p: function update(ctx, dirty) {
+				if (dirty & /*html*/ 2) article.innerHTML = /*html*/ ctx[1];
+				if (dirty & /*pageSlug*/ 1) {
+					toggle_class(article, "blog-post", /*pageSlug*/ ctx[0] === 'blog-post');
+				}
+
+				if (dirty & /*pageSlug*/ 1) {
+					toggle_class(article, "cv-page", /*pageSlug*/ ctx[0] === 'cv');
+				}
+			},
+			d: function destroy(detaching) {
+				if (detaching) {
+					detach_dev(article);
+				}
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_else_block.name,
+			type: "else",
+			source: "(105:0) {:else}",
+			ctx
+		});
+
+		return block;
+	}
+
+	// (103:29) 
+	function create_if_block_1$1(ctx) {
+		let p;
+
+		const block = {
+			c: function create() {
+				p = element("p");
+				p.textContent = "Not found.";
+				attr_dev(p, "class", "page-error");
+				add_location(p, file$3, 103, 4, 4229);
+			},
+			m: function mount(target, anchor) {
+				insert_dev(target, p, anchor);
+			},
+			p: noop,
+			d: function destroy(detaching) {
+				if (detaching) {
+					detach_dev(p);
+				}
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_if_block_1$1.name,
+			type: "if",
+			source: "(103:29) ",
+			ctx
+		});
+
+		return block;
+	}
+
+	// (101:0) {#if status === 'loading'}
+	function create_if_block$1(ctx) {
+		let div;
+
+		const block = {
+			c: function create() {
+				div = element("div");
+				attr_dev(div, "class", "page-loading");
+				attr_dev(div, "aria-label", "Loading page");
+				add_location(div, file$3, 101, 4, 4136);
+			},
+			m: function mount(target, anchor) {
+				insert_dev(target, div, anchor);
+			},
+			p: noop,
+			d: function destroy(detaching) {
+				if (detaching) {
+					detach_dev(div);
+				}
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_if_block$1.name,
+			type: "if",
+			source: "(101:0) {#if status === 'loading'}",
+			ctx
+		});
+
+		return block;
+	}
+
+	function create_fragment$4(ctx) {
+		let if_block_anchor;
+
+		function select_block_type(ctx, dirty) {
+			if (/*status*/ ctx[2] === 'loading') return create_if_block$1;
+			if (/*status*/ ctx[2] === 'error') return create_if_block_1$1;
+			return create_else_block;
+		}
+
+		let current_block_type = select_block_type(ctx);
+		let if_block = current_block_type(ctx);
+
+		const block = {
+			c: function create() {
+				if_block.c();
+				if_block_anchor = empty();
+			},
+			l: function claim(nodes) {
+				throw new Error_1("options.hydrate only works if the component was compiled with the `hydratable: true` option");
+			},
+			m: function mount(target, anchor) {
+				if_block.m(target, anchor);
+				insert_dev(target, if_block_anchor, anchor);
+			},
+			p: function update(ctx, [dirty]) {
+				if (current_block_type === (current_block_type = select_block_type(ctx)) && if_block) {
+					if_block.p(ctx, dirty);
+				} else {
+					if_block.d(1);
+					if_block = current_block_type(ctx);
+
+					if (if_block) {
+						if_block.c();
+						if_block.m(if_block_anchor.parentNode, if_block_anchor);
+					}
+				}
+			},
+			i: noop,
+			o: noop,
+			d: function destroy(detaching) {
+				if (detaching) {
+					detach_dev(if_block_anchor);
+				}
+
+				if_block.d(detaching);
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_fragment$4.name,
+			type: "component",
+			source: "",
+			ctx
+		});
+
+		return block;
+	}
+
+	function escapeHtml(value) {
+		return String(value).replace(/[&<>"']/g, character => ({
+			'&': '&amp;',
+			'<': '&lt;',
+			'>': '&gt;',
+			'"': '&quot;',
+			"'": '&#39;'
+		})[character]);
+	}
+
+	function instance$4($$self, $$props, $$invalidate) {
+		let pageSlug;
+		let pageSource;
+		let { $$slots: slots = {}, $$scope } = $$props;
+		validate_slots('MarkdownPage', slots, []);
+		let { params = {} } = $$props;
+		let { slug = '' } = $$props;
+		let { src = '' } = $$props;
+		let html = '';
+		let status = 'loading';
+		let requestId = 0;
+
+		async function loadPage(pageSource, pageSlug) {
+			const currentRequest = ++requestId;
+			$$invalidate(2, status = 'loading');
+
+			try {
+				const response = await fetch(pageSource);
+
+				if (!response.ok) {
+					throw new Error(`Could not load page "${pageSource}" (${response.status})`);
+				}
+
+				const renderer = new _Renderer();
+
+				renderer.image = ({ href, title, text }) => {
+					const caption = title || text || '';
+					return `<span class="gallery-item" tabindex="0"><img src="${escapeHtml(href || '')}" alt="${escapeHtml(text || '')}" loading="lazy"><span class="gallery-caption">${escapeHtml(caption)}</span></span>`;
+				};
+
+				let pageHtml = await marked.parse(await response.text(), { renderer });
+
+				if (pageSlug === 'blog') {
+					const indexResponse = await fetch('/blog-posts/index.json');
+
+					if (!indexResponse.ok) {
+						throw new Error(`Could not load blog index (${indexResponse.status})`);
+					}
+
+					const slugs = await indexResponse.json();
+
+					const cards = await Promise.all(slugs.map(async slug => {
+						const postResponse = await fetch(`/blog-posts/${encodeURIComponent(slug)}/blogpost.md`);
+
+						if (!postResponse.ok) {
+							throw new Error(`Could not load blog post "${slug}" (${postResponse.status})`);
+						}
+
+						return createBlogCard(slug, await postResponse.text(), renderer);
+					}));
+
+					pageHtml += `<table class="blog-table"><tbody>${cards.join('')}</tbody></table>`;
+				}
+
+				if (currentRequest === requestId) {
+					$$invalidate(1, html = pageHtml);
+					$$invalidate(2, status = 'ready');
+				}
+			} catch(error) {
+				console.error(error);
+
+				if (currentRequest === requestId) {
+					$$invalidate(2, status = 'error');
+				}
+			}
+		}
+
+		async function createBlogCard(slug, markdown, renderer) {
+			const lines = markdown.trimStart().split(/\r?\n/);
+			const title = lines[0].replace(/^#\s+/, '').trim();
+			const dateIndex = lines.findIndex((line, index) => index > 0 && line.trim());
+
+			if (!lines[0].startsWith('# ') || dateIndex < 0) {
+				throw new Error(`Blog post "${slug}" needs a heading and date`);
+			}
+
+			const date = lines[dateIndex].trim().replace(/^\*+|\*+$/g, '');
+			const body = lines.slice(dateIndex + 1).join('\n');
+			const image = body.match(/!\[([^\]]*)\]\(([^)]+)\)/);
+			const excerpt = body.split(/\n\s*\n/).map(block => block.trim()).find(block => block && !block.startsWith('#') && !block.startsWith('!['));
+
+			const excerptHtml = excerpt
+			? (await marked.parse(excerpt, { renderer })).replace('<p>', '<p class="blog-excerpt">').replace(/<\/p>\s*$/, '...</p>')
+			: '';
+
+			const postUrl = `/#/blog/${encodeURIComponent(slug)}`;
+
+			const imageCell = image
+			? `<td><a href="${postUrl}"><img src="${escapeHtml(image[2])}" alt="${escapeHtml(image[1])}"></a></td>`
+			: '';
+
+			const span = image ? '' : ' colspan="2"';
+			return `<tr>${imageCell}<td${span}><h2><a href="${postUrl}">${escapeHtml(title)}</a></h2><p class="blog-date">${escapeHtml(date)}</p>${excerptHtml}</td></tr>`;
+		}
+
+		const writable_props = ['params', 'slug', 'src'];
+
+		Object.keys($$props).forEach(key => {
+			if (!~writable_props.indexOf(key) && key.slice(0, 2) !== '$$' && key !== 'slot') console_1.warn(`<MarkdownPage> was created with unknown prop '${key}'`);
+		});
+
+		$$self.$$set = $$props => {
+			if ('params' in $$props) $$invalidate(3, params = $$props.params);
+			if ('slug' in $$props) $$invalidate(4, slug = $$props.slug);
+			if ('src' in $$props) $$invalidate(5, src = $$props.src);
+		};
+
+		$$self.$capture_state = () => ({
+			marked,
+			Renderer: _Renderer,
+			params,
+			slug,
+			src,
+			html,
+			status,
+			requestId,
+			escapeHtml,
+			loadPage,
+			createBlogCard,
+			pageSlug,
+			pageSource
+		});
+
+		$$self.$inject_state = $$props => {
+			if ('params' in $$props) $$invalidate(3, params = $$props.params);
+			if ('slug' in $$props) $$invalidate(4, slug = $$props.slug);
+			if ('src' in $$props) $$invalidate(5, src = $$props.src);
+			if ('html' in $$props) $$invalidate(1, html = $$props.html);
+			if ('status' in $$props) $$invalidate(2, status = $$props.status);
+			if ('requestId' in $$props) requestId = $$props.requestId;
+			if ('pageSlug' in $$props) $$invalidate(0, pageSlug = $$props.pageSlug);
+			if ('pageSource' in $$props) $$invalidate(6, pageSource = $$props.pageSource);
+		};
+
+		if ($$props && "$$inject" in $$props) {
+			$$self.$inject_state($$props.$$inject);
+		}
+
+		$$self.$$.update = () => {
+			if ($$self.$$.dirty & /*slug, params*/ 24) {
+				$$invalidate(0, pageSlug = slug || params.slug || 'cv');
+			}
+
+			if ($$self.$$.dirty & /*src, pageSlug*/ 33) {
+				$$invalidate(6, pageSource = src || `/pages/${encodeURIComponent(pageSlug)}.md`);
+			}
+
+			if ($$self.$$.dirty & /*pageSource, pageSlug*/ 65) {
+				loadPage(pageSource, pageSlug);
+			}
+		};
+
+		return [pageSlug, html, status, params, slug, src, pageSource];
+	}
+
+	class MarkdownPage extends SvelteComponentDev {
+		constructor(options) {
+			super(options);
+			init(this, options, instance$4, create_fragment$4, safe_not_equal, { params: 3, slug: 4, src: 5 });
+
+			dispatch_dev("SvelteRegisterComponent", {
+				component: this,
+				tagName: "MarkdownPage",
+				options,
+				id: create_fragment$4.name
+			});
+		}
+
+		get params() {
+			throw new Error_1("<MarkdownPage>: Props cannot be read directly from the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+
+		set params(value) {
+			throw new Error_1("<MarkdownPage>: Props cannot be set directly on the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+
+		get slug() {
+			throw new Error_1("<MarkdownPage>: Props cannot be read directly from the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+
+		set slug(value) {
+			throw new Error_1("<MarkdownPage>: Props cannot be set directly on the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+
+		get src() {
+			throw new Error_1("<MarkdownPage>: Props cannot be read directly from the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+
+		set src(value) {
+			throw new Error_1("<MarkdownPage>: Props cannot be set directly on the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+	}
+
+	/* src/pages/BlogPost.svelte generated by Svelte v4.2.18 */
+
+	function create_fragment$3(ctx) {
+		let markdownpage;
+		let current;
+
+		markdownpage = new MarkdownPage({
+				props: {
+					slug: "blog-post",
+					src: `/blog-posts/${encodeURIComponent(/*params*/ ctx[0].post || '')}/blogpost.md`
+				},
+				$$inline: true
+			});
+
+		const block = {
+			c: function create() {
+				create_component(markdownpage.$$.fragment);
+			},
+			l: function claim(nodes) {
+				throw new Error("options.hydrate only works if the component was compiled with the `hydratable: true` option");
+			},
+			m: function mount(target, anchor) {
+				mount_component(markdownpage, target, anchor);
+				current = true;
+			},
+			p: function update(ctx, [dirty]) {
+				const markdownpage_changes = {};
+				if (dirty & /*params*/ 1) markdownpage_changes.src = `/blog-posts/${encodeURIComponent(/*params*/ ctx[0].post || '')}/blogpost.md`;
+				markdownpage.$set(markdownpage_changes);
+			},
+			i: function intro(local) {
+				if (current) return;
+				transition_in(markdownpage.$$.fragment, local);
+				current = true;
+			},
+			o: function outro(local) {
+				transition_out(markdownpage.$$.fragment, local);
+				current = false;
+			},
+			d: function destroy(detaching) {
+				destroy_component(markdownpage, detaching);
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_fragment$3.name,
+			type: "component",
+			source: "",
+			ctx
+		});
+
+		return block;
+	}
+
+	function instance$3($$self, $$props, $$invalidate) {
+		let { $$slots: slots = {}, $$scope } = $$props;
+		validate_slots('BlogPost', slots, []);
+		let { params = {} } = $$props;
+		const writable_props = ['params'];
+
+		Object.keys($$props).forEach(key => {
+			if (!~writable_props.indexOf(key) && key.slice(0, 2) !== '$$' && key !== 'slot') console.warn(`<BlogPost> was created with unknown prop '${key}'`);
+		});
+
+		$$self.$$set = $$props => {
+			if ('params' in $$props) $$invalidate(0, params = $$props.params);
+		};
+
+		$$self.$capture_state = () => ({ MarkdownPage, params });
+
+		$$self.$inject_state = $$props => {
+			if ('params' in $$props) $$invalidate(0, params = $$props.params);
+		};
+
+		if ($$props && "$$inject" in $$props) {
+			$$self.$inject_state($$props.$$inject);
+		}
+
+		return [params];
+	}
+
+	class BlogPost extends SvelteComponentDev {
+		constructor(options) {
+			super(options);
+			init(this, options, instance$3, create_fragment$3, safe_not_equal, { params: 0 });
+
+			dispatch_dev("SvelteRegisterComponent", {
+				component: this,
+				tagName: "BlogPost",
+				options,
+				id: create_fragment$3.name
+			});
+		}
+
+		get params() {
+			throw new Error("<BlogPost>: Props cannot be read directly from the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+
+		set params(value) {
+			throw new Error("<BlogPost>: Props cannot be set directly on the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+	}
+
+	const routes = {
+	    '/': MarkdownPage,
+	    '/blog/:post': BlogPost,
+	    '/:slug': MarkdownPage,
+	};
+
+	/* src/components/Header.svelte generated by Svelte v4.2.18 */
+	const file$2 = "src/components/Header.svelte";
+
+	function create_fragment$2(ctx) {
+		let header;
+		let button;
+		let span0;
+		let t0;
+		let span1;
+		let t1;
+		let span2;
+		let button_aria_label_value;
+		let t2;
+		let a;
+		let img;
+		let img_src_value;
+		let t3;
+		let span3;
+		let mounted;
+		let dispose;
+
+		const block = {
+			c: function create() {
+				header = element("header");
+				button = element("button");
+				span0 = element("span");
+				t0 = space();
+				span1 = element("span");
+				t1 = space();
+				span2 = element("span");
+				t2 = space();
+				a = element("a");
+				img = element("img");
+				t3 = space();
+				span3 = element("span");
+				span3.textContent = "Lena Kahle";
+				add_location(span0, file$2, 11, 8, 308);
+				add_location(span1, file$2, 12, 8, 330);
+				add_location(span2, file$2, 13, 8, 352);
+				attr_dev(button, "class", "sidebar-toggle");
+
+				attr_dev(button, "aria-label", button_aria_label_value = /*sidebarOpen*/ ctx[0]
+				? 'Collapse navigation'
+				: 'Expand navigation');
+
+				attr_dev(button, "aria-expanded", /*sidebarOpen*/ ctx[0]);
+				add_location(button, file$2, 5, 4, 88);
+				if (!src_url_equal(img.src, img_src_value = "/logo/logo_dark.png")) attr_dev(img, "src", img_src_value);
+				attr_dev(img, "alt", "");
+				add_location(img, file$2, 17, 8, 427);
+				add_location(span3, file$2, 18, 8, 476);
+				attr_dev(a, "class", "site-brand");
+				attr_dev(a, "href", "/#/");
+				add_location(a, file$2, 16, 4, 385);
+				attr_dev(header, "class", "site-header");
+				add_location(header, file$2, 4, 0, 55);
+			},
+			l: function claim(nodes) {
+				throw new Error("options.hydrate only works if the component was compiled with the `hydratable: true` option");
+			},
+			m: function mount(target, anchor) {
+				insert_dev(target, header, anchor);
+				append_dev(header, button);
+				append_dev(button, span0);
+				append_dev(button, t0);
+				append_dev(button, span1);
+				append_dev(button, t1);
+				append_dev(button, span2);
+				append_dev(header, t2);
+				append_dev(header, a);
+				append_dev(a, img);
+				append_dev(a, t3);
+				append_dev(a, span3);
+
+				if (!mounted) {
+					dispose = listen_dev(button, "click", /*click_handler*/ ctx[1], false, false, false, false);
+					mounted = true;
+				}
+			},
+			p: function update(ctx, [dirty]) {
+				if (dirty & /*sidebarOpen*/ 1 && button_aria_label_value !== (button_aria_label_value = /*sidebarOpen*/ ctx[0]
+				? 'Collapse navigation'
+				: 'Expand navigation')) {
+					attr_dev(button, "aria-label", button_aria_label_value);
+				}
+
+				if (dirty & /*sidebarOpen*/ 1) {
+					attr_dev(button, "aria-expanded", /*sidebarOpen*/ ctx[0]);
+				}
+			},
+			i: noop,
+			o: noop,
+			d: function destroy(detaching) {
+				if (detaching) {
+					detach_dev(header);
+				}
+
+				mounted = false;
+				dispose();
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_fragment$2.name,
+			type: "component",
+			source: "",
+			ctx
+		});
+
+		return block;
+	}
+
+	function instance$2($$self, $$props, $$invalidate) {
+		let { $$slots: slots = {}, $$scope } = $$props;
+		validate_slots('Header', slots, []);
+		let { sidebarOpen = true } = $$props;
+		const writable_props = ['sidebarOpen'];
+
+		Object.keys($$props).forEach(key => {
+			if (!~writable_props.indexOf(key) && key.slice(0, 2) !== '$$' && key !== 'slot') console.warn(`<Header> was created with unknown prop '${key}'`);
+		});
+
+		const click_handler = () => $$invalidate(0, sidebarOpen = !sidebarOpen);
+
+		$$self.$$set = $$props => {
+			if ('sidebarOpen' in $$props) $$invalidate(0, sidebarOpen = $$props.sidebarOpen);
+		};
+
+		$$self.$capture_state = () => ({ sidebarOpen });
+
+		$$self.$inject_state = $$props => {
+			if ('sidebarOpen' in $$props) $$invalidate(0, sidebarOpen = $$props.sidebarOpen);
+		};
+
+		if ($$props && "$$inject" in $$props) {
+			$$self.$inject_state($$props.$$inject);
+		}
+
+		return [sidebarOpen, click_handler];
+	}
+
+	class Header extends SvelteComponentDev {
+		constructor(options) {
+			super(options);
+			init(this, options, instance$2, create_fragment$2, safe_not_equal, { sidebarOpen: 0 });
+
+			dispatch_dev("SvelteRegisterComponent", {
+				component: this,
+				tagName: "Header",
+				options,
+				id: create_fragment$2.name
+			});
+		}
+
+		get sidebarOpen() {
+			throw new Error("<Header>: Props cannot be read directly from the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+
+		set sidebarOpen(value) {
+			throw new Error("<Header>: Props cannot be set directly on the component instance unless compiling with 'accessors: true' or '<svelte:options accessors/>'");
+		}
+	}
+
+	/* src/components/Sidebar.svelte generated by Svelte v4.2.18 */
+	const file$1 = "src/components/Sidebar.svelte";
+
+	function create_fragment$1(ctx) {
+		let aside;
+		let nav0;
+		let a0;
+		let span0;
+		let t1;
+		let a1;
+		let span1;
+		let t3;
+		let a2;
+		let span2;
+		let t5;
+		let span3;
+		let t7;
+		let a3;
+		let span4;
+		let t9;
+		let span5;
+		let t11;
+		let a4;
+		let span6;
+		let t13;
+		let span7;
+		let t15;
+		let a5;
+		let span8;
+		let t17;
+		let span9;
+		let t19;
+		let div;
+		let nav1;
+		let a6;
+		let t21;
+		let a7;
+
+		const block = {
+			c: function create() {
+				aside = element("aside");
+				nav0 = element("nav");
+				a0 = element("a");
+				span0 = element("span");
+				span0.textContent = "studying computer science and archaeology";
+				t1 = space();
+				a1 = element("a");
+				span1 = element("span");
+				span1.textContent = "reading";
+				t3 = space();
+				a2 = element("a");
+				span2 = element("span");
+				span2.textContent = "painting";
+				t5 = space();
+				span3 = element("span");
+				span3.textContent = "& printmaking";
+				t7 = space();
+				a3 = element("a");
+				span4 = element("span");
+				span4.textContent = "sewing";
+				t9 = space();
+				span5 = element("span");
+				span5.textContent = "& weaving & leatherworking & knitting & embroidering";
+				t11 = space();
+				a4 = element("a");
+				span6 = element("span");
+				span6.textContent = "writing";
+				t13 = space();
+				span7 = element("span");
+				span7.textContent = "& magazing editing & illustrating & recipe testing";
+				t15 = space();
+				a5 = element("a");
+				span8 = element("span");
+				span8.textContent = "other crafting";
+				t17 = space();
+				span9 = element("span");
+				span9.textContent = "woodworking & stonecarving";
+				t19 = space();
+				div = element("div");
+				nav1 = element("nav");
+				a6 = element("a");
+				a6.textContent = "cv";
+				t21 = space();
+				a7 = element("a");
+				a7.textContent = "blog";
+				attr_dev(span0, "class", "sidebar-role");
+				add_location(span0, file$1, 3, 12, 111);
+				attr_dev(a0, "href", "/#/studying");
+				add_location(a0, file$1, 2, 8, 76);
+				attr_dev(span1, "class", "sidebar-role");
+				add_location(span1, file$1, 6, 12, 242);
+				attr_dev(a1, "href", "/#/reading");
+				add_location(a1, file$1, 5, 8, 208);
+				attr_dev(span2, "class", "sidebar-role");
+				add_location(span2, file$1, 9, 12, 340);
+				attr_dev(span3, "class", "sidebar-secondary");
+				add_location(span3, file$1, 10, 12, 395);
+				attr_dev(a2, "href", "/#/painting");
+				add_location(a2, file$1, 8, 8, 305);
+				attr_dev(span4, "class", "sidebar-role");
+				add_location(span4, file$1, 13, 12, 506);
+				attr_dev(span5, "class", "sidebar-secondary");
+				add_location(span5, file$1, 14, 12, 559);
+				attr_dev(a3, "href", "/#/sewing");
+				add_location(a3, file$1, 12, 8, 473);
+				attr_dev(span6, "class", "sidebar-role");
+				add_location(span6, file$1, 17, 12, 721);
+				attr_dev(span7, "class", "sidebar-secondary");
+				add_location(span7, file$1, 18, 12, 775);
+				attr_dev(a4, "href", "/#/writing");
+				add_location(a4, file$1, 16, 8, 687);
+				attr_dev(span8, "class", "sidebar-role");
+				add_location(span8, file$1, 21, 12, 933);
+				attr_dev(span9, "class", "sidebar-secondary");
+				add_location(span9, file$1, 22, 12, 994);
+				attr_dev(a5, "href", "/#/crafting");
+				add_location(a5, file$1, 20, 8, 898);
+				attr_dev(nav0, "aria-label", "Portfolio pages");
+				add_location(nav0, file$1, 1, 4, 33);
+				attr_dev(a6, "href", "/#/cv");
+				add_location(a6, file$1, 28, 12, 1171);
+				attr_dev(a7, "href", "/#/blog");
+				add_location(a7, file$1, 29, 12, 1206);
+				attr_dev(nav1, "aria-label", "Other pages");
+				add_location(nav1, file$1, 27, 8, 1128);
+				attr_dev(div, "class", "sidebar-other");
+				add_location(div, file$1, 26, 4, 1092);
+				attr_dev(aside, "class", "site-sidebar");
+				add_location(aside, file$1, 0, 0, 0);
+			},
+			l: function claim(nodes) {
+				throw new Error("options.hydrate only works if the component was compiled with the `hydratable: true` option");
+			},
+			m: function mount(target, anchor) {
+				insert_dev(target, aside, anchor);
+				append_dev(aside, nav0);
+				append_dev(nav0, a0);
+				append_dev(a0, span0);
+				append_dev(nav0, t1);
+				append_dev(nav0, a1);
+				append_dev(a1, span1);
+				append_dev(nav0, t3);
+				append_dev(nav0, a2);
+				append_dev(a2, span2);
+				append_dev(a2, t5);
+				append_dev(a2, span3);
+				append_dev(nav0, t7);
+				append_dev(nav0, a3);
+				append_dev(a3, span4);
+				append_dev(a3, t9);
+				append_dev(a3, span5);
+				append_dev(nav0, t11);
+				append_dev(nav0, a4);
+				append_dev(a4, span6);
+				append_dev(a4, t13);
+				append_dev(a4, span7);
+				append_dev(nav0, t15);
+				append_dev(nav0, a5);
+				append_dev(a5, span8);
+				append_dev(a5, t17);
+				append_dev(a5, span9);
+				append_dev(aside, t19);
+				append_dev(aside, div);
+				append_dev(div, nav1);
+				append_dev(nav1, a6);
+				append_dev(nav1, t21);
+				append_dev(nav1, a7);
+			},
+			p: noop,
+			i: noop,
+			o: noop,
+			d: function destroy(detaching) {
+				if (detaching) {
+					detach_dev(aside);
+				}
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_fragment$1.name,
+			type: "component",
+			source: "",
+			ctx
+		});
+
+		return block;
+	}
+
+	function instance$1($$self, $$props) {
+		let { $$slots: slots = {}, $$scope } = $$props;
+		validate_slots('Sidebar', slots, []);
+		const writable_props = [];
+
+		Object.keys($$props).forEach(key => {
+			if (!~writable_props.indexOf(key) && key.slice(0, 2) !== '$$' && key !== 'slot') console.warn(`<Sidebar> was created with unknown prop '${key}'`);
+		});
+
+		return [];
+	}
+
+	class Sidebar extends SvelteComponentDev {
+		constructor(options) {
+			super(options);
+			init(this, options, instance$1, create_fragment$1, safe_not_equal, {});
+
+			dispatch_dev("SvelteRegisterComponent", {
+				component: this,
+				tagName: "Sidebar",
+				options,
+				id: create_fragment$1.name
+			});
+		}
+	}
+
+	/* src/App.svelte generated by Svelte v4.2.18 */
+	const file = "src/App.svelte";
+
+	// (133:4) {#if lightboxSrc}
+	function create_if_block(ctx) {
+		let img;
+		let img_src_value;
+		let t;
+		let if_block_anchor;
+		let if_block = /*lightboxCaption*/ ctx[4] && create_if_block_1(ctx);
+
+		const block = {
+			c: function create() {
+				img = element("img");
+				t = space();
+				if (if_block) if_block.c();
+				if_block_anchor = empty();
+				if (!src_url_equal(img.src, img_src_value = /*lightboxSrc*/ ctx[2])) attr_dev(img, "src", img_src_value);
+				attr_dev(img, "alt", /*lightboxAlt*/ ctx[3]);
+				add_location(img, file, 133, 8, 5455);
+			},
+			m: function mount(target, anchor) {
+				insert_dev(target, img, anchor);
+				insert_dev(target, t, anchor);
+				if (if_block) if_block.m(target, anchor);
+				insert_dev(target, if_block_anchor, anchor);
+			},
+			p: function update(ctx, dirty) {
+				if (dirty & /*lightboxSrc*/ 4 && !src_url_equal(img.src, img_src_value = /*lightboxSrc*/ ctx[2])) {
+					attr_dev(img, "src", img_src_value);
+				}
+
+				if (dirty & /*lightboxAlt*/ 8) {
+					attr_dev(img, "alt", /*lightboxAlt*/ ctx[3]);
+				}
+
+				if (/*lightboxCaption*/ ctx[4]) {
+					if (if_block) {
+						if_block.p(ctx, dirty);
+					} else {
+						if_block = create_if_block_1(ctx);
+						if_block.c();
+						if_block.m(if_block_anchor.parentNode, if_block_anchor);
+					}
+				} else if (if_block) {
+					if_block.d(1);
+					if_block = null;
+				}
+			},
+			d: function destroy(detaching) {
+				if (detaching) {
+					detach_dev(img);
+					detach_dev(t);
+					detach_dev(if_block_anchor);
+				}
+
+				if (if_block) if_block.d(detaching);
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_if_block.name,
+			type: "if",
+			source: "(133:4) {#if lightboxSrc}",
+			ctx
+		});
+
+		return block;
+	}
+
+	// (135:8) {#if lightboxCaption}
+	function create_if_block_1(ctx) {
+		let p;
+		let t;
+
+		const block = {
+			c: function create() {
+				p = element("p");
+				t = text(/*lightboxCaption*/ ctx[4]);
+				attr_dev(p, "class", "image-lightbox-caption");
+				add_location(p, file, 135, 12, 5541);
+			},
+			m: function mount(target, anchor) {
+				insert_dev(target, p, anchor);
+				append_dev(p, t);
+			},
+			p: function update(ctx, dirty) {
+				if (dirty & /*lightboxCaption*/ 16) set_data_dev(t, /*lightboxCaption*/ ctx[4]);
+			},
+			d: function destroy(detaching) {
+				if (detaching) {
+					detach_dev(p);
+				}
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_if_block_1.name,
+			type: "if",
+			source: "(135:8) {#if lightboxCaption}",
+			ctx
+		});
+
+		return block;
+	}
+
+	function create_fragment(ctx) {
+		let div1;
+		let header;
+		let updating_sidebarOpen;
+		let t0;
+		let div0;
+		let sidebar;
+		let t1;
+		let main;
+		let router;
+		let t2;
+		let dialog;
+		let form;
+		let button;
+		let t4;
+		let dialog_aria_label_value;
+		let current;
+
+		function header_sidebarOpen_binding(value) {
+			/*header_sidebarOpen_binding*/ ctx[5](value);
+		}
+
+		let header_props = {};
+
+		if (/*sidebarOpen*/ ctx[0] !== void 0) {
+			header_props.sidebarOpen = /*sidebarOpen*/ ctx[0];
+		}
+
+		header = new Header({ props: header_props, $$inline: true });
+		binding_callbacks.push(() => bind(header, 'sidebarOpen', header_sidebarOpen_binding));
+		sidebar = new Sidebar({ $$inline: true });
+		router = new Router({ props: { routes }, $$inline: true });
+		let if_block = /*lightboxSrc*/ ctx[2] && create_if_block(ctx);
+
+		const block = {
+			c: function create() {
+				div1 = element("div");
+				create_component(header.$$.fragment);
+				t0 = space();
+				div0 = element("div");
+				create_component(sidebar.$$.fragment);
+				t1 = space();
+				main = element("main");
+				create_component(router.$$.fragment);
+				t2 = space();
+				dialog = element("dialog");
+				form = element("form");
+				button = element("button");
+				button.textContent = "×";
+				t4 = space();
+				if (if_block) if_block.c();
+				attr_dev(main, "class", "page-area");
+				add_location(main, file, 122, 8, 5071);
+				attr_dev(div0, "class", "site-body");
+				toggle_class(div0, "sidebar-collapsed", !/*sidebarOpen*/ ctx[0]);
+				toggle_class(div0, "sidebar-open", /*sidebarOpen*/ ctx[0]);
+				add_location(div0, file, 120, 4, 4947);
+				attr_dev(div1, "class", "site-shell");
+				add_location(div1, file, 117, 0, 4885);
+				attr_dev(button, "class", "image-lightbox-close");
+				attr_dev(button, "aria-label", "Close image");
+				add_location(button, file, 130, 8, 5334);
+				attr_dev(form, "method", "dialog");
+				add_location(form, file, 129, 4, 5303);
+				attr_dev(dialog, "class", "image-lightbox");
+				attr_dev(dialog, "aria-label", dialog_aria_label_value = /*lightboxAlt*/ ctx[3] || 'Image preview');
+				toggle_class(dialog, "has-caption", /*lightboxCaption*/ ctx[4]);
+				add_location(dialog, file, 128, 0, 5163);
+			},
+			l: function claim(nodes) {
+				throw new Error("options.hydrate only works if the component was compiled with the `hydratable: true` option");
+			},
+			m: function mount(target, anchor) {
+				insert_dev(target, div1, anchor);
+				mount_component(header, div1, null);
+				append_dev(div1, t0);
+				append_dev(div1, div0);
+				mount_component(sidebar, div0, null);
+				append_dev(div0, t1);
+				append_dev(div0, main);
+				mount_component(router, main, null);
+				insert_dev(target, t2, anchor);
+				insert_dev(target, dialog, anchor);
+				append_dev(dialog, form);
+				append_dev(form, button);
+				append_dev(dialog, t4);
+				if (if_block) if_block.m(dialog, null);
+				/*dialog_binding*/ ctx[6](dialog);
+				current = true;
+			},
+			p: function update(ctx, [dirty]) {
+				const header_changes = {};
+
+				if (!updating_sidebarOpen && dirty & /*sidebarOpen*/ 1) {
+					updating_sidebarOpen = true;
+					header_changes.sidebarOpen = /*sidebarOpen*/ ctx[0];
+					add_flush_callback(() => updating_sidebarOpen = false);
+				}
+
+				header.$set(header_changes);
+
+				if (!current || dirty & /*sidebarOpen*/ 1) {
+					toggle_class(div0, "sidebar-collapsed", !/*sidebarOpen*/ ctx[0]);
+				}
+
+				if (!current || dirty & /*sidebarOpen*/ 1) {
+					toggle_class(div0, "sidebar-open", /*sidebarOpen*/ ctx[0]);
+				}
+
+				if (/*lightboxSrc*/ ctx[2]) {
+					if (if_block) {
+						if_block.p(ctx, dirty);
+					} else {
+						if_block = create_if_block(ctx);
+						if_block.c();
+						if_block.m(dialog, null);
+					}
+				} else if (if_block) {
+					if_block.d(1);
+					if_block = null;
+				}
+
+				if (!current || dirty & /*lightboxAlt*/ 8 && dialog_aria_label_value !== (dialog_aria_label_value = /*lightboxAlt*/ ctx[3] || 'Image preview')) {
+					attr_dev(dialog, "aria-label", dialog_aria_label_value);
+				}
+
+				if (!current || dirty & /*lightboxCaption*/ 16) {
+					toggle_class(dialog, "has-caption", /*lightboxCaption*/ ctx[4]);
+				}
+			},
+			i: function intro(local) {
+				if (current) return;
+				transition_in(header.$$.fragment, local);
+				transition_in(sidebar.$$.fragment, local);
+				transition_in(router.$$.fragment, local);
+				current = true;
+			},
+			o: function outro(local) {
+				transition_out(header.$$.fragment, local);
+				transition_out(sidebar.$$.fragment, local);
+				transition_out(router.$$.fragment, local);
+				current = false;
+			},
+			d: function destroy(detaching) {
+				if (detaching) {
+					detach_dev(div1);
+					detach_dev(t2);
+					detach_dev(dialog);
+				}
+
+				destroy_component(header);
+				destroy_component(sidebar);
+				destroy_component(router);
+				if (if_block) if_block.d();
+				/*dialog_binding*/ ctx[6](null);
+			}
+		};
+
+		dispatch_dev("SvelteRegisterBlock", {
+			block,
+			id: create_fragment.name,
+			type: "component",
+			source: "",
+			ctx
+		});
+
+		return block;
+	}
+
+	function instance($$self, $$props, $$invalidate) {
+		let { $$slots: slots = {}, $$scope } = $$props;
+		validate_slots('App', slots, []);
+		let sidebarOpen = true;
+		let imageDialog;
+		let lightboxSrc = '';
+		let lightboxAlt = '';
+		let lightboxCaption = '';
+		let lightboxImages = [];
+		let currentLightboxIndex = -1;
+
+		function openLightbox(image) {
+			lightboxImages = Array.from(document.querySelectorAll('.portfolio-content img')).filter(candidate => !candidate.closest('a'));
+			const index = lightboxImages.indexOf(image);
+			if (index < 0) return;
+			showLightboxImage(index);
+			if (!imageDialog.open) imageDialog.showModal();
+		}
+
+		function showLightboxImage(index) {
+			if (index < 0 || index >= lightboxImages.length) return;
+			currentLightboxIndex = index;
+			const image = lightboxImages[index];
+			$$invalidate(2, lightboxSrc = image.currentSrc || image.src);
+			$$invalidate(3, lightboxAlt = image.alt);
+			$$invalidate(4, lightboxCaption = image.closest('.gallery-item')?.querySelector('.gallery-caption')?.textContent?.trim() || image.alt);
+		}
+
+		function moveLightbox(direction) {
+			showLightboxImage(currentLightboxIndex + direction);
+		}
+
+		onMount(() => {
+			const mobile = window.matchMedia('(max-width: 720px)');
+			let previousLocation;
+			let touchStart;
+
+			const handleImageClick = event => {
+				if (!(event.target instanceof Element)) return;
+				const item = event.target.closest('.gallery-item');
+				const image = item?.querySelector('img') || event.target.closest('.portfolio-content img');
+				if (!(image instanceof HTMLImageElement) || image.closest('a')) return;
+				openLightbox(image);
+			};
+
+			const handleImageKeydown = event => {
+				if (imageDialog.open && (event.key === 'ArrowLeft' || event.key === 'ArrowRight')) {
+					event.preventDefault();
+					moveLightbox(event.key === 'ArrowRight' ? 1 : -1);
+					return;
+				}
+
+				if (imageDialog.open) return;
+				if (event.key !== 'Enter' && event.key !== ' ') return;
+				if (!(event.target instanceof Element)) return;
+				const item = event.target.closest('.gallery-item');
+				const image = item?.querySelector('img');
+
+				if (image && !item.closest('a')) {
+					event.preventDefault();
+					openLightbox(image);
+				}
+			};
+
+			const handleTouchStart = event => {
+				if (!(event.target instanceof HTMLImageElement) || event.changedTouches.length !== 1) return;
+				const touch = event.changedTouches[0];
+				touchStart = { x: touch.clientX, y: touch.clientY };
+			};
+
+			const handleTouchEnd = event => {
+				if (!touchStart || event.changedTouches.length !== 1) return;
+				const touch = event.changedTouches[0];
+				const deltaX = touch.clientX - touchStart.x;
+				const deltaY = touch.clientY - touchStart.y;
+				touchStart = undefined;
+				if (Math.abs(deltaX) < 50 || Math.abs(deltaX) <= Math.abs(deltaY)) return;
+				moveLightbox(deltaX < 0 ? 1 : -1);
+			};
+
+			const closeOnBackdrop = event => {
+				if (event.target === imageDialog) imageDialog.close();
+			};
+
+			$$invalidate(0, sidebarOpen = !mobile.matches);
+
+			const unsubscribe = location.subscribe(currentLocation => {
+				if (previousLocation !== undefined && currentLocation !== previousLocation && mobile.matches) {
+					$$invalidate(0, sidebarOpen = false);
+				}
+
+				previousLocation = currentLocation;
+			});
+
+			const updateSidebar = ({ matches }) => {
+				$$invalidate(0, sidebarOpen = !matches);
+			};
+
+			mobile.addEventListener('change', updateSidebar);
+			document.addEventListener('click', handleImageClick);
+			document.addEventListener('keydown', handleImageKeydown);
+			imageDialog.addEventListener('click', closeOnBackdrop);
+			imageDialog.addEventListener('touchstart', handleTouchStart, { passive: true });
+			imageDialog.addEventListener('touchend', handleTouchEnd, { passive: true });
+
+			return () => {
+				unsubscribe();
+				mobile.removeEventListener('change', updateSidebar);
+				document.removeEventListener('click', handleImageClick);
+				document.removeEventListener('keydown', handleImageKeydown);
+				imageDialog.removeEventListener('click', closeOnBackdrop);
+				imageDialog.removeEventListener('touchstart', handleTouchStart);
+				imageDialog.removeEventListener('touchend', handleTouchEnd);
+			};
+		});
+
+		const writable_props = [];
+
+		Object.keys($$props).forEach(key => {
+			if (!~writable_props.indexOf(key) && key.slice(0, 2) !== '$$' && key !== 'slot') console.warn(`<App> was created with unknown prop '${key}'`);
+		});
+
+		function header_sidebarOpen_binding(value) {
+			sidebarOpen = value;
+			$$invalidate(0, sidebarOpen);
+		}
+
+		function dialog_binding($$value) {
+			binding_callbacks[$$value ? 'unshift' : 'push'](() => {
+				imageDialog = $$value;
+				$$invalidate(1, imageDialog);
+			});
+		}
+
+		$$self.$capture_state = () => ({
+			onMount,
+			Router,
+			location,
+			routes,
+			Header,
+			Sidebar,
+			sidebarOpen,
+			imageDialog,
+			lightboxSrc,
+			lightboxAlt,
+			lightboxCaption,
+			lightboxImages,
+			currentLightboxIndex,
+			openLightbox,
+			showLightboxImage,
+			moveLightbox
+		});
+
+		$$self.$inject_state = $$props => {
+			if ('sidebarOpen' in $$props) $$invalidate(0, sidebarOpen = $$props.sidebarOpen);
+			if ('imageDialog' in $$props) $$invalidate(1, imageDialog = $$props.imageDialog);
+			if ('lightboxSrc' in $$props) $$invalidate(2, lightboxSrc = $$props.lightboxSrc);
+			if ('lightboxAlt' in $$props) $$invalidate(3, lightboxAlt = $$props.lightboxAlt);
+			if ('lightboxCaption' in $$props) $$invalidate(4, lightboxCaption = $$props.lightboxCaption);
+			if ('lightboxImages' in $$props) lightboxImages = $$props.lightboxImages;
+			if ('currentLightboxIndex' in $$props) currentLightboxIndex = $$props.currentLightboxIndex;
+		};
+
+		if ($$props && "$$inject" in $$props) {
+			$$self.$inject_state($$props.$$inject);
+		}
+
+		return [
+			sidebarOpen,
+			imageDialog,
+			lightboxSrc,
+			lightboxAlt,
+			lightboxCaption,
+			header_sidebarOpen_binding,
+			dialog_binding
+		];
+	}
+
+	class App extends SvelteComponentDev {
+		constructor(options) {
+			super(options);
+			init(this, options, instance, create_fragment, safe_not_equal, {});
+
+			dispatch_dev("SvelteRegisterComponent", {
+				component: this,
+				tagName: "App",
+				options,
+				id: create_fragment.name
+			});
+		}
+	}
+
+	const app = new App({
+		target: document.body,
+	});
+
+	return app;
+
+})();
 //# sourceMappingURL=bundle.js.map

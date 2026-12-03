@@ -12,7 +12,7 @@
         </a>
         <a href="/#/sewing">
             <span class="sidebar-role">sewing</span>
-            <span class="sidebar-secondary">&amp; weaving &amp; leatherworking &amp; knitting</span>
+            <span class="sidebar-secondary">&amp; weaving &amp; leatherworking &amp; knitting &amp embroidering</span>
         </a>
         <a href="/#/writing">
             <span class="sidebar-role">writing</span>
