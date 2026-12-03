@@ -7,9 +7,9 @@ I started painting with oil paints in December 2024, after watching some videos 
 ![Domenico Morelli study. (10/2026)](/images/oilpainting/woman%20sitting.jpg)
 ![Guards! Guards! (11/2026)](/images/oilpainting/the%20guard.JPG)
 ![Is it a fish? Is it a handbag? Either way it's in the Galleria dell'Academia next to David (or close, at least). (11/2026)](/images/oilpainting/fish%20handbag.JPG)
-![Underpainting for a Sargent study "Portrait of Millicent".](/images/oilpainting/portrait_millicent/1.jpg)
+![Underpainting for a Sargent study "Portrait of Millicent".](/images/oilpainting/portrait_millicent/1.JPG)
 ![It's a trust the process sort of activity.](/images/oilpainting/portrait_millicent/4.jpg)
-![Sargent study "Portrait of Millicent." (ca. 02/2025)](/images/oilpainting/portrait_millicent/2.jpg)
+![Sargent study "Portrait of Millicent." (ca. 02/2025)](/images/oilpainting/portrait_millicent/2.JPG)
 ![Sargent study "The Reader." (11/2026)](/images/oilpainting/the_reader.jpg)
 
 ### Personal idea/memory/other
@@ -28,12 +28,12 @@ I started painting with oil paints in December 2024, after watching some videos 
 I have had a watercolor travel set for many years in my drawer and started using it on an archaeological excursion to Georgia in summer 2026.
 
 ### Georgia
-![My first watercolor painting, showing a monastery partially carved into the rock. (07/2026)](/images/watercolor/georgia1.JPG)
+![My first watercolor painting, showing a monastery partially carved into the rock. (07/2026)](/images/watercolor/georgia1.jpg)
 ![Holy Trinity Church. (07/2026)](/images/watercolor/georgia2.JPG)
 ![Living room. (07/2026)](/images/watercolor/georgia3.JPG)
 ![Dmanisi fortress. (08/2026)](/images/watercolor/georgia4.JPG)
 ![Orthodox priest. (08/2026)](/images/watercolor/georgia5.JPG)
-![Museum in Zugdidi. The basement room under the reception had an amazing collection of 20th century Georgian paintings. (08/2026)](/images/watercolor/georgia6.JPG)
+![Museum in Zugdidi. The basement room under the reception had an amazing collection of 20th century Georgian paintings. (08/2026)](/images/watercolor/georgia6.jpg)
 ![On the road. Indiana Jones kept falling down when offroading. (07/2026)](/images/watercolor/georgia7.JPG)
 
 ## Printmaking
