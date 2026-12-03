@@ -43,7 +43,7 @@
 
 ## Languages
 
-**German** (native speaker), **English** (fluent), **French** (good working knowledge), **Latin** (proficiency certificate - Latinum), **Spanish** (basic knowledge), **Italian** (basic knowledge)
+**German** (native speaker), **English** (fluent), **Italian** (B1.2), **French** (B1.1?), **Latin** (proficiency certificate - Latinum), **Spanish** (i think it was overwritten by Italian)
 
 ## IT Skills (Personal Projects / Working Experience)
 
