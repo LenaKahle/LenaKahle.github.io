@@ -6,4 +6,9 @@ I had a hard time choosing what to study because many areas interested my. I dec
 
 I took a gap year from computer science in 2024/2025 to work, explore the world, and try studying archaeology. I discovered that it's the coolest degree ever so now I am doing a master's in computer science at TUM, a bachelor in archaeology at LMU, and working as a student software developer at CHECK24. It is amazing to see how insights from one degree can be interesting for the other, and I enjoy working on interdisciplinary projects between the two fields. My first excavation was three weeks at the temple of Diana in Nemi, Italy during summer 2026.
 
-todo: photos
+![raumfahrtgipfel](/images/studying/raumfahrtgipfel.jpg "Bavarian Space Summit with astronauts Matthias Maurer and Alexander Gerst")
+![isar aerospace](/images/studying/isar_aerospace.jpg "Panel discussion on the role of women in the space industry at Isar Aerospace with astronaut Amelie Schoenenwald and Swedish ambassador Per Thöresson")
+![berufsberatung](/images/studying/berufsberatung/ergebnisse.png "'Find your way' career counseling tool I programmed during my bachelor thesis.")
+![gameorama](/images/studying/gameorama/gameorama.png "Gameorama video game recommendation tool programmed during the CHECK24 high school scholarship.")
+![nemi](https://cms-cdn.lmu.de/media/12-kw/klarch/photos/nemi_gruppenfoto_2.jpeg "Excavation at the temple of Diana, Nemi 2026.")
+
