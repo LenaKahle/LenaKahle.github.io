@@ -11,8 +11,6 @@ I started painting with oil paints in December 2024, after watching some videos 
 ![It's a trust the process sort of activity.](/images/oilpainting/portrait_millicent/4.JPG)
 ![Sargent study "Portrait of Millicent." (ca. 02/2025)](/images/oilpainting/portrait_millicent/2.JPG)
 ![Sargent study "The Reader." (11/2026)](/images/oilpainting/the_reader.jpg)
-![](/public/images/oilpainting)
-![](/public/images/oilpainting)
 
 ### Personal idea/memory/other
 ![Still Life with the Goddess of Lug. (12/2025)](/images/oilpainting/still_life_lug.jpg)
@@ -28,6 +26,15 @@ I started painting with oil paints in December 2024, after watching some videos 
 ## Watercolor
 
 I have had a watercolor travel set for many years in my drawer and started using it on an archaeological excursion to Georgia in summer 2026.
+
+### Georgia
+![My first watercolor painting, showing a monastery partially carved into the rock. (07/2026)](/images/watercolor/georgia1.jpg)
+![Holy Trinity Church. (07/2026)](/images/watercolor/georgia2.jpg)
+![Living room. (07/2026)](/images/watercolor/georgia3.jpg)
+![Dmanisi fortress. (08/2026)](/images/watercolor/georgia4.jpg)
+![Orthodox priest. (08/2026)](/images/watercolor/georgia5.jpg)
+![Museum in Zugdidi. The basement room under the reception had an amazing collection of 20th century Georgian paintings. (08/2026)](/images/watercolor/georgia6.jpg)
+![On the road. Indiana Jones kept falling down when offroading. (07/2026)](/images/watercolor/georgia7.jpg)
 
 ## Printmaking
 

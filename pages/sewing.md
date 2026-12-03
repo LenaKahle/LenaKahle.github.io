@@ -3,10 +3,34 @@
 
 I started sewing by making masks early during covid and I haven't bought new clothing since (excluding socks) (thrifting is allowed). As of December 2026, 50.4% of my wardrobe is sewn or knitted by me.
 
-todo add sewing images
+![Blue white striped dress with gathering detail, self-drafted pattern. ](/images/sewing/blue%20white%20striped%20dress.jpeg)
+![A trench coat for my mom. ](/images/sewing/trenchcoat.jpeg)
+![Zipper pullover with ribbons from Arequipa. ](/images/sewing/ribbon%20pullover.jpg)
+
+
+### Sewing - Upcycling
+![A jacket I made out of two old towels. ](/images/sewing/towel_jacket/1.jpg)
+![A rainjacket I made out of an old sail. The material is a bit stiff. It's not entirely practical. Inspired by retro windbreakers I saw on pinterest. ](/images/sewing/sail_jacket/2.jpg)
+![A rainjacket I made out of an old sail. ](/images/sewing/sail_jacket/1.jpg)
+![The sail.](/images/sewing/sail_jacket/3.jpg)
+![The plan.](/images/sewing/sail_jacket/4.jpg)
+
+### Sewing - Misc
+![Autumn leaves skirt. Made by sewing ca. 1000 faux leaves onto a fabric base.](/images/sewing/leaves_set/1.jpg)
+![Autumn leaves top, or "business casual tree."](/images/sewing/leaves_set/2.jpg)
+![The design sketch. Historical stays inspired top and a vaguely 18th century silhouette skirt. Inspiration for this project came from Bernadette Banner's leaves cape, PricklyAlpaca's leaves dress and the Critical Role character Keyleth.](/images/sewing/leaves_set/7.jpg)
+![This terrarium inspired jacket is made from a fake plant and curtains from IKEA. The idea for the project came from Rachel Maksys "Terrarium Sleeves" project.](/images/sewing/terrarium_jacket/1.jpg)
+![The back.](/images/sewing/terrarium_jacket/3.jpg)
+![Cable organizer pouch.](/images/sewing/cable_pouch/0.jpg)
+![It has my logo on the front!](/images/sewing/cable_pouch/1.jpg)
+![The design.](/images/sewing/cable_pouch/4.png)
+![Jean-Paul Gaultier inspired bodysuit. Pattern is self-drafted. The shoulder details are made using synthetic boning encased in black satin, and ends at eye-height which makes it a challenge to wear this on a crowded U-Bahn.](/images/sewing/gaultier.jpg)
+
+
+
 
 ## Leatherworking
-Leatherworking is just like sewing but sometimes you have to use pliers to get the needle through. Leder Hoffmann sells deadstock leather leftover from designers, the bordeaux leather for my handbag cost 12)
+Leatherworking is just like sewing but sometimes you have to use pliers to get the needle through. Leder Hoffmann sells deadstock leather leftover from designers, the bordeaux leather for my handbag cost twelve euro.)
 
 ![Making my bag. (11/2025)](/images/sewing/leatherworking/bag4.JPG)
 ![My sewing machine hasn't been the same since going through all those layers. At the end I hand-stitched some parts. (11/2025)](/images/sewing/leatherworking/bag3.JPG)
