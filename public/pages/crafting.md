@@ -13,7 +13,7 @@ I participated in a seminar on ancient stonecarving techniques. Hitting rocks fo
 ## Woodworking
 
 I imagined a built-in wardrobe/bookshelf and my dad taught me how to use a tablesaw. Together we built my sketch (I'll try to find it and add it here, TODO).
-![Staining the shelves. (05/2025)](/images/crafting/woodworking/wardrobe1.jpeg)
+![Staining the shelves. (05/2025)](/images/crafting/woodworking/wardrobe1.JPEG)
 ![Assembling. (05/2025)](/images/crafting/woodworking/wardrobe2.jpeg)
 ![Done! There is a plan to add doors at some point. (05/2025)](/images/crafting/woodworking/wardrobe3.jpeg)
 
