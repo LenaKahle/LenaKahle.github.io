@@ -1,17 +1,20 @@
-<div class="flex gap-10 justify-between items-center pt-3 pb-2 px-8 z-20 text-dark text-[40px] leading-tight font-new-amsterdam">
-    
-    <a href="/#" class="flex justify-center items-center gap-2">
-        <img src="logo/logo_dark.png" alt="Logo" class="h-11">
-        <h1 class="hidden md:block">
-            Lena Kahle
-        </h1>
-    </a>
+<script>
+    export let sidebarOpen = true;
+</script>
 
-    <div class="flex gap-4 pr-4 ">
-        <a href="/#/blog">Blog</a>
-        <a href="/#/cv">CV</a>
-        <a href="/#">HOME</a>
-    </div>
+<header class="site-header">
+    <button
+        class="sidebar-toggle"
+        class:active={sidebarOpen}
+        aria-label={sidebarOpen ? 'Collapse navigation' : 'Expand navigation'}
+        aria-expanded={sidebarOpen}
+        on:click={() => sidebarOpen = !sidebarOpen}
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-</div>
-
+    <a class="site-name" href="/#/">Lena Kahle</a>
+    <p class="site-tagline">Welcome to my portfolio!</p>
+</header>
