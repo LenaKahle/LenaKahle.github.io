@@ -5031,7 +5031,7 @@ ${text}</tr>
 				span6.textContent = "writing";
 				t13 = space();
 				span7 = element("span");
-				span7.textContent = "& magazing editing & illustrating & recipe testing";
+				span7.textContent = "& illustrating & layouting";
 				t15 = space();
 				a5 = element("a");
 				span8 = element("span");
@@ -5074,21 +5074,21 @@ ${text}</tr>
 				attr_dev(a4, "href", "/#/writing");
 				add_location(a4, file$1, 16, 8, 687);
 				attr_dev(span8, "class", "sidebar-role");
-				add_location(span8, file$1, 21, 12, 933);
+				add_location(span8, file$1, 21, 12, 904);
 				attr_dev(span9, "class", "sidebar-secondary");
-				add_location(span9, file$1, 22, 12, 994);
+				add_location(span9, file$1, 22, 12, 965);
 				attr_dev(a5, "href", "/#/crafting");
-				add_location(a5, file$1, 20, 8, 898);
+				add_location(a5, file$1, 20, 8, 869);
 				attr_dev(nav0, "aria-label", "Portfolio pages");
 				add_location(nav0, file$1, 1, 4, 33);
 				attr_dev(a6, "href", "/#/cv");
-				add_location(a6, file$1, 28, 12, 1171);
+				add_location(a6, file$1, 28, 12, 1142);
 				attr_dev(a7, "href", "/#/blog");
-				add_location(a7, file$1, 29, 12, 1206);
+				add_location(a7, file$1, 29, 12, 1177);
 				attr_dev(nav1, "aria-label", "Other pages");
-				add_location(nav1, file$1, 27, 8, 1128);
+				add_location(nav1, file$1, 27, 8, 1099);
 				attr_dev(div, "class", "sidebar-other");
-				add_location(div, file$1, 26, 4, 1092);
+				add_location(div, file$1, 26, 4, 1063);
 				attr_dev(aside, "class", "site-sidebar");
 				add_location(aside, file$1, 0, 0, 0);
 			},

@@ -16,7 +16,7 @@
         </a>
         <a href="/#/writing">
             <span class="sidebar-role">writing</span>
-            <span class="sidebar-secondary">&amp; magazing editing &amp; illustrating &amp; recipe testing</span>
+            <span class="sidebar-secondary">&amp; illustrating &amp layouting</span>
         </a>
         <a href="/#/crafting">
             <span class="sidebar-role">other crafting</span>
